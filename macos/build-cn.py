@@ -67,6 +67,11 @@ def assemble(data, base, core, stage):
     shutil.copyfile(MAC / "cn/tree_tw.tsv", cn / "tree_tw.tsv")
     shutil.copytree(MAC / "cn/licenses", cn / "licenses")
     vocab = prepare_model(ROOT / "build-data/translation", cn / "model", exe)
+    mcp = ["clang++", "-std=c++17", "-O2", "-arch", "arm64", "-mmacosx-version-min=13.3", MAC / "cn/mcp.mm"]
+    run(*mcp, "-DPOB_MCP_STDIO", "-fobjc-arc", "-framework", "Foundation", "-o", exe / "pob2-mcp")
+    run(*mcp, "-dynamiclib", "-install_name", "@rpath/pob2rpc.dylib", "-o", exe / "pob2rpc.dylib")
+    for binary in ("pob2-mcp", "pob2rpc.dylib"):
+        run("codesign", "--force", "--sign", "-", exe / binary)
 
     text = generate(data, cn)
     # 除词表外也要覆盖设置页和各面板里写死的中文。
@@ -85,7 +90,7 @@ def assemble(data, base, core, stage):
     info = plistlib.loads((MAC / "Info.plist.in").read_bytes())
     info.update(CFBundleExecutable=APP, CFBundleDisplayName=APP, CFBundleName=APP,
                 CFBundleIdentifier="me.allon.PoB2Bilingual", CFBundleIconFile="AppIcon",
-                LSMinimumSystemVersion="13.3", CFBundleVersion="6", CFBundleShortVersionString="0.3.3")
+                LSMinimumSystemVersion="13.3", CFBundleVersion="7", CFBundleShortVersionString="0.4.0")
     (contents / "Info.plist").write_bytes(plistlib.dumps(info))
 
 

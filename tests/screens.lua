@@ -11,6 +11,7 @@ do
 	CN.rawDraw = function(x, y, align, size, font, text)
 		if type(text) == "string" then
 			local s = StripEscapes(text):gsub("⌃%u",""):gsub("⌘%u",""):gsub("0x%x%x%x%x%x%x","")
+			if view == "设置" then s = s:gsub("MCP","") end
 			if s:match("%a%a") or s:find("正在翻译") or s:find("未通过校验") then failures[view .. " " .. s] = true end
 			if view == "CALCS" then seen[#seen+1] = s end
 		end

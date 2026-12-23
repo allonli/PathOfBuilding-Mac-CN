@@ -68,6 +68,18 @@ _LANGUAGE_ROW = '''	controls.language = new("DropDownControl"):DropDownControl({
 	controls.language:SelByValue(savedState.pendingLanguage or CN.mode or "both", "mode")
 	controls.languageLabel = new("LabelControl"):LabelControl({ "RIGHT", controls.language, "LEFT" }, { defaultLabelSpacingPx, 0, 0, 16 }, "^7" .. CN.ui("Language", "语言"))
 	nextRow()
+	if savedState.pendingMcp == nil then savedState.pendingMcp = self.mcpEnabled or false end
+	controls.mcp = new("CheckBoxControl"):CheckBoxControl({ "TOPLEFT", controls.sectionAnchor, "TOPLEFT" },
+		{ currentX + defaultLabelPlacementX, currentY, 20 }, CN.ui("MCP read-only", "MCP 只读接口"),
+		function(checked) savedState.pendingMcp = checked end,
+		CN.ui("After saving, local clients can read the open build and search trade using your PoB login. No purchases.",
+			"保存后，本机客户端可读取当前构筑，并用现有授权查询交易网站。不会购买物品。"), savedState.pendingMcp)
+	controls.mcpCopy = new("ButtonControl"):ButtonControl({ "LEFT", controls.mcp, "RIGHT" }, { 8, 0, 233, 20 },
+		CN.ui("Copy config", "复制 MCP 配置"), function()
+			Copy(CN.mcpConfig())
+			controls.mcpCopy.label = CN.ui("Copied", "配置已复制")
+		end)
+	nextRow()
 '''
 
 
@@ -85,9 +97,13 @@ def patch_options(source: str) -> str:
         header = _replace(header, f'68, 20 }}, "{en}", function()',
                           f'68, 20 }}, function() return CN.ui("{en}", "{zh}", 62) end, function()')
 
-    # 单列共 27 行，开发模式多一行。顶部标题伸出弹窗 10 像素。
-    body = _replace(body, "local oneColumnHeightReq = 850", "local oneColumnHeightReq = launch.devMode and 930 or 904")
-    body = _replace(body, "and self.screenW >= columnWidth * 2", "and self.screenH >= 550 and self.screenW >= columnWidth * 2")
+    header = _replace(header, "if node.attrib.showAnimations then",
+                      'self.mcpEnabled = node.attrib.mcpEnabled == "true"\n\t\t\t\tif node.attrib.showAnimations then')
+    header = _replace(header, "showTitlebarName = tostring(self.showTitlebarName),",
+                      "mcpEnabled = tostring(self.mcpEnabled == true),\n\t\tshowTitlebarName = tostring(self.showTitlebarName),")
+    # 每增加一个控件行，单列和双列触发滚动条的高度也要增加 26 像素。
+    body = _replace(body, "local oneColumnHeightReq = 850", "local oneColumnHeightReq = launch.devMode and 956 or 930")
+    body = _replace(body, "and self.screenW >= columnWidth * 2", "and self.screenH >= 576 and self.screenW >= columnWidth * 2")
     body = _replace(body, '"TOPLEFT", controls.sectionAnchor, "TOPLEFT" }, { currentX + columnWidth / 2 - 60',
                     '"TOP", controls.sectionAnchor, "TOPLEFT" }, { currentX + columnWidth / 2')
     body = _replace(body, 'drawSectionHeader("app", "Application options")',
@@ -109,6 +125,12 @@ def patch_options(source: str) -> str:
 		local mode = controls.language:GetSelValueByKey("mode")
 		if mode ~= CN.mode and CN.setMode(mode) == false then
 			return
-		end''')
+		end
+		if not CN.enableMcp(controls.mcp.state == true) then
+			main:OpenMessagePopup("MCP", CN.ui("Could not start MCP. Close other instances and try again.",
+				"只读接口启动失败，请关闭其他双语版窗口后重试。"))
+			return
+		end
+		self.mcpEnabled = controls.mcp.state == true''')
     body = _replace(body, '{ 45, -10, 80, 20 }, "Cancel"', '{ 66, -10, 120, 20 }, CN.ui("Cancel", "取消", 112)')
     return header + body + source[end:]

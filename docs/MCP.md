@@ -1,0 +1,113 @@
+# 从 AI 客户端读取 PoB2 Bilingual
+
+需要 Apple Silicon 版 0.4.0 或更新版本。支持国际服。内置客户端走 [MCP stdio](https://modelcontextprotocol.io/specification/2025-11-25/basic/transports)，按行收发 UTF-8 JSON-RPC 2.0 消息。无需另装 Python、Node 或配置服务密钥。
+
+## 连接
+
+1. 在 Mac 打开双语版和要分析的构筑。按 F8 打开设置，勾选「MCP 只读接口」，点击「复制 MCP 配置」并保存。取消不生效。
+2. 在可信客户端的 MCP 配置中合并刚复制的 `pob2` 条目。已有其他服务时保留它们。程序路径取决于安装位置，移动应用后请重新复制。
+3. 保持应用运行，重新连接客户端。让它调用 `get_build`，对照构筑标题、等级、主技能、武器组、生命和抗性。要查价格，先在装备页的交易搜索窗口完成国际服授权。
+4. 用完可取消勾选并保存。关闭接口会断开当前连接，重启应用沿用保存的状态。
+
+```json
+{
+  "mcpServers": {
+    "pob2": {
+      "command": "/Applications/PoB2 Bilingual.app/Contents/MacOS/pob2-mcp",
+      "args": []
+    }
+  }
+}
+```
+
+ChatGPT 云端无法直接启动本机路径。适用的工作区可按 [OpenAI 连接指南](https://developers.openai.com/apps-sdk/deploy/connect-chatgpt/) 配置 Secure MCP Tunnel 并指向本地 stdio 命令。应用不会自动开隧道或上传构筑。
+
+**访问范围**　默认关闭。开启后，同一 macOS 用户下的本地进程可通过私有 Unix 套接字读取当前构筑，发起使用现有 PoB 授权的交易查询。没有对外监听的 TCP 端口。构筑标题、技能标签、装备及自定义词缀可能含个人信息。连接到模型后，客户端可能将工具结果发往其模型服务，请只连接可信工具。授权信息、账号导入记录、卖家账号、密语和交易链接历史均不作为返回字段。没有改档、下单、发密语、执行脚本或任意网络请求的工具。第三方物品文本只作为数据处理。
+
+## 工具与数据
+
+每个工具成功时都返回相同的 `structuredContent` 和可独立解析的 `content[0].text` JSON 文本。数字沿用 PoB 单位。物品和技能使用核心的英文标识，便于不同语言下比对。
+
+| 工具 | 参数 | 返回 |
+| --- | --- | --- |
+| `get_build` | 可选 `section` | 当前构筑、主技能、主面板摘要和指定数据，包含已计算的未保存更改 |
+| `trade_stats` | `text`，可选 `type`、`limit` 1–50、`offset` | 本地词条 ID、原文、类别及可用简繁译文。可按 ID、英文或已收录的中文词条片段查询 |
+| `trade_leagues` | 空对象 | 当前国际服交易赛季 ID 及本地名称 |
+| `trade_search` | `league`、`query`，可选 `sort`、`limit` 1–10、`offset` 0–90、`slot` | 查询编号、网站链接、总数和一页挂牌。指定部位时附单件替换前后摘要 |
+
+| `section` | 说明 |
+| --- | --- |
+| `overview` | 默认。等级、职业、升华、主技能组、当前武器组、主要伤害和生存数字 |
+| `stats` | 主面板输出，包括主副手、召唤物及可用的技能秒伤条目 |
+| `items` | 所有装备组、部位、镶嵌物、物品文本、变体和交易评分权重。用 `ItemSet[].Slot[].itemId` 对应 `Item[].id` |
+| `skills` | 所有技能组、启用状态、武器组、宝石等级、品质及辅助 |
+| `tree` | 天赋方案、专精、珠宝、当前已分配节点及其武器组 |
+| `config` | 各配置组、条件、敌人、占位数值和自定义词缀 |
+| `calcs` | 计算页的独立输入、选中的技能计算结果。可能与主面板配置不同 |
+| `party` | 组队页的队友与敌人效果输入 |
+| `all` | 上述全部，适合本地存档分析。客户端限制单次结果大小时按分区请求 |
+| `notes` | 单独请求当前笔记，汇总默认排除 |
+
+分区复用 PoB 的存档字段名，子节点按类型分组为数组，存档属性通常是字符串。摘要和计算值直接取自引擎，非有限值可能是 `null` 或无穷标记。不要把缺少的值当成零。对多次读取，先核对构筑名、武器组和计算修订号 `revision`。
+
+## 交易查询格式
+
+以本版 PoB 0.27.0 的 `TradeQueryRequests`、`TradeQueryGenerator`、`TradeHelpers` 和 `Data/TradeSiteStats` 为准。交易站内部格式可能变化，详见 [GGG 开发者文档与使用限制](https://www.pathofexile.com/developer/docs)。这里复用 PoB 的交易集成，不提供可独立调用的外部凭据。
+
+| PoB 操作 | 输入及步骤 | 输出 |
+| --- | --- | --- |
+| `FetchLeagues` | 固定 `poe2`，保留同服赛季 | `leagues[].id` 是查询用的英文原值 |
+| `PerformSearch` | 赛季单独传入。请求体为 `{"query":{…},"sort":{…}}`，默认价格升序 | `id`、`total`、按排序返回的挂牌 ID |
+| `FetchResults` | 用本次查询编号和选中区段的挂牌 ID 取详情，每次最多 10 件 | `items[].id`、`indexed`、`price`、`item`，以及可选的 `preview` |
+
+先用 `trade_leagues` 确认赛季，再用 `trade_stats` 确认词条。以下示例在指定赛季搜索需求等级不超过 81、最大生命至少 100、混沌抗性至少 20%、标价不超过 5 神圣石的非传奇胸甲。示例只是筛选条件，不代表有货。按需替换赛季。
+
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 5,
+  "method": "tools/call",
+  "params": {
+    "name": "trade_search",
+    "arguments": {
+      "league": "Conquerors of Wraeclast",
+      "slot": "Body Armour",
+      "limit": 5,
+      "offset": 0,
+      "query": {
+        "status": {"option": "securable"},
+        "filters": {
+          "type_filters": {"filters": {"category": {"option": "armour.chest"}, "rarity": {"option": "nonunique"}}},
+          "req_filters": {"filters": {"lvl": {"max": 81}}},
+          "trade_filters": {"filters": {"price": {"option": "divine", "max": 5}}}
+        },
+        "stats": [{"type": "and", "filters": [
+          {"id": "explicit.stat_3299347043", "value": {"min": 100}},
+          {"id": "explicit.stat_2923486259", "value": {"min": 20}}
+        ]}]
+      },
+      "sort": {"price": "asc"}
+    }
+  }
+}
+```
+
+`slot` 取自当前装备组中的英文部位名，仅控制本地试穿。网站搜索部位仍由 `category` 控制。服务端返回的标价以 `price.amount` 和 `price.currency` 为准，`zh`、`tw` 仅用于显示。不要直接相加不同通货。挂牌可能随时失效，`total` 包含未取回的条目，已下架或无价格的条目可能缺失。返回链接可重新核对。单件预览使用 PoB 现有替换计算器，`compatible` 表示部位适配，仍须检查等级、属性需求、精魂、插槽、条件覆盖和多件联动。比较多个物品时应在构筑副本中完整复算。
+
+## 终端自检与恢复
+
+先按上文开启并保存。每条请求单独一行，单行上限 64 KiB。普通 MCP 客户端自行完成初始化。
+
+```sh
+"/Applications/PoB2 Bilingual.app/Contents/MacOS/pob2-mcp" <<'JSON'
+{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-11-25","capabilities":{},"clientInfo":{"name":"check","version":"1"}}}
+{"jsonrpc":"2.0","method":"notifications/initialized"}
+{"jsonrpc":"2.0","id":2,"method":"tools/list"}
+{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"get_build","arguments":{"section":"overview"}}}
+{"jsonrpc":"2.0","id":4,"method":"tools/call","params":{"name":"trade_stats","arguments":{"text":"混沌抗性","type":"explicit","limit":3}}}
+JSON
+```
+
+- 出现 `-32002` 时检查双语版是否运行、设置是否已保存，关闭重复实例后重试。切换构筑途中请等计算结束。
+- 出现 `-32602` 时根据 `tools/list` 修正工具名和参数。工具执行失败会返回 `isError: true`，未授权请回交易窗口重新登录。
+- 查询期间切换构筑会使当前请求失效。遵守 PoB 的速率限制和返回的等待时间。单次交易等待约 35 秒，超时后稍后重试。结果为空时先核对赛季、物品类型、词条与价格单位。

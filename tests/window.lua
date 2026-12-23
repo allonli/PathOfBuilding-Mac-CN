@@ -3,7 +3,8 @@ local frame, drawText = launch.OnFrame, CN.rawDraw
 local pages = {"Calcs", "ModeTip", "Enemy", "Crit", "Items", "Tree", "Config", "Mods", "NoMods", "FindMods",
 	"Skills", "Notes", "Compare", "Import", "Platform", "Reading", "NoCharacter", "Character", "Party",
 	"Options", "Cancel", "English", "Both", "Traditional", "TwCalcs", "TwCrit", "TwItems", "TwTree", "BothTW", "DualItems", "Chinese",
-	"InputCalc", "InputRare", "InputMods", "InputNotes"}
+	"InputCalc", "InputRare", "InputMods", "InputNotes",
+	"TradeLeague", "TradeHelp", "TradeOptions", "TradeResult"}
 local modes = {English=2, Both=3, Chinese=1, Traditional=4, BothTW=5}
 local report = assert(io.open(os.getenv("HOME") .. "/observed.tsv", "w"))
 local fixture = io.open(os.getenv("HOME") .. "/build.xml")
@@ -59,7 +60,28 @@ end
 
 local function enter(b, scene)
 	if scene:find("^Input") then return end
-	if scene == "BuildSkills" then
+	if scene == "TradeLeague" then
+		b.controls.modeItems:Click()
+		local q = b.itemsTab.tradeQuery
+		q.pbRealm, q.realmDropList = "poe2", {"PoE 2"}
+		q.pbCurrencyConversion.poe2 = { timestamp=os.time() }
+		q.allLeagues.poe2 = {"Conquerors of Wraeclast", "HC Conquerors of Wraeclast", "Standard", "Hardcore"}
+		q.itemsTab.leagueDropList = q.allLeagues.poe2
+		q.pbLeague = q.allLeagues.poe2[1]
+		b.itemsTab.controls.priceDisplayItem:Click()
+	elseif scene == "TradeHelp" then
+		b.itemsTab.tradeQuery.controls.league:OnKeyDown("ESCAPE")
+	elseif scene == "TradeOptions" then
+		b.itemsTab.tradeQuery.controls.bestButton1:Click()
+	elseif scene == "TradeResult" then
+		local c = main.popups[1].controls
+		c.maxPriceType:OnKeyDown("ESCAPE")
+		c.cancel:Click()
+		local q = b.itemsTab.tradeQuery
+		q.resultTbl[1] = {{amount=2200, currency="divine", priceType="~b/o",
+			item_string="Rarity: RARE\nWoe Slicer\nGreatsword\nQuality: 30\nImplicits: 0\nAdds 58 to 98 Physical Damage"}}
+		q:UpdateControlsWithItems(1)
+	elseif scene == "BuildSkills" then
 		b.controls.modeSkills:Click()
 	elseif scene == "ManageSkills" then
 		b.skillsTab.controls.setManage:Click()
@@ -221,6 +243,13 @@ local function tick(self)
 			local offset = list.controls.scrollBarV.offset
 			GetCursorPos = function() return x+60,y+2+list.rowHeight*(hover.group-.5)-offset end
 		end
+	elseif scene:find("^Trade") then
+		local c = b.itemsTab.tradeQuery.controls
+		local drop = scene == "TradeLeague" and c.league or scene == "TradeOptions" and main.popups[1].controls.maxPriceType
+		local control = drop or (scene == "TradeHelp" and c.bestButton1 or c.resultDropdown1)
+		local x, y = control:GetPos()
+		GetCursorPos = function() return x+15, y+6 end
+		if drop and counter == 2 then drop:OnKeyDown("LEFTBUTTON") drop:OnKeyUp("LEFTBUTTON") end
 	elseif scene == "Platform" then
 		local drop = b.importTab.controls.accountRealm
 		local x, y = drop:GetPos()

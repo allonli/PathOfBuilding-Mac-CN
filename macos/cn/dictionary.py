@@ -35,6 +35,10 @@ def generate(data, target):
                     names[name] = choices[0]
             if not re.search("[一-鿿]", zh):
                 continue
+            # 交易下拉框按英文全名取词，返回的价格用短代码，二者共用同一份地区文本。
+            if name.endswith(" orb") or name.startswith("orb of ") or name in (
+                    "mirror of kalandra", "conquerors of wraeclast", "artificer's orb"):
+                rows["currency" if name != "conquerors of wraeclast" else "league", name] = zh
             # 与 Poe2Glossary/build_data.py 的英文词条标识一致，避免同名跨类别错配。
             key = "csv-" + hashlib.sha1(name.encode()).hexdigest()[:12]
             for entry in catalog.get(key, []):
@@ -89,6 +93,14 @@ def generate(data, target):
                 continue
             en, zh = line.split("\t")
             rows["ui", compact(en).lower()] = zh
+    for section in ("trade", "trade_mods"):
+        for line in Path(__file__).with_name(section + ".tsv").read_text().splitlines():
+            if not line.strip():
+                continue
+            en, zh = line.split("\t")
+            if section == "trade_mods" and en.count("#") != zh.count("#"):
+                raise ValueError(f"交易词缀占位符不匹配 {en}")
+            rows[section, compact(en).lower()] = zh
     for source in ("tree_tw.tsv", "skills_tw.tsv"):
         for line in Path(__file__).with_name(source).read_text().splitlines():
             kind, name, value = line.split("\t")
@@ -100,7 +112,7 @@ def generate(data, target):
     lines = []
     for (kind, name), zh in sorted(rows.items()):
         variant = tw.get((kind, name), "")
-        if not variant and kind in ("class", "gem", "node", "item", "monster", "tag"):
+        if not variant and kind in ("class", "gem", "node", "item", "monster", "tag", "currency", "league"):
             variant = names.get(name, "")
         lines.append("\t".join((kind, name, compact(zh), compact(variant))))
     dest = target / "dictionary.tsv"

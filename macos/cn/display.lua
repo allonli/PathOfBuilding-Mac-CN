@@ -44,6 +44,13 @@ function CN.modLine(text)
 end
 
 local function dynamic(key)
+	local slot, index = key:match("^(%a+) Rune (%d+):$")
+	if slot then
+		local name = ({Body="胸甲", Boots="鞋子", Gloves="手套", Helmet="头盔", Weapon="武器"})[slot]
+		if name then return name .. "符文 " .. index .. "：" end
+	end
+	local unused = key:match("^(.-) %(Unused%)$")
+	if unused then return CN.items(unused) .. "（未使用）" end
 	local warnings = key:match("^(%d+) Warnings?$")
 	if warnings then return warnings .. " 条警告" end
 	local points, set = key:match("^You have (%d+) Weapon set (%d+) passives available$")
@@ -95,7 +102,10 @@ end
 local function line(text, tooltip, measuring)
 	local key = plain(text)
 	if not key:find("%a") then return text end
+	if key:find("MCP",1,true) and (key == "MCP" or key:find("[\228-\233]")) then return text end
 	if key:find("://",1,true) or key:match("^0x%x+$") or key:match("^/[%w_]+/") then return text end
+	local trade = CN.tradeLine(key)
+	if trade then return CN.ui(text, prefix(text) .. trade) end
 	if CN.bilingual() then
 		if not tooltip then return text end
 		local result = CN.items(text)
@@ -116,6 +126,11 @@ local function line(text, tooltip, measuring)
 	if result == text then result = CN.calcs(text) end
 	if result ~= text and not plain(result):find("%a%a") then return result end
 	if result == text and not key:find("[\228-\233]") then
+		-- 旧版宝石的换行片段会带额外空格，明细还会在数值和单位间插入颜色码。
+		if key ~= text and key:find("%d") then
+			local stat = CN.stat(key)
+			if stat ~= key then return p .. stat end
+		end
 		local value = static(key) or static((key:gsub(":$","")))
 		if value then return p .. value .. (key:sub(-1)==":" and "：" or "") end
 	end

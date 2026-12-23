@@ -1,0 +1,110 @@
+# Charm Slot (Global)	护符插槽数量 #（全局）
+# Crafted Modifiers	# 条工艺词缀
+# Desecrated Modifiers	# 条亵渎词缀
+# Desecrated Prefix Modifiers	# 条亵渎前缀
+# Desecrated Suffix Modifiers	# 条亵渎后缀
+# Empty Modifiers	# 条空余词缀
+# Empty Prefix Modifiers	# 条空余前缀
+# Empty Suffix Modifiers	# 条空余后缀
+# Enchant Modifiers	# 条附魔词缀
+# Fractured Modifiers	# 条分裂词缀
+# Implicit Modifiers	# 条固定词缀
+# Modifiers	# 条词缀
+# Prefix Modifiers	# 条前缀
+# Suffix Modifiers	# 条后缀
+# Unrevealed Modifiers	# 条未揭示词缀
+# Unrevealed Prefix Modifiers	# 条未揭示前缀
+# Unrevealed Suffix Modifiers	# 条未揭示后缀
+# to Accuracy Rating (Local)	命中值 #（局部）
+# to Armour (Local)	护甲 #（局部）
+# to Evasion Rating (Local)	闪避值 #（局部）
+# to maximum Energy Shield (Local)	能量护盾上限 #（局部）
+# total Elemental Resistances	元素抗性合计 #
+# total Resistances	抗性合计 #
+# uses remaining (Tablets)	剩余使用次数 #（石板）
+#% chance to Intimidate enemies in your Presence on kill	击杀时有 #% 的几率威吓在场范围内的敌人
+#% chance to Sunder Fully Broken Armour on hit	击中时有 #% 的几率击碎完全破甲的护甲
+#% chance when collecting an Elemental Infusion to gain an additional Elemental Infusion of the same type	拾取元素灌注时有 #% 的几率额外获得一个同类元素灌注
+#% increased Armour (Local)	护甲提高 #%（局部）
+#% increased Attack Speed (Local)	攻击速度提高 #%（局部）
+#% increased Block chance (Local)	格挡率提高 #%（局部）
+#% increased Broken Stance Magnitude	破碎姿态效果提高 #%
+#% increased Cold Damage if you've collected a Cold Infusion in the past 8 seconds	若过去 8 秒内拾取过冰霜灌注，冰霜伤害提高 #%
+#% increased Duration (Charm)	持续时间延长 #%（护符）
+#% increased Duration of Bleeding on You	你身上的流血持续时间延长 #%
+#% increased Evasion Rating (Local)	闪避值提高 #%（局部）
+#% increased Fire Damage if you've collected a Fire Infusion in the past 8 seconds	若过去 8 秒内拾取过火焰灌注，火焰伤害提高 #%
+#% increased Lightning Damage if you've collected a Lightning Infusion in the past 8 seconds	若过去 8 秒内拾取过闪电灌注，闪电伤害提高 #%
+#% increased Minion Damage per different Command Skill used in the past 15 seconds	过去 15 秒内每使用一种不同的指令技能，召唤生物伤害提高 #%
+#% increased Poison Duration on you	你身上的中毒持续时间延长 #%
+#% increased Projectile Range	投射物射程提高 #%
+#% increased duration of Ailments on you	你身上的异常状态持续时间延长 #%
+#% total increased maximum Energy Shield	能量护盾上限总提高 #%
++# total maximum Energy Shield	能量护盾上限合计 +#
++# total maximum Life	生命上限合计 +#
++# total maximum Mana	魔力上限合计 +#
++# total to Attributes	属性合计 +#
++# total to Dexterity	敏捷合计 +#
++# total to Intelligence	智慧合计 +#
++# total to Strength	力量合计 +#
++# total to all Attributes	全属性合计 +#
++#% total Elemental Resistance	元素抗性合计 +#%
++#% total Resistance	抗性合计 +#%
++#% total to Chaos Resistance	混沌抗性合计 +#%
++#% total to Cold Resistance	冰霜抗性合计 +#%
++#% total to Fire Resistance	火焰抗性合计 +#%
++#% total to Lightning Resistance	闪电抗性合计 +#%
++#% total to all Elemental Resistances	所有元素抗性合计 +#%
+Aimed Shot	精准射击
+Ambushing Hits are Corrupting	伏击造成腐化
+Ambushing Hits with this Weapon are Corrupting	此武器的伏击造成腐化
+Ambushing Hits with this weapon Break # Armour	此武器的伏击粉碎 # 点护甲
+Ambushing Hits with this weapon have +#% chance to inflict Bleeding	此武器的伏击造成流血的几率 +#%
+Ambushing Strikes are Lunaris Boosted	伏击打击获得月影加持
+Ammunition Skills load #% increased number of Bolts	弹药技能装填的弩箭数量提高 #%
+Attack Hits apply Incision	攻击击中施加创口
+Bolts Pierce # additional target	弩箭额外穿透 # 个目标
+Bow Rain Skills fire #% increased number of Projectiles	弓箭雨技能发射的投射物数量提高 #%
+Buried Blades are Ancestrally Boosted	埋藏的刀刃获得先祖加持
+Culling Strike against Unique Enemies	对传奇敌人具有终结效果
+Damage of Ambushing Hits with this weapon is Lucky	此武器的伏击伤害为幸运
+Every second, gain a Verisium Infusion	每秒获得一次维金灌注
+Extracts an additional Impale on Hit	击中时额外抽取一次穿刺
+Gain # Reckoning when Hit by an Enemy	被敌人击中时获得 # 点清算
+Gain # Tailwind when you enter Stealth	进入潜行时获得 # 层提速尾流
+Gain 1 Tailwind after expending a total of # Combo	累计消耗 # 点连击后获得 1 层提速尾流
+Generate # Glory when Hit by an Enemy	被敌人击中时产生 # 点荣耀
+Grants #% of this item's Armour to Allies in your Presence	为在场范围内的友军提供此物品 #% 的护甲
+Hits have #% chance to refresh Bleeding Duration	击中有 #% 的几率刷新流血持续时间
+Hits have #% increased Critical Hit Chance against you	对你造成的击中暴击率提高 #%
+Impales # time on Hit with Slam Skills	重击技能击中时穿刺 # 次
+Impales inflicted with this Weapon are Electrified	此武器施加的穿刺带电
+Increases and Reductions to Cold and Fire Damage in Radius are transformed to apply to Lightning Damage	范围内冰霜和火焰伤害的增减改为作用于闪电伤害
+Increases and Reductions to Cold and Lightning Damage in Radius are transformed to apply to Fire Damage	范围内冰霜和闪电伤害的增减改为作用于火焰伤害
+Increases and Reductions to Fire and Lightning Damage in Radius are transformed to apply to Cold Damage	范围内火焰和闪电伤害的增减改为作用于冰霜伤害
+Inflict Haunted for # second on Blinding an enemy	致盲敌人时施加怨灵缠身，持续 # 秒
+Legacy of Gold	黄金遗产
+Legacy of Granite	坚岩遗产
+Legacy of Ruby	红玉遗产
+Legacy of Sapphire	蓝玉遗产
+Legacy of Silver	白银遗产
+Legacy of Stibnite	黑锑遗产
+Legacy of Sulphur	硫磺遗产
+Legacy of Topaz	黄玉遗产
+Mark Skills have +# to Limit	印记技能上限 +#
+Notable Passive Skills in Radius also grant #% increased Slowing Potency of Debuffs on You	范围内的核心天赋额外提供：你受到的减益减速强度提高 #%
+Notable Passive Skills in Radius also grant Charms gain # charge per Second	范围内的核心天赋额外提供：护符每秒获得 # 次充能
+Notable Passive Skills in Radius also grant Hits have #% increased Critical Hit Chance against you	范围内的核心天赋额外提供：对你造成的击中暴击率提高 #%
+Purifies on Killing Blow	击杀时净化
+Recover #% of Maximum Life when you expend at least 10 Combo	消耗至少 10 点连击时恢复 #% 生命上限
+Recover #% of Maximum Mana when you expend at least 10 Combo	消耗至少 10 点连击时恢复 #% 魔力上限
+Recover #% of maximum Mana on Kill (Jewel)	击杀时恢复 #% 魔力上限（珠宝）
+Runic Ward recovery can Overflow maximum Runic Ward	符文结界的恢复量可超出上限
+Skills have #% chance to not remove Elemental Infusions but still count as consuming them if you've lost an Archon Buff in the past 6 seconds	若过去 6 秒内失去过执政官增益状态，技能有 #% 的几率保留元素灌注，仍视为已消耗
+Small Passive Skills in Radius also grant Attack Hits apply Incision	范围内的小型天赋额外提供：攻击击中施加创口
+Small Passive Skills in Radius also grant Dazes on Hit	范围内的小型天赋额外提供：击中造成恍惚
+Unblockable	无法被格挡
+Warcries grant # Rage per 5 Power of Enemies in range	战吼范围内的敌人每有 5 点威力，获得 # 点怒火
+You can apply # additional Curses	你可以额外施加 # 个诅咒
+Your Sand Disks deal #% more Damage against Frozen enemies	你的沙盘对冻结敌人造成的伤害总增 #%
+Your Strikes are Holyflame Boosted once every # seconds	你的打击每隔 # 秒获得一次圣焰加持

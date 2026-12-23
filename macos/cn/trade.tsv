@@ -1,0 +1,112 @@
+Trader	交易装备
+PoE 2	流放之路 2
+Realm:	游戏：
+Authenticated	已授权
+Not authenticated	未授权
+Fetch Pages	获取页数
+Specify maximum number of item pages to retrieve per search from PoE Trade.	设置每次搜索最多读取多少页交易结果。
+Each page fetches up to 10 items.	每页最多读取 10 件物品。
+Acceptable Range is: 1 to 10	可选范围为 1 至 10 页。
+Instant buyout	一口价
+Instant buyout and in person	一口价或当面交易
+In person (online in league)	当面交易（赛季内在线）
+In person (online)	当面交易（在线）
+Any (includes offline)	全部（含离线）
+The Trader feature supports two modes of operation depending on the authorization availability.	交易功能分为已授权和未授权两种模式。
+You can click this button to authorize PoB by logging in.	点击此按钮登录并授权构筑助手。
+Session Mode	已授权
+- Requires authorization on pathofexile.com.	需在游戏官网完成授权。
+- You can search, compare, and quickly import items without leaving Path of Building.	可直接在构筑助手中搜索、对比并导入物品。
+- You can select an item and search it directly.	可选中一件物品直接搜索。
+- You can generate and perform searches for the private leagues you are participating.	可在自己已加入的私人赛季中创建并执行搜索。
+No Session Mode	未授权
+- Doesn't require authorization.	无需登录授权。
+- You cannot search and compare items in Path of Building.	无法在构筑助手内搜索或对比交易物品。
+- You can generate weighted search URLs but have to visit the trade site and manually import items.	可生成加权搜索链接，前往交易网站查看后手动导入物品。
+- You can only generate weighted searches for public leagues. (Generated searches can be modified	只能为公开赛季生成加权搜索链接。你也可以在交易网站上
+on trade site to work on other leagues and realms)	修改链接对应的赛季或平台。
+Adjust search weights	调整搜索权重
+Sorts the weights by the stats selected multiplied by a value	按选定属性的变化和各自权重计算综合评分。
+Currently sorting by:	当前属性权重：
+(Highest) Stat Value	属性提升从高到低
+Stat Value / Price	属性提升与价格之比
+(Lowest) Price	价格从低到高
+(Highest) Weighted Sum	加权总和从高到低
+Weighted Sum searches will always sort using descending weighted sum	交易网站先按加权总和从高到低返回物品。
+Additional post filtering options can be done these include:	收到结果后，可在本地重新排序。
+Highest Stat Value - Sort from highest to lowest Stat Value change of equipping item	属性提升：按替换后的属性提升幅度降序排列。
+Highest Stat Value / Price - Sorts from highest to lowest by estimated Stat Value per currency	性价比：按单位通货带来的属性提升降序排列。
+Lowest Price - Sorts from lowest to highest price of retrieved items	最低价格：按返回物品的价格升序排列。
+Highest Weight - Displays the order retrieved from trade	加权总和：保留交易网站返回的顺序。
+Other trades:	其他交易：
+Find best	查找升级
+Creates a weighted search to find the highest Stat Value items for this slot.	根据属性权重，搜索能为此栏位带来最大提升的装备。
+Note that even if you are authenticated, you can click this button again to show the search link.	已授权时，再次点击此按钮即可显示搜索链接。
+If you have additional requirements that the trade tool doesn't cover (e.g. Adorned Magic jewels),	如需额外条件（例如搭配「浮华」的魔法珠宝），可在交易网站上补充。
+you can add them, copy the link here, and press "Price Item" to evaluate the items.	再把链接粘贴到这里，点击「评估装备」对比结果。
+Price Item	评估装备
+Searching...	搜索中…
+Import Item	导入装备
+<< Search	返回搜索
+Whisper	复制密语
+Copies the item purchase whisper to the clipboard	将购买物品的密语复制到剪贴板。
+Opens the search page to show the item	在交易网站查看这件物品。
+Control + click to open in web-browser	按住 ⌘ 或 ⌃ 点击，在浏览器中打开。
+You must log in to use the search feature	请先登录并授权，再进行搜索。
+Requires an active Jewel Socket	需要已激活的珠宝插槽
+Requires an active Jewel Socket.	需要已激活的珠宝插槽。
+Score Breakdown:	评分明细：
+Total Price:	总价：
+Stat Weight Multipliers	属性权重
+Click to modify this stats weight multiplier.	点击调整此属性的权重。
+Query Options	搜索条件
+Corrupted Mods:	腐化词缀：
+Includes corruption implicit modifiers in the weighted sum.	将腐化固定词缀计入加权总和。
+Note that there is a maximum search filter count which means this might cause other weights to not be included.	搜索条件数量有上限，勾选后部分其他词缀可能无法参与加权。
+Mirrored Items:	镜像物品：
+Rune Behaviour:	符文处理：
+Anoint Behaviour:	涂油处理：
+Controls how augments are used in the search.	设置搜索和评估装备时如何处理镶嵌物。
+Copy Current: augments in weights are skipped and augments are replaced with the current augments when possible.	沿用当前：忽略候选物品的镶嵌物，尽量使用当前装备上的镶嵌物。
+Usually the best opinion as this ensures the augments makes sense for your build.	通常建议使用此选项，便于在相同镶嵌条件下比较。
+Keep: augments will be included in weights and will not be changed on items.	保留：按交易物品的原有镶嵌物计算权重。
+Best used when you value an augment greatly, and cannot add it yourself.	适合需要特定镶嵌物且无法自行添加的情况。
+Remove: augments are completely ignored, and removed from items.	移除：忽略并移除候选装备的镶嵌物。
+Controls how anoints are used in the search.	设置搜索和评估装备时如何处理涂油。
+Copy Current: anoints are replaced with the current anoint when possible.	沿用当前：尽量使用当前装备的涂油。
+Usually the best opinion as this ensures the anoint makes sense for your build.	通常建议使用此选项，便于在相同涂油条件下比较。
+Keep: anoints will not be changed on items.	保留：使用交易物品原有的涂油。
+Best used when you cannot add one yourself. Note that weights cannot be generated for anoints.	适合不能自行涂油的情况。涂油无法参与加权。
+Remove: anoints are completely ignored, and removed from items.	移除：忽略并移除候选装备的涂油。
+Copy Current	沿用当前
+Jewel Slot:	珠宝插槽：
+Jewel Type:	珠宝类型：
+Max Price:	最高价格：
+Exalted Orb Equivalent	等值崇高石
+The trade site will filter out listings with other currencies,	指定最高价并选择具体通货时，交易网站会排除其他通货标价的物品。
+if anything other than "Exalted Orb Equivalent" is chosen and a maximum is specified.	选择「等值崇高石」则会按折算价格筛选。
+Max Level:	最高需求等级：
+# of Empty Sockets:	空插槽数量：
+Stat to Sort By:	排序属性：
+Required Stats	必选词缀
+Blocked Stats	排除词缀
++ Add Required Stat	＋ 添加必选词缀
++ Add Blocked Stat	＋ 添加排除词缀
+Execute	执行搜索
+Calculating Mod Weights...	正在计算词缀权重…
+Please Wait	请稍候
+No Matching Results Found	没有符合条件的物品
+No compatible items found for this slot.	没有适合此栏位的物品。
+Could not generate search, found no mods to search for	没有可用于搜索的词缀，请调整权重。
+Currency rates unavailable. Falling back to Stat Value sort.	暂时无法读取汇率，已按属性提升排序。
+Authorization is invalid. Please Re-Log and reset	授权已失效，请重新登录并重试。
+Please re-authenticate	请重新授权
+Failed to Get Trade response	无法读取交易搜索结果
+Could not decode static trade data	无法解析通货列表
+Malformed CX API response	通货兑换数据格式异常
+Failed to process CX response	无法处理通货汇率
+Invalid URL	交易链接无效
+URL is malformed	链接格式有误，请粘贴完整的交易搜索链接
+Error: No Matching Results Found	没有符合条件的物品
+Error: URL is malformed	链接格式有误，请粘贴完整的交易搜索链接
+Fetch Pages:	获取页数：

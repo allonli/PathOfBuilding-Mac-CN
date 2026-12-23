@@ -1,18 +1,8 @@
-local leagues = {
-	All = "全部", Standard = "标准", Hardcore = "专家",
-	Conqueror = "征服者", Conquerors = "征服者", ["The Conquerors"] = "征服者",
-	["SSF Standard"] = "独狼标准", ["SSF Hardcore"] = "独狼专家",
-	["Hardcore Conquerors"] = "专家征服者", ["HC Conquerors"] = "专家征服者",
-	["SSF Conquerors"] = "独狼征服者", ["HC SSF Conquerors"] = "独狼专家征服者",
-}
-
-local function leagueLabel(name)
-	return CN.ui(name, leagues[name])
-end
+local leagueLabel = CN.tradeLeague
 
 local function importAliases(row)
 	if row.realmCode == "poe2" then return "流放之路 2 流亡黯道 2" end
-	local league = leagues[row.cnLeague or row.label] or ""
+	local league = CN.leagueName(row.cnLeague or row.label) or ""
 	return league .. " " .. CN.toTraditional(league) .. " " .. CN.aliasText("class", row.cnClass or "")
 end
 

@@ -32,6 +32,8 @@ def patch(src):
     main = src / "Modules/Main.lua"
     text = patch_options(main.read_text())
     text = one(text, 'function main:OnFrame()', 'function main:OnFrame()\n\tCN.poll()')
+    text = one(text, 'self:CallMode("OnFrame", self.inputEvents, self.viewPort)',
+               'self:CallMode("OnFrame", self.inputEvents, self.viewPort)\n\tCN.pollMcp(self)')
     first = text.index("\tif launch.devMode or (GetScriptPath()")
     last = text.index("\tself.buildSortMode", first)
     text = text[:first] + '\tself.userPath = os.getenv("POB_MAC_USER_DIR") .. "/Profile/"\n\n' + text[last:]
@@ -60,11 +62,48 @@ def patch(src):
 		return process(self, events, viewPort)
 	end''')
     main.write_text(text)
+    edit("Classes/TradeQueryRequests", [
+        # 查询与取回之间可能下架，按请求批次而非商品数量判定完成。
+        ('local max_block_size = 10', '''local max_block_size = 10
+	if quantity_found == 0 then return callback({}) end
+	local remaining = math.ceil(quantity_found / max_block_size)'''),
+        ('if #items >= quantity_found then', 'remaining = remaining - 1\n\t\t\tif remaining == 0 then'),
+        ('for _, trade_entry in pairs(response.result) do', '''for _, trade_entry in pairs(response.result) do
+				if trade_entry.item and trade_entry.listing and trade_entry.listing.price then'''),
+        ('trader = trade_entry.listing.account.name,', 'trader = trade_entry.listing.account and trade_entry.listing.account.name or "",'),
+        ('local function processLine(modLine)', '''local function processLine(modLine)
+					if type(modLine) == "string" then return escapeGGGString(modLine) end'''),
+        ('id = trade_entry.id\n\t\t\t\t})', 'id = trade_entry.id, indexed = trade_entry.listing.indexed\n\t\t\t\t})\n\t\t\t\tend'),
+        ('weight = trade_entry.item.pseudoMods and pseudoModLine:match', 'weight = type(pseudoModLine) == "string" and pseudoModLine:match'),
+        ('errMsg = json_data and json_data.error or "Failed to parse trade leagues JSON"',
+         'return callback({}, "Failed to parse trade leagues JSON")'),
+        ('if not json_data or json_data.error then', 'if not json_data or json_data.error or not json_data.result then'),
+    ])
+    edit("Classes/TradeQuery", [
+        ('self.controls.league:SetSel(self.pbLeagueIndex)\n\tself.controls.league.enabled',
+         '''self.controls.league.cnDrawRow = CN.drawTradeRow
+	self.controls.league.cnSearchText = function(name) return CN.leagueName(name) end
+	self.controls.league:SetSel(self.pbLeagueIndex)
+	self.controls.league.enabled'''),
+        ('label = colorCodes[item.rarity] .. item.name .. price,',
+         '''label = colorCodes[item.rarity] .. item.name .. price,
+				itemName = item.name, baseName = item.baseName, colour = colorCodes[item.rarity],
+				amount = result.amount, currency = result.currency,'''),
+        ('controls["resultDropdown"..row_idx].enableDroppedWidth = true',
+         '''controls["resultDropdown"..row_idx].cnDrawRow = CN.drawTradeRow
+	controls["resultDropdown"..row_idx].enableDroppedWidth = true'''),
+    ])
+    edit("Classes/TradeQueryGenerator", [
+        ('{ label = text, tradeId = modData.tradeMod.id }', 'CN.tradeModRow(text, modData.tradeMod, modType)'),
+        ('{ label = s_format(colorCodes.MEMORY .. "%s ^7(Pseudo)", entry.text), tradeId = entry.id }',
+         'CN.tradeModRow(s_format(colorCodes.MEMORY .. "%s ^7(Pseudo)", entry.text), entry, "Pseudo")'),
+        ('dropdown:SetList({})', 'dropdown.cnSearchText = function(entry) return entry.aliases end\n\t\tdropdown:SetList({})'),
+    ])
     launch = src / "Launch.lua"
     text = one(launch.read_text(), 'APP_NAME = "Path of Building (PoE2)"', 'APP_NAME = "PoB2 Bilingual"')
     text = one(text, 'function launch:OnFrame()', 'function launch:OnFrame()\n\tCN.attachInput()')
     text = one(text, 'function launch:OnChar(key)', 'function launch:OnChar(key)\n\tkey = CN.inputChar(key)')
-    text = one(text, 'function launch:OnExit()', 'function launch:OnExit()\n\tCN.detachInput()\n\tCN.shutdown()')
+    text = one(text, 'function launch:OnExit()', 'function launch:OnExit()\n\tCN.enableMcp(false)\n\tCN.detachInput()\n\tCN.shutdown()')
     first = text.index("function launch:CheckForUpdate(inBackground)")
     last = text.index("function launch:ShowPrompt", first)
     # 直接应用上游清单会覆盖本地化文件，固定此构建的核心版本。
@@ -131,6 +170,13 @@ end
          'tooltip:AddLine(fontSizeBig, colorCodes.MAGIC..CN.stat(line), "FONTIN SC")'),
     ])
     edit("Classes/ItemsTab", [
+        # 导出快照时只生成文本，不能重新解析并替换用户的物品实例。
+        ('item:BuildAndParseRaw()\n\t\tt_insert(child, item.raw)', '''if xml.cnSnapshot then
+			t_insert(child, item:BuildRaw())
+		else
+			item:BuildAndParseRaw()
+			t_insert(child, item.raw)
+		end'''),
         ('rarityCode..item.title, "FONTIN SC"', 'rarityCode..CN.name("item", item.title), "FONTIN SC"'),
         ('rarityCode..item.baseName:gsub(" %(.+%)",""),', 'rarityCode..CN.name("item", (item.baseName:gsub(" %(.+%)",""))),'),
         ('item.namePrefix..item.baseName:gsub(" %(.+%)","")..item.nameSuffix,',

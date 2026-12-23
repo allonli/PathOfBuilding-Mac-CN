@@ -20,6 +20,8 @@ def verify(report, build=None):
         scenes[name] = scenes.get(name, "") + text + "\n"
         if name not in ("English", "Both", "BothTW", "DualItems"):
             visible = re.sub(r"[⌃⌘][A-Z]|0x[0-9A-Fa-f]{6}", "", text)
+            if name == "Options":
+                visible = visible.replace("MCP", "")
             assert not re.search(r"[a-zA-Z]|正在翻[译譯]|未通[过過]校[验驗]", visible), row
     for name, term in {
         "InputCalc": "暴击", "InputRare": "+4 混沌弓，狂热之弓",
@@ -73,6 +75,10 @@ def verify(report, build=None):
         print(f"原生窗口简繁各通过三个入口的 {len(groups)} 组、{len(gems)} 个宝石名称和品质框悬停，平台菜单及空列表重试通过。")
         return
     for name, expected in {
+        "TradeLeague": ["瓦尔克拉斯征服者", "专家", "标准"],
+        "TradeHelp": ["查找升级", "根据属性权重", "评估装备"],
+        "TradeOptions": ["腐化词缀", "符文处理", "等值崇高石", "神圣石", "卡兰德的魔镜", "空插槽数量"],
+        "TradeResult": ["2200 神圣石", "评分明细", "综合评分", "权重 1.00", "权重 0.50"],
         "Calcs": ["技能详情", "计算模式", "技能击中伤害", "所有类型", "主手暴击率", "主手命中值"],
         "Character": ["征服者", "试剑", "武器大师 81 级"],
         "ModeTip": ["本页的属性计算", "左侧属性栏", "城镇", "藏身处", "猛攻", "敌人抗性"],
@@ -125,7 +131,7 @@ def main(build=None):
         with (folder / "run.log").open("w+") as log:
             try:
                 run(app / "Contents/MacOS/PoB2 Bilingual", env=dict(os.environ, HOME=str(home)),
-                    stdout=log, stderr=subprocess.STDOUT, timeout=180 if build else 60)
+                    stdout=log, stderr=subprocess.STDOUT, timeout=360 if build else 150)
             except subprocess.SubprocessError:
                 log.seek(0)
                 print(log.read()[-1500:])

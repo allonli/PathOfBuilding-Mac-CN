@@ -62,7 +62,7 @@ def run(src, app, temp, mode, case=None):
     if mode == "both" and case is None:
         for check in ("language", "tree", "items", "screens", "character", "keys", "sidebar",
                       "modtable", "buffs", "formulas", "modbrowser", "groups",
-                      "editing", "dropdown", "itemsearch", "searchpanels"):
+                      "editing", "dropdown", "itemsearch", "searchpanels", "trade"):
             script += (ROOT / "tests" / (check + ".lua")).read_text() + "\n"
     script += CASE if case is None else case
     if mode == "both" and case is None:

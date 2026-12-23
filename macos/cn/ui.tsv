@@ -203,3 +203,81 @@ Crit	暴击
 Final	最终值
 Boosted Strike	强化打击
 Zerphi's Legacy	泽佛伊的遗产
+Allocates The Wild Cat	配置野猫
+Always Ignites	必定点燃
+Armageddon Scar	末日伤痕
+Basic Attack	普通攻击
+Been Hit Recently	近期被击中
+Bells	钟
+Blind	致盲
+Bolt	闪电束
+Bramble League	荆棘联盟
+Breachlord	裂隙领主
+Cannot cause Stun Buildup	无法造成晕眩积蓄
+Chaos Damage from Hits with Supported Skills also Contributes to Freeze Buildup	被辅助技能击中的混沌伤害也计入冻结积蓄
+Chaos Damage from Hits with Supported Skills also Contributes to Shock Chance	被辅助技能击中的混沌伤害也计入感电几率
+Converted to Cold Damage	转化为冰霜伤害
+Converted to Lightning Damage	转化为闪电伤害
+Cooldown Recovery	冷却恢复
+Cooldown does not recover during Buff effect	增益生效期间不恢复冷却时间
+Craiceann's Rune of Warding	克雷西亚的守护符文
+Crystal	水晶
+Deal No Damage	不造成伤害
+Dire Knot	恐惧之结
+Eagle Cry	鹰啸
+Enemies Explode	敌人爆炸
+Enemies you Shatter explode	被你击碎的敌人会爆炸
+Experimenter's	实验者的
+Experimenter's Dousing Charm of the Surgeon	实验者的灭火护符（外科医生）
+Experimenter's Staunching Charm of the Distiller	实验者的止血护符（蒸馏师）
+Farrul's Rune of the Chase	法鲁尔的追猎符文
+Freezing Explosion	冻结爆炸
+Gain a Power Charge when expending Combo with	消耗连击点时获得一个暴击球，需
+Gem Global Quality	全局宝石品质
+Ghost Shroud gain frequency	幽灵裹布获取频率
+Greater Body Rune	高阶躯体符文
+Havoc Star	浩劫之星
+Herald Of Ash Buff	灰烬之捷增益
+Herald Of Thunder Hits	闪电之捷击中
+Hits with Supported Skills treat Enemy Monster Elemental Resistance values as inverted if Empowered	被辅助技能获得强化时，其击中会将敌方怪物的元素抗性视为反转
+Idols In Equipment	装备中的神像
+Increased Area of Effect	范围效果扩大
+Kraken Grasp	海怪之握
+Legacy of Jade	翠玉遗泽
+Legacy of Quicksilver	水银遗泽
+Living Bolt (Attack)	活体电束（攻击）
+Living Bolt (Spell)	活体电束（法术）
+Mastery	专精
+Modifiers to Cooldown Recovery Rate also apply to	冷却恢复速度的修正也作用于
+NOTE: Having any energy shield when the hit occurs grants 50% chance to avoid stun.	注意，受到击中时只要有能量护盾，就有 50% 的几率避免晕眩。
+Other Idols socketed in this item gain the benefits of their Bonded modifiers	此物品中镶嵌的其他神像也获得各自绑定词缀的效果
+Overkill damage as unscalable Fire damage	过量击杀伤害转化为不受加成的火焰伤害
+POB only applies this modifier when ES > Total incoming damage.	构筑助手仅在能量护盾大于承受的总伤害时应用此修正。
+Pandemonium Paw	混沌之爪
+Rapture Vessel	狂喜之器
+Runes Socketed In Body Armour	镶嵌在胸甲上的符文
+Seething Ultimate Life Flask of the Surgeon	沸腾的终极生命药剂（外科医生）
+Seething Ultimate Mana Flask of the Abundant	沸腾的终极魔力药剂（丰裕）
+Summons a Living Lightning which uses the Matching Living Bolt skill.	召唤一道活体闪电，使用对应的活体电束技能。
+Supported Skill Triggers Living Lightning on dealing Lightning Damage Hits	被辅助技能击中并造成闪电伤害时触发活体闪电
+Supported Skills	被辅助技能
+Supported Skills Reserve a percentage of your maximum	被辅助技能按比例保留你的最大
+Supported Skills expend all Combo on use	使用被辅助技能时消耗所有连击点
+Teleports through a target by becoming a Chaining beam that deals Lightning Attack Damage.	化作可连锁的光束，传送并穿过目标，造成闪电攻击伤害。
+Teleports through a target by becoming a Chaining beam that deals Lightning Spell Damage.	化作可连锁的光束，传送并穿过目标，造成闪电法术伤害。
+Thane Grannell's Rune of Mastery	格兰内尔领主的专精符文
+This Skill cannot cause Meta Skills to generate Energy	此技能无法使元技能产生能量
+When Hit, lose a Ghost Shroud	被击中时失去一层幽灵裹布
+While the Buff is active, automatically Block from all directions and inflict Parried to Blocked enemies	增益生效期间，自动格挡来自所有方向的攻击，并使被格挡的敌人陷入被招架状态
+You can't deal Chaos damage	你无法造成混沌伤害
+You can't deal Cold damage	你无法造成冰霜伤害
+You can't deal Fire damage	你无法造成火焰伤害
+You can't deal Lightning damage	你无法造成闪电伤害
+You can't deal Physical damage	你无法造成物理伤害
+You cannot gain Arctic Petals from this Skill's Critical Hits	此技能的暴击无法使你获得极寒花瓣
+after killing a Shocked enemy with Attack damage	在用攻击伤害击败感电敌人后
+bell appearance frequency	钟的出现频率
+of the Abundant	丰裕
+of the Surgeon	外科医生
+using Supported Skills	使用被辅助技能
+you have a Power Charge	你拥有暴击球

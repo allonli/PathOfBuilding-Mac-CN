@@ -141,3 +141,64 @@ This skill generates #% of Monster Power as Glory when you Hit with an Attack	�
 Triggers all Socketed Spells and loses all Energy on reaching maximum Energy	能量达到上限时，触发所有已镶嵌的法术并失去全部能量
 Wave radius is # metres	波浪半径为 {1} 米
 While Dual Wielding, both weapons Hit separately with #% less damage	双持时，两把武器分别击中，伤害总降 {1}%
+# Arctic Petal per Power of targets Killed with Critical Hits	暴击击败目标时，每点目标威力获得 {1} 片极寒花瓣
+# to Level of Supported Cold Skills	被辅助的冰霜技能等级 {1}
+# to Level of Supported Fire Skills	被辅助的火焰技能等级 {1}
+#% more Stun Threshold while Buff is active	增益生效期间，晕眩门槛额外提高 {1}%
+# Arctic Petals on Critically Hitting Rare or Unique targets	暴击击中稀有或传奇目标时获得 {1} 片极寒花瓣
+# metres to bell appearance radius	钟的出现半径 {1} 米
+#% of Bolt Physical Damage	闪电束物理伤害的 {1}%
+#% of Explosion Physical Damage	爆炸物理伤害的 {1}%
+#% Surpassing Chance per enemy Power to gain an Endurance Charge on Heavy Stunning with Supported Skills	被辅助技能造成重度晕眩时，每点敌人威力有 {1}% 的超额几率获得一个耐力球
+#% increased Skill Speed while total Affinity at least #	总亲和达到 {2} 时，技能速度提高 {1}%
+#% increased Skill Speed while you have a Frenzy Charge	拥有狂怒球时，技能速度提高 {1}%
+#% increased Reservation Efficiency	保留效能提高 {1}%
+#% less Stun Threshold while Buff is active	增益生效期间，晕眩门槛额外降低 {1}%
+#% more Armour, Evasion and Energy Shield while you have an Endurance Charge	拥有耐力球时，护甲、闪避值和能量护盾额外提高 {1}%
+#% less Movement Speed penalty while	移动速度惩罚额外降低 {1}%，条件为
+#% increased Critical Hit Chance while	暴击几率提高 {1}%，条件为
+#% more Stun Threshold while Buff is active per # Runic Ward spent	增益生效期间，每消耗 {2} 点符文结界，晕眩门槛额外提高 {1}%
+#% more Elemental Damage per # Affinity of any type	每有 {2} 点任意类型的亲和，元素伤害额外提高 {1}%
+A bell appears every # seconds	每 {1} 秒出现一口钟
+Attaches Shards to enemies within a # metre radius	对 {1} 米内的敌人附着碎片
+Bell duration is # seconds	钟持续 {1} 秒
+Bells appear within # metre radius of you	钟出现在你周围 {1} 米内
+Bells are destroyed after # Hit	钟被击中 {1} 次后摧毁
+Bolt impact radius is # metre	闪电束冲击半径为 {1} 米
+Buff duration is # seconds	增益持续 {1} 秒
+Chains # times	连锁 {1} 次
+Consumes # Arctic Petals to create # Ice Crystals when able	条件允许时消耗 {1} 片极寒花瓣，生成 {2} 个冰晶
+Converts #% of Physical damage to Cold damage	将 {1}% 物理伤害转化为冰霜伤害
+Deals # to # Lightning Damage	造成 {1} 至 {2} 点闪电伤害
+Enemies entering your Presence while a Supported Skill is active are Intimidated for # seconds	被辅助技能生效时，进入你周围的敌人受到威吓，持续 {1} 秒
+Gain a Ghost Shroud every # seconds	每 {1} 秒获得一层幽灵裹布
+Ice Crystal duration is # seconds	冰晶持续 {1} 秒
+Ice Crystals have #% reduced maximum Life per #% Cold Resistance you have	你每有 {2}% 冰霜抗性，冰晶的最大生命降低 {1}%
+Ice Crystals have # maximum Life	冰晶的最大生命为 {1}
+Ignite surrounding enemies if Overkill damage is at least #% of enemy's maximum Life	若过量击杀伤害达到敌人最大生命的 {1}%，点燃周围敌人
+Ignites as though dealing #% of	点燃时视为造成了相当于以下数值 {1}% 的伤害
+Life equal to #% of base Spirit Reservation	等同于基础精魂保留量 {1}% 的生命
+Lightning Bolts strike the targets of your next # Attack Hits	你接下来的 {1} 次攻击击中会引来闪电轰击目标
+Limit # Ice Crystals	冰晶上限为 {1} 个
+Limit # active Bells	同时存在的钟上限为 {1} 口
+Limit # Living Lightnings	活体闪电上限为 {1} 个
+Living Lightning duration is # seconds	活体闪电持续 {1} 秒
+Living Lightnings disperse after # Bolts	活体闪电发射 {1} 道电束后消散
+Maximum # Ghost Shrouds	幽灵裹布最多 {1} 层
+Parried Debuff lasts for an additional # seconds	被招架减益的持续时间额外增加 {1} 秒
+Regenerate Energy Shield equal to #% of your Evasion Rating per second if you have lost a Ghost Shroud Recently	若你近期失去过幽灵裹布，每秒再生等同于闪避值 {1}% 的能量护盾
+Shockwave can be triggered once every # seconds	每 {1} 秒可触发一次冲击波
+Supported Skills Gain #% of Cold Damage as Extra Chaos Damage	被辅助技能获得等同于冰霜伤害 {1}% 的额外混沌伤害
+Supported Skills Gain #% of Lightning Damage as Extra Chaos Damage	被辅助技能获得等同于闪电伤害 {1}% 的额外混沌伤害
+Supported Skills can gain up to # Combo	被辅助技能最多可获得 {1} 点连击
+Supported Skills cause #% more Freeze Buildup	被辅助技能造成的冻结积蓄额外提高 {1}%
+Supported Skills deal #% more Area Damage	被辅助技能的范围伤害额外提高 {1}%
+Supported Skills deal #% more Attack Damage to	被辅助技能的攻击伤害额外提高 {1}%，目标为
+Supported Skills deal #% more Damage per Combo expended	被辅助技能每消耗一点连击，伤害额外提高 {1}%
+Supported Skills have # to Limit	被辅助技能的数量上限 {1}
+Supported Skills have #% increased Cast Speed	被辅助技能的施法速度提高 {1}%
+Supported Skills have #% increased cooldown recovery rate	被辅助技能的冷却恢复速度提高 {1}%
+Supported Skills have #% less Skill Effect Duration	被辅助技能的效果持续时间额外缩短 {1}%
+Supported Skills have #% less Area of Effect	被辅助技能的范围效果额外缩小 {1}%
+enemies further than # metres from you, scaling down to	距离你超过 {1} 米的敌人。距离越近，加成越低，
+no bonus at # metres or closer	距离不超过 {1} 米时无加成

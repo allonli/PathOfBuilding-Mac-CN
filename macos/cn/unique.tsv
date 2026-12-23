@@ -892,3 +892,5 @@ Your Minions Gain Unholy Might for	你的召唤生物获得不洁之力，持续
 Your other Modifiers to Rarity of Items found do not apply	你对物品稀有度的其他修正不生效
 Your speed is unaffected by Slows while Sprinting	冲刺时你的速度不受减速影响
 Your Totems Ignite Enemies within a radius of	你的图腾点燃范围内的敌人，半径为
+# Energy Shieldtrue	{1} 能量护盾
+On dealing Elemental Damage with a Hit, gain # Affinity of the highest Elemental Damage type and lose # Affinity of the other types	击中造成元素伤害时，获得 {1} 点伤害最高的元素对应的亲和，并失去 {2} 点其余各类亲和
