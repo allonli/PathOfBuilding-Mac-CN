@@ -1,5 +1,7 @@
 # PoB2 Bilingual for Mac
 
+**仅支持《流放之路 2》国际服。** 简体中文采用与国服一致的文本，繁体中文采用国际服用词。选择简中只切换显示和搜索，不支持国服账号或角色导入。
+
 **[下载 Mac 独立版 0.3.3（约 578 MB）](https://github.com/allonli/PathOfBuilding-Mac-CN/releases/download/cn-v0.3.3/PoB2-Bilingual.zip)** · [版本说明与校验值](https://github.com/allonli/PathOfBuilding-Mac-CN/releases/tag/cn-v0.3.3)
 
 解压后将 `PoB2 Bilingual.app` 拖入「应用程序」。不需要 Windows 或预装英文版，可与英文版共存。此社区构建使用本机临时签名，未经 Apple 公证。仅支持 Apple Silicon。
@@ -23,6 +25,18 @@ PoB2 Bilingual 0.3.3 适用于装有 macOS 13.3 或更高版本的 Apple Silicon
 - 计算、构筑 XML 和复制的装备文本沿用英文数据。导入装备请使用英文物品文本。原版的构筑可通过分享码导入，或将 XML **复制**到双语版的 Builds 目录。
 - 与英文版分别安装，使用独立的应用标识 `me.allon.PoB2Bilingual`。默认数据目录为 `~/Library/Application Support/PathOfBuildingMacPoE2CN/`，构筑在 `Profile/Builds/`，设置在 `Profile/Settings.xml`，语言在 `language`。不会自动迁移英文版账号、缓存或存档。
 - 当前基于 Mac 移植版 mac-v0.1.4 和 PoB 2 核心 0.27.0。为防止本地化脚本被覆盖，双语版随应用包更新。原版仍按自己的方式更新。
+
+## 实机界面
+
+点击图片可查看完整尺寸。示例使用演示构筑。
+
+| 五种显示模式 | 繁中和英文同屏 |
+| --- | --- |
+| ![语言菜单](docs/screenshots/settings.png) | ![双语装备提示](docs/screenshots/dual.png) |
+| **天赋效果** | **技能说明** |
+| ![天赋悬停](docs/screenshots/tree.png) | ![风舞者](docs/screenshots/wind.png) |
+| **装备和词缀** | **计算页中文检索** |
+| ![稀有模板](docs/screenshots/items.png) | ![暴击高亮](docs/screenshots/search.png) |
 
 ## Mac 快捷键
 
