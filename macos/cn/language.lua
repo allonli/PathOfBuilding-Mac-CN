@@ -213,6 +213,8 @@ function CN.stat(original)
 			zh = special:gsub("{(%d+)}", function(index) return values[tonumber(index)] end)
 		end
 	end
+	-- 实物会把交易筛选器中的 # 换成实际数值，复用同一条译文。
+	zh = zh or dict.trade_mods[template]
 	if not zh then return original end
 	if CN.traditional() then
 		-- 补充模板中的机制名称按国际服词表处理，避免只转换字形。

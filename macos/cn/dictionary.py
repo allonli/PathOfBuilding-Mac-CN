@@ -39,6 +39,9 @@ def generate(data, target):
             if name.endswith(" orb") or name.startswith("orb of ") or name in (
                     "mirror of kalandra", "conquerors of wraeclast", "artificer's orb"):
                 rows["currency" if name != "conquerors of wraeclast" else "league", name] = zh
+            # 涂油材料既有交易名称，也会出现在珠宝制作的物品检索中。
+            if re.match(r"^(ancient )?(diluted |concentrated |potent )?liquid ", name):
+                rows["currency", name] = rows["item", name] = zh
             # 与 Poe2Glossary/build_data.py 的英文词条标识一致，避免同名跨类别错配。
             key = "csv-" + hashlib.sha1(name.encode()).hexdigest()[:12]
             for entry in catalog.get(key, []):

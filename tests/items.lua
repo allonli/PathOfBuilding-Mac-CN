@@ -41,7 +41,7 @@ do
 	CN.mode = "zh"
 	assert(CN.items("^7^xFFFF77Maelstrom Star, Ruby") == "^7^xFFFF77漩涡之星，红玉")
 	assert(CN.items("^xAF6025Sable Edge, Covetous Blade") == "^xAF6025玄锋，贪欲之刃")
-	assert(CN.items("Seething Ultimate Life Flask of the Perpetual") == "沸腾的终极生命药剂（永续）")
+	assert(CN.items("Seething Ultimate Life Flask of the Perpetual") == "沸腾的终极生命药剂（永久）")
 	assert(CN.stat("3% increased Spell Damage per 12 Intelligence") == "每 12 点智慧使法术伤害提高 3%")
 	assert(CN.stat("2 to 7 Added Attack Fire Damage per 15 Strength") == "每 15 点力量使攻击附加 2 至 7 点火焰伤害")
 	assert(describe("en") == original)

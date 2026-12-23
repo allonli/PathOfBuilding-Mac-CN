@@ -26,6 +26,7 @@
 # to Spirit while you have at least # Dexterity	敏捷至少为 {2} 点时，精魂 {1}
 # to Spirit while you have at least # Intelligence	智慧至少为 {2} 点时，精魂 {1}
 # to Spirit while you have at least # Strength	力量至少为 {2} 点时，精魂 {1}
+# to Stun and Ailment Threshold	晕眩和异常状态阈值 {1}
 # to Stun Threshold per Socket filled	每填入一个插槽，晕眩阈值 {1}
 # Weapon Range per #% Quality	每有 {2}% 品质，武器范围 {1}
 #% additional Physical Damage Reduction during Effect	生效期间额外获得 {1}% 物理伤害减免
@@ -352,6 +353,8 @@ Bolts fired by Crossbow Attacks have #% chance to not expend Ammunition if you'v
 Bow Knockback at Close Range	弓攻击在近距离击退敌人
 Burning Enemies you kill have a #% chance to Explode, dealing a tenth of their maximum Life as Fire Damage	你击杀的燃烧敌人有 {1}% 的几率爆炸，造成其最大生命十分之一的火焰伤害
 Can Attack as though using a Quarterstaff while both of your hand slots are empty Unarmed Attacks that would use an Equipped Quarterstaff's damage have: Base Unarmed Physical damage replaced with damage based on their Skill Level #% more Attack Speed per # Item Evasion on Equipped Armour Items #% to Critical Hit Chance per # Item Energy Shield on Equipped Armour Items	双手空置时可视同持长杖攻击。原本使用长杖伤害的徒手攻击改为按技能等级计算基础物理伤害。装备的防具每有 {2} 点闪避值，攻击速度总增 {1}%，每有 {4} 点能量护盾，暴击率 {3}%
+Can have # additional Crafted Modifier	可以额外拥有 {1} 条工艺词缀
+Can have # additional Crafted Modifiers	可以额外拥有 {1} 条工艺词缀
 Can roll Ring Modifiers	可出现戒指词缀
 Cannot be Stunned during Effect	生效期间无法被晕眩
 Cannot be Stunned when on Low Life	低生命时无法被晕眩

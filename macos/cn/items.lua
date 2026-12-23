@@ -138,20 +138,56 @@ local rarePrefix = { Maelstrom="漩涡", Empyrean="苍穹", Behemoth="巨兽", W
 	Agony="苦痛", Damnation="诅咒", Plague="瘟疫",
 	Miracle="奇迹", Glyph="符文", Phoenix="凤凰", Viper="毒蛇", Sable="乌黑", Dread="恐惧",
 	Doom="末日", Death="死亡", Dragon="巨龙", Blood="鲜血", Demon="恶魔", Apocalypse="天启",
-	Rune="符文", Sol="烈日", Grim="冷酷", Storm="风暴", Corruption="腐蚀", Honour="荣耀" }
+	Rune="符文", Sol="烈日", Grim="冷酷", Storm="风暴", Corruption="腐蚀", Honour="荣耀",
+	Armageddon="末世", Beast="野兽", Blight="枯萎", Bramble="荆棘", Brimstone="硫磺",
+	Brood="巢群", Carrion="腐肉", Cataclysm="浩劫", Chimeric="奇美拉", Corpse="尸骸",
+	Dire="凶煞", Dusk="暮色", Eagle="雄鹰", Entropy="熵灭", Fate="命运", Foe="宿敌",
+	Fulgent="辉光", Gale="烈风", Ghoul="食尸鬼", Gloom="幽暗", Golem="魔像", Hate="憎恨",
+	Havoc="破坏", Horror="惊骇", Hypnotic="迷幻", Invasion="侵袭", Kraken="海妖",
+	Loath="厌恶", Mind="心灵", Morbid="病态", Oblivion="湮灭", Onslaught="猛攻",
+	Pain="痛苦", Pandemonium="群魔", Rage="怒火", Rapture="狂喜", Rift="裂隙",
+	Skull="骷髅", Sorrow="哀伤", Soul="灵魂", Tempest="风暴", Torment="折磨",
+	Vengeance="复仇", Victory="胜利", Vivid="鲜活", Vortex="涡流", Wrath="雷霆" }
 local rareSuffix = { Star="之星", Turn="之环", Beads="珠链", Slicer="切割者",
 	Guard="之卫", Ornament="饰物", Tower="之塔",
 	Mantle="披风", Nails="利爪", Hold="之握", Gutter="剖腹者", Gate="之门", Goad="之刺",
 	Bite="之噬", Fang="之牙", Edge="之刃", Sever="斩刃", Cleaver="劈砍者", Razor="利刃",
-	Thirst="之渴", Bane="之祸", Song="之歌", Brand="烙印", Impaler="穿刺者", Spell="咒刃" }
-local flaskPrefix = {Seething="沸腾", Concentrated="浓缩", Potent="强效"}
-local flaskSuffix = {Perpetual="永续", Sylvan="林地", Verdant="青翠", Distiller="蒸馏师"}
+	Thirst="之渴", Bane="之祸", Song="之歌", Brand="烙印", Impaler="穿刺者", Spell="咒刃",
+	Aegis="神盾", Badge="徽章", Band="指环", Barb="倒刺", Barrier="屏障", Bastion="堡垒",
+	Beak="之喙", Bind="束缚", Bliss="之福", Blood="之血", Bloom="之花", Bond="羁绊",
+	Buckle="带扣", Bulwark="壁垒", Carapace="甲壳", Circle="之环", Clasp="锁扣",
+	Cloak="斗篷", Coat="外衣", Coil="之圈", Cord="绳带", Curtain="帷幕", Cut="之斩",
+	Dash="疾行", Duty="职责", Emblem="纹章", Essence="精华", Eye="之眼", Fend="之御",
+	Finger="之指", Glimmer="微光", Glisten="光辉", Grasp="之握", Grip="之爪",
+	Guardian="守卫", Gyre="旋涡", Harness="束带", Heart="之心", Hide="兽皮", Hoof="之蹄",
+	Hope="希望", Hunger="饥渴", Ichor="脓液", Jack="短甲", Keep="要塞", Knot="之结",
+	Knuckle="指节", Lash="之鞭", League="远行", Leash="系带", Lock="之锁", Locket="坠饰",
+	Loop="之环", March="行军", Mark="印记", Nail="之钉", Needle="之针", Pace="步伐",
+	Pelt="毛皮", Refuge="庇护", Road="之路", Rock="磐石", Rook="城堡", Ruin="毁灭",
+	Salvation="救赎", Sanctuary="圣所", Saw="锯刃", Scalpel="手术刀", Scar="伤疤",
+	Scratch="抓痕", Shackle="镣铐", Shard="碎片", Shell="外壳", Shelter="庇所",
+	Shine="光芒", Shroud="裹衣", Skewer="穿刺", Skin="之皮", Slippers="便鞋", Sliver="碎屑",
+	Sole="之履", Span="之桥", Spark="火花", Spiker="尖刺", Spiral="螺旋", Stinger="毒刺",
+	Strap="皮带", Suit="战衣", Tether="缰绳", Thread="丝线", Track="足迹", Trail="行迹",
+	Trap="陷阱", Tread="之踏", Twine="细绳", Twirl="之旋", Veil="面纱", Ward="守护",
+	Watch="守望", Whorl="旋纹", Wing="之翼", Wound="伤口", Wrap="缠带" }
+-- 药剂前后缀单独查表，国际服繁体有独立译名。
+local flaskPrefix = {Seething={"沸腾","沸騰"}, Concentrated={"浓缩","集中"}, Potent={"强力","功效"},
+	Compact={"紧凑","緊湊"}, ["Full-bodied"]={"全型","濃郁"}, Abundant={"充裕","富裕"}, Substantial={"重多","重大"}}
+local flaskSuffix = {Perpetual={"永久","永久"}, Sylvan={"林荫","森林"}, Verdant={"苍翠","自然"}, Distiller={"蒸馏","釀酒師"}}
+local function flaskPart(terms, key)
+	local pair = terms[key]
+	if pair then return pair[CN.traditional() and 2 or 1] end
+end
 local function itemTitle(line)
-	local first, last = line:match("^(%a+) (%a+)$")
-	if rarePrefix[first] and rareSuffix[last] then return rarePrefix[first] .. rareSuffix[last] end
-	local affix, flask, suffix = line:match("^(%a+) (.- Flask) of the (%a+)$")
+	local first, last = line:match("^(%S+) (%a+)$")
+	if first == "Maelström" then first = "Maelstrom" end
+	if rarePrefix[first] and rareSuffix[last] then
+		return CN.dict.item[line:lower()] or rarePrefix[first] .. rareSuffix[last]
+	end
+	local affix, flask, suffix = line:match("^([%a%-]+) (.- Flask) of the (%a+)$")
 	if flask and CN.dict.item[flask:lower()] then
-		local prefix, ending = flaskPrefix[affix], flaskSuffix[suffix]
+		local prefix, ending = flaskPart(flaskPrefix,affix), flaskPart(flaskSuffix,suffix)
 		if prefix and ending then return prefix .. "的" .. CN.dict.item[flask:lower()] .. "（" .. ending .. "）" end
 	end
 	local slot, number = line:match("^(.-) (#?%d+)$")
@@ -410,11 +446,14 @@ function CN.items(text)
 		end
 	end
 	if line:find("[\128-\255]") then
-		if CN.chinese() then
-			line = line:gsub("^(%a+) ", function(key)
-				if flaskPrefix[key] then return flaskPrefix[key] .. "的" end
+		if line:find("^Maelström ") then return prefix .. CN.ui(line,itemTitle(line)) .. tail end
+		if CN.chinese() and (line:find("药剂") or line:find("藥劑")) then
+			line = line:gsub("^([%a%-]+) ", function(key)
+				local value = flaskPart(flaskPrefix,key)
+				if value then return value .. "的" end
 			end):gsub(" of the (%a+)$", function(key)
-				if flaskSuffix[key] then return "（" .. flaskSuffix[key] .. "）" end
+				local value = flaskPart(flaskSuffix,key)
+				if value then return "（" .. value .. "）" end
 			end)
 		end
 		return prefix .. line .. tail

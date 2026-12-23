@@ -10,9 +10,17 @@ local function loadTree(file)
 end
 local cn, tw = loadTree("tree.tsv"), loadTree("tree_tw.tsv")
 
-local oils = {Disgust="厌恶", Paranoia="偏执", Suffering="苦难", Ferocity="凶猛", Fear="恐惧", Guilt="内疚", Isolation="孤立", Ire="愤怒", Despair="绝望", Greed="贪婪", Melancholy="忧郁", Envy="嫉妒", Contempt="蔑视"}
+local oils
 function CN.oil(name)
-	return CN.ui(name, oils[name], 108)
+	-- 天赋配方只存末尾的情感名，按普通涂油材料补回浓度，避开远古珠宝材料。
+	if not oils and data and data.emotions then
+		oils = {}
+		for _, entry in pairs(data.emotions) do
+			local key = entry.name:match("Liquid (%a+)$")
+			if key and not entry.radiusJewel then oils[key] = entry.name:lower() end
+		end
+	end
+	return CN.ui(name, oils and CN.dict.currency[oils[name]])
 end
 
 local tips = {

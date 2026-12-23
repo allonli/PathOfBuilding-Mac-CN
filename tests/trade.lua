@@ -12,7 +12,21 @@ do
 	has(CN.tooltip("Plague Tower"), "瘟疫之塔")
 	has(CN.tooltip("Damnation Ornament"), "诅咒饰物")
 	has(CN.tooltip("Allocates Chakra of Thought"), "思维脉轮")
-	has(CN.tooltip("Concentrated Ultimate Mana Flask of the Sylvan"), "浓缩的终极魔力药剂（林地）")
+	has(CN.tooltip("Concentrated Ultimate Mana Flask of the Sylvan"), "浓缩的终极魔力药剂（林荫）")
+	has(CN.tooltip("Full-bodied Ultimate Mana Flask of the Verdant"), "全型的终极魔力药剂（苍翠）")
+	has(CN.tooltip("Compact 终极魔力药剂 of the Verdant"), "紧凑的终极魔力药剂（苍翠）")
+	has(CN.tooltip("Fate Twirl"), "命运之旋")
+	has(CN.tooltip("Maelström Refuge"), "漩涡庇护")
+	has(CN.items("Sable Edge"), "玄锋")
+	assert(CN.items("My Sword") == "My Sword")
+	has(CN.tooltip("92% chance to Intimidate enemies in your Presence on kill"), "92% 的几率威吓")
+	has(CN.tooltip("Purifies on Killing Blow"), "击杀时净化")
+	has(CN.tooltip("Buried Blades are Ancestrally Boosted"), "先祖加持")
+	has(CN.tooltip("Can have 1 additional Crafted Modifier"), "额外拥有 1 条工艺词缀")
+	has(CN.tooltip("+110 to Stun and Ailment Threshold"), "晕眩和异常状态阈值 +110")
+	has(CN.oil("Fear"), "浓缩的液化恐惧")
+	has(CN.oil("Disgust"), "液化憎恶")
+	has(CN.oil("Guilt"), "稀释的液化内疚")
 	has(CN.tooltip("Supported Skills deal 35% more Melee Physical Damage"), "近战物理伤害额外提高 35%")
 	has(CN.tooltip("Can Block Projectile Damage from enemies within 1.5 metres"), "1.5 米内")
 	has(CN.tooltip("Grants Skill: Level 18 Feasting Blade"), "18 级噬血之刃")
@@ -33,6 +47,11 @@ do
 	local mods = LoadModule("Data/QueryMods")
 	for _, language in ipairs({"tw", "zh"}) do
 		assert(CN.setMode(language))
+		for _, emotion in pairs(data.emotions) do
+			local title = CN.tooltip(emotion.name)
+			assert(title == CN.name("item", emotion.name) and not title:find("%a"), emotion.name)
+			has(CN.itemSearchText({emotion=emotion}), title)
+		end
 		for _, kind in ipairs({"Explicit","Implicit","Corrupted"}) do
 			for _, mod in pairs(mods[kind]) do check(mod.tradeMod) end
 		end
@@ -57,6 +76,8 @@ do
 	assert(CN.setMode("tw"))
 	assert(CN.tradeLeague("Standard") == "標準")
 	has(CN.tooltip(price),"2200 神聖石")
+	has(CN.tooltip("Full-bodied Ultimate Mana Flask of the Sylvan"), "濃郁的終極魔力藥劑（森林）")
+	has(CN.oil("Guilt"), "稀釋的液態罪惡")
 	has(CN.display("Orb of Annulment"), "無效石")
 	for _, pair in ipairs({{"both","神圣石"},{"both_tw","神聖石"}}) do
 		assert(CN.setMode(pair[1]))
@@ -64,6 +85,7 @@ do
 		has(CN.tooltip(price),"divine")
 	end
 	assert(CN.setMode("en"))
+	assert(CN.oil("Fear") == "Fear")
 	assert(CN.tooltip(price)==price and CN.tooltip(score)==score)
 	assert(CN.setMode(mode))
 end
