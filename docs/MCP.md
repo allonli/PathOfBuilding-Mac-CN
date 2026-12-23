@@ -56,11 +56,15 @@ ChatGPT 云端无法直接启动本机路径。适用的工作区可按 [OpenAI 
 
 以本版 PoB 0.27.0 的 `TradeQueryRequests`、`TradeQueryGenerator`、`TradeHelpers` 和 `Data/TradeSiteStats` 为准。交易站内部格式可能变化，详见 [GGG 开发者文档与使用限制](https://www.pathofexile.com/developer/docs)。这里复用 PoB 的交易集成，不提供可独立调用的外部凭据。
 
-| PoB 操作 | 输入及步骤 | 输出 |
-| --- | --- | --- |
-| `FetchLeagues` | 固定 `poe2`，保留同服赛季 | `leagues[].id` 是查询用的英文原值 |
-| `PerformSearch` | 赛季单独传入。请求体为 `{"query":{…},"sort":{…}}`，默认价格升序 | `id`、`total`、按排序返回的挂牌 ID |
-| `FetchResults` | 用本次查询编号和选中区段的挂牌 ID 取详情，每次最多 10 件 | `items[].id`、`indexed`、`price`、`item`，以及可选的 `preview` |
+以下为 PoB 访问 `https://www.pathofexile.com` 时的请求和字段映射。AI 客户端只需调用上面的 MCP 工具。授权和限流由 PoB 处理。
+
+| PoB 操作 | 方法与相对路径 | 站点输入与响应 | MCP 映射 |
+| --- | --- | --- | --- |
+| `FetchLeagues` | `GET /api/trade2/data/leagues` | 取 `result[]` 中 `realm` 为 `poe2` 的赛季 | `trade_leagues` 返回的 `leagues[].id` 是查询用的英文原值 |
+| `PerformSearch` | `POST /api/trade2/search/poe2/{league}` | 请求体为 `{"query":{…},"sort":{…}}`，返回 `id`、`total` 和按排序排列的挂牌 ID 数组 `result[]` | `trade_search` 使用独立的 `league` 参数，默认按标价升序，按 `offset`、`limit` 选取 ID |
+| `FetchResults` | `GET /api/trade2/fetch/{ids}?query={id}` | `ids` 为逗号分隔的挂牌 ID，每批最多 10 件。`id` 为上一步的查询编号。取 `result[].item` 与 `result[].listing.price` 等字段 | `trade_search` 一次返回查询编号、网站链接、总数及 `items[]`，含 `id`、`indexed`、`price`、PoB 物品文本 `item` 及可选的单件试穿 `preview` |
+
+赛季名在 URL 路径中按 UTF-8 百分号编码，空格写成 `%20`。浏览器链接格式为 `/trade2/search/poe2/{league}/{id}`。链接指向筛选结果，商品下架后同一链接的结果会改变。MCP 不返回卖家或密语。
 
 0.4.1 起，有数据时还返回 `properties`、`requirements` 和 `stackSize`。宝石请按 `properties` 中的等级和品质核对，另查 `requirements` 的角色需求等级与物品文本内的辅助孔。成堆标价要结合数量判断。
 
