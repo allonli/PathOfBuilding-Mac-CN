@@ -1,0 +1,43 @@
+This controls the calculation of the stats shown in this tab.	此选项仅影响本页的属性计算。
+The stats in the sidebar are always shown in Effective DPS mode, regardless of this setting.	左侧属性栏始终按「实际秒伤」模式计算。
+Unbuffed: No auras, buffs, or other support skills or effects will apply. This is equivalent to standing in town.	无增益：不计光环、增益及其他辅助效果，相当于站在城镇中。
+Buffed: Aura and buff skills apply. This is equivalent to standing in your hideout with auras and buffs turned on.	有增益：计入光环和增益技能，相当于在藏身处开启这些技能。
+In Combat: Charges and combat buffs such as Onslaught will also apply. This will show your character sheet stats in combat.	战斗中：再计入能量球和猛攻等战斗增益，显示战斗时的面板属性。
+Effective DPS: Curses and enemy properties (such as resistances and status conditions) will also apply. This estimates your true DPS.	实际秒伤：再计入诅咒、敌人抗性和异常状态，估算实战秒伤。
+Power Charges	暴击球
+Absorption Charges	吸收球
+Frenzy Charges	狂怒球
+Affliction Charges	苦痛球
+Endurance Charges	耐力球
+Brutal Charges	残暴球
+Siphoning Charges	汲取充能
+Challenger Charges	挑战者充能
+Blitz Charges	闪电战充能
+Inspiration Charges	启迪充能
+Ghost Shrouds	幽灵护罩
+Crab Barriers	蟹之屏障
+Blood Charges	鲜血充能
+Spirit Charges	精魂充能
+Cruelty	残酷
+Fortify	护体
+Onslaught	猛攻
+Unholy Might	不洁之力
+Chaotic Might	混沌之力
+Tailwind	顺风
+Adrenaline	肾上腺素
+Alchemist's Genius	炼金奇才
+Her Embrace	她的拥抱
+Lesser Massive Shrine	小型巨人神殿
+Lesser Brutal Shrine	小型残暴神殿
+Diamond Shrine	钻石神殿
+Massive Shrine	巨人神殿
+Elusive	灵巧
+Charge Infusion	能量球灌注
+Infused Flame Wall	灌注烈焰之墙
+Nature's Exchange	自然交换
+Refractive Plating	折射护甲
+Predator's Mark	掠食者印记
+Twisted Pact	扭曲契约
+Spectre	灵体
+FaerieFire	精灵之火
+Parry Debuff	招架减益

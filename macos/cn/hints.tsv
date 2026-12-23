@@ -1,0 +1,258 @@
+Changes which protocol is used when downloading updates and importing builds.	选择下载更新和导入构筑时使用的网络协议。
+Overrides Windows DPI scaling inside Path of Building.	为 PoB 单独设置界面缩放比例。
+Choose a percentage between 100% and 250% or revert to the system default.	可选择 100% 至 250%，或恢复为系统默认值。
+Overrides the default save location for builds.	更改构筑的默认保存位置。
+The default location is:	默认路径为：
+Changes the colour scheme used for the node power display on the passive tree.	更改天赋树上显示节点收益时用的配色。
+Overrides the default hex colour for positive values in breakdowns.	用十六进制颜色代码设置计算明细中正值的颜色。
+Overrides the default hex colour for negative values in breakdowns.	用十六进制颜色代码设置计算明细中负值的颜色。
+Overrides the default hex colour for highlighting nodes in passive tree search.	用十六进制颜色代码设置天赋树搜索结果的高亮颜色。
+Expected format is 0x000000. The default value is 0x33FF77.	格式为 0x000000，默认值为 0x33FF77。
+Expected format is 0x000000. The default value is 0xDD0022.	格式为 0x000000，默认值为 0xDD0022。
+Expected format is 0x000000. The default value is 0xFF0000	格式为 0x000000，默认值为 0xFF0000。
+If updating while inside a build, please re-load the build after saving.	如果已打开构筑，请在保存设置后重新载入构筑。
+Display all item affix slots as a stacked list instead of hiding them in dropdowns.	展开列表，直接显示所有物品词缀栏位。
+Disable changing the values in controls such as dropdowns or numeric inputs when using the scroll wheel.	禁止用滚轮更改下拉选项或输入框中的数值。
+Set the default quality that can be overwritten by build-related quality settings in the skill panel.	设置默认宝石品质。可在技能页为单个构筑另行设置。
+Set the default quality that will be applied to newly created or pasted items.	设置新建或粘贴物品时使用的默认品质。
+Set the default level of your builds. If this is higher than 1, manual level mode will be enabled by default in new builds.	设置构筑的默认角色等级。若高于 1 级，新构筑将默认使用手动等级模式。
+Shows comparisons in tooltips only for the slot you are currently placing the item in, instead of all slots.	悬停时只显示当前装备栏位的属性对比。
+Apply augments and anoints from current gear when comparing new gear, given they are possible to add to the new item.	比较新装备时，若新装备允许，则沿用当前装备的镶嵌物与涂油。
+Show (Not supported in PoB yet) next to unsupported mods	在尚未支持的词缀旁标注“PoB 暂不支持”。
+(Not supported in PoB yet)	（PoB 暂不支持）
+Requires PoB to restart for it to take effect	重启 PoB 后生效。
+Default scroll direction is:	滚轮的默认操作如下
+Scroll Up = Move right	向上滚动时滑块右移
+Scroll Down = Move left	向下滚动时滑块左移
+Do not Autosave builds while on Dev branch	在开发分支中关闭构筑自动保存。
+Change Settings Path	更改设置文件路径
+User settings path cannot be loaded:	无法加载用户设置路径：
+Current Path:	当前路径：
+If this location is managed by OneDrive, navigate to that folder and manually try	如果此位置由 OneDrive 管理，请进入该文件夹，
+to open Settings.xml in a text editor before re-opening Path of Building	用文本编辑器打开 Settings.xml，然后重新启动 PoB。
+Otherwise, specify a new location for your Settings.xml:	否则，请指定新的 Settings.xml 保存位置：
+Corrupted Maximum	腐化最高等级
+Match Character Level	匹配角色等级
+All gems default to their highest valid non-corrupted gem level.	所有宝石默认使用未腐化时可达到的最高等级。
+Normal gems default to their highest valid corrupted gem level.	普通宝石默认使用腐化后可达到的最高等级。
+Awakened gems default to their highest valid non-corrupted gem level.	觉醒宝石默认使用未腐化时可达到的最高等级。
+All gems default to their highest valid non-corrupted gem level that your character meets the level requirement for.	宝石默认使用当前角色等级允许的最高未腐化等级。
+This hides gems with a minimum level requirement above your character level, preventing them from showing up in the dropdown list.	如果角色未达到某颗宝石的最低等级要求，下拉列表会隐藏这颗宝石。
+Lineage	血统
+Non-Lineage	非血统
+Not Corrupted	未腐化
++1 to Gem Level	等级 +1
+Corrupted	已腐化
+-1 to Gem Level	等级 -1
+Combined DPS	综合秒伤
+Hit DPS	击中秒伤
+Average Hit	平均击中伤害
+DoT DPS	持续秒伤
+Bleed DPS	流血秒伤
+Ignite DPS	点燃秒伤
+Poison DPS	中毒秒伤
+Effective Hit Pool	有效生命池
+Set 1:	组 1：
+Set 2:	组 2：
+Set 3:	组 3：
+Set 1	武器组 1
+Set 2	武器组 2
+Set 3	武器组 3
+Sets 1, 2	武器组 1、2
+Sets 1, 3	武器组 1、3
+Sets 2, 3	武器组 2、3
+This skill reserves Spirit in all weapon sets and must be enabled in all sets.	此技能会在所有武器组中保留精魂，必须在每组都启用。
+Default attack skills can only be used in the weapon set that grants them.	默认攻击只能在提供该攻击的武器组中使用。
+Skills granted by items in weapon slots can only be used in that item's weapon set.	武器栏装备赋予的技能只能在该装备所属的武器组中使用。
+This skill cannot be used with the weapons equipped in Set 1.	武器组 1 当前装备的武器无法使用此技能。
+This skill cannot be used with the weapons equipped in Set 2.	武器组 2 当前装备的武器无法使用此技能。
+This skill cannot be used with the weapons equipped in Set 3.	武器组 3 当前装备的武器无法使用此技能。
+Disabling this group will give you:	禁用此技能组后的变化：
+Enabling this group will give you:	启用此技能组后的变化：
+This is a special group created for the enemy explosion effect,	这是为敌人爆炸效果自动创建的特殊技能组。
+which comes from the following sources:	效果来源如下：
+You cannot delete this group, but it will disappear if you lose the above sources.	无法手动删除此组。移除上述来源后，此组会自动消失。
+Remove this gem.	移除此宝石。
+At +20% Quality:	品质为 +20% 时：
+Setting to 20 quality will give you:	将品质设为 20% 后的变化：
+Disabling this gem will give you:	禁用此宝石后的变化：
+Enabling this gem will give you:	启用此宝石后的变化：
+Note: `count` numeric value scales the DPS of associated skill by a scalar.	“数量”是对应技能的秒伤 倍数。
+To be used with totems, minions, shot-gunning of projectiles (e.g., VD, magma-orbs),	适用于图腾、召唤生物、多个投射物同时击中同一目标（如火葬、熔岩球）、
+multi-hit projectiles (e.g. ball-lightning), traps, mines.	单个投射物多次击中（如天雷之珠）、陷阱和地雷。
+Inactive Gems:	未生效的宝石：
+(Unsupported)	（暂不支持）
+(Disabled)	（已禁用）
+(Superseded)	（已被替代）
+(Cannot apply to any of the active skills)	（无法辅助任何主动技能）
+(Active)	（已激活）
+(Forced Active)	（强制激活）
+(FullDPS)	（计入总秒伤）
+(Current)	（当前）
+Prefix tag searches with a colon and exclude tags with a dash. e.g. :fire:lightning:-cold:area	在中英文标签前输入半角冒号进行筛选，用减号排除标签，例如 :火焰:闪电:-冰冷:范围。
+Toggling this option will give you:	切换此选项后的属性变化：
+No character selected.	尚未选择角色。
+Go to Import/Export Build tab and select a character first.	请先到「导入/导出构筑」页选择角色。
+This is a list of item sets that will be shared	此列表中的装备组可供
+between all of your builds.	你的所有构筑共享。
+You can add sets to this list by dragging them	可以从当前构筑的装备组列表
+from the build's set list.	拖动装备组到这里。
+Export Tree	导出天赋树
+New/Copy Custom	自定义新建或复制
+Only show Support gems	只显示辅助宝石
+Only show Active gems	只显示主动技能宝石
+Selecting this gem will give you:	选择此宝石后的变化：
+Legacy Gem	旧版宝石
+Gem only exists in Standard League	此宝石仅存在于标准区。
+Additional Effects From Quality:	品质带来的额外效果：
+Shift + Right-Click to add a build note (PoE2 .build export)	按住 ⇧ 并右击可添加笔记，导出构筑时会一并保存。
+New Skill Set	新技能组
+Rename Skill Set	重命名技能组
+Delete Skill Set	删除技能组
+Delete Socket Group	删除技能组
+Delete All	全部删除
+Are you sure you want to delete all socket groups in this build?	确定要删除此构筑中的所有技能组吗？
+This socket group cannot be deleted as it is created by an equipped item.	此技能组由已装备的物品提供，无法直接删除。
+Set Name	设置名称
+New Config Set	新配置组
+Rename Config Set	重命名配置组
+Delete Config Set	删除配置组
+New Item Set	新装备组
+Rename Item Set	重命名装备组
+Delete Item Set	删除装备组
+Label	标签
+Label:	标签：
+Path	路径
+Path:	路径：
+Build name	构筑名称
+Build name:	构筑名称：
+Author name	作者姓名
+Author name:	作者姓名：
+Enter folder name:	输入文件夹名称：
+New Folder	新建文件夹
+Create	创建
+Save	保存
+Close	关闭
+Error	错误
+Help (web)	在线帮助
+Cannot read file.	无法读取文件。
+Confirm Folder Delete	确认删除文件夹
+Confirm Delete	确认删除
+The folder is not empty.	此文件夹不为空。
+Are you sure you want to delete folder:	确定要删除以下文件夹吗？
+Are you sure you want to delete build:	确定要删除以下构筑吗？
+A folder cannot be copied into itself.	无法将文件夹复制到其自身内部。
+A folder cannot be moved into itself.	无法将文件夹移动到其自身内部。
+Couldn't save the build file:	无法保存构筑文件：
+Couldn't copy build:	无法复制构筑：
+Edit Note	编辑备注
+Note shown on this entry in the exported .build (BuildPlanner) file.	此备注会显示在导出的 .build 文件中对应的条目下。
+Leave blank to remove.	留空即可删除备注。
+Buttons below wrap the selected text in BuildPlanner markup.	下方按钮可为选中文字添加构筑规划器的格式标记。
+Click to insert tag, then type inside the curly braces.	单击插入标记，然后在大括号内输入文字。
+Insert the generated item text at the caret	在光标处插入生成的物品文本。
+Add Item Text	插入物品文本
+Save an empty note to remove it.	保存空白备注即可删除原备注。
+Font	字体
+Regular	常规
+Bold	粗体
+Italic	斜体
+Underline	下划线
+Colour	颜色
+RELIC	古物
+GEM	宝石
+STRENGTH	力量
+DEXTERITY	敏捷
+INTELLIGENCE	智慧
+POSITIVE	正值
+NEGATIVE	负值
+WARNING	警告
+TIP	提示
+CURRENCY	通货
+Paste trade URL here...	在此粘贴交易链接…
+Enter a valid trade URL	请输入有效的交易链接。
+Paste the URL in a web browser to search.	将链接粘贴到浏览器中进行搜索。
+Invalid input	输入无效
+Invalid JSON format (decode error)	JSON 格式错误，无法解析。
+Invalid JSON format (character missing)	JSON 中缺少角色信息。
+Invalid JSON format (equipment or passives missing)	JSON 中缺少装备或天赋信息。
+JSON is valid	JSON 有效
+Code is valid	构筑代码有效
+Character Import	导入角色
+Importing the passive tree will overwrite your current tree.	导入天赋树将覆盖当前天赋树。
+Delete all existing jewels when importing.	导入时删除所有现有珠宝。
+Delete all existing skills when importing.	导入时删除所有现有技能。
+Delete all equipped items when importing.	导入时删除所有已装备的物品。
+Ignore items and skills in weapon swap.	忽略备用武器组中的物品和技能。
+This is for party play, to export support character, it enables the exporting of auras, curses and modifiers to the enemy	用于组队时导出辅助角色的光环、诅咒和作用于敌人的词缀。
+Build Import	导入构筑
+Warning: Importing to the current build will erase ALL existing data for this build.	警告：导入到当前构筑会清除该构筑的全部现有数据。
+Import Error	导入失败
+Failed to import build for comparison.	无法导入用于对比的构筑。
+Error creating link:	生成链接失败：
+Which passive tree to export	选择要导出的天赋树。
+Which skill set to export	选择要导出的技能组。
+Which item set to export	选择要导出的装备组。
+For items without a note, generate a note that contains the current mods, item name and item base	为没有备注的物品生成备注，包含当前词缀、物品名称和底材。
+Couldn't open the folder:	无法打开文件夹：
+Open the build planner save folder.	打开构筑规划器的保存文件夹。
+Couldn't save the build file to:	无法将构筑文件保存到以下位置：
+Make sure the save folder exists and is writable.	请确认保存文件夹存在且具有写入权限。
+Build file exported successfully to:	构筑文件已导出到：
+Success	成功
+Overwrite?	确认覆盖
+A file already exists at:	以下位置已有同名文件：
+Overwrite it?	是否覆盖该文件？
+Overwrite	覆盖
+Writes a single file containing the three sets picked above.	将上方选择的天赋树、技能组和装备组保存到同一个文件。
+Loadout export	导出方案
+Exports one file per loadout. The loadout name is appended to each filename.	每个方案分别导出一个文件，文件名末尾会附加方案名称。
+.build files in the save folder	保存文件夹中的 .build 文件
+Adds the file's passive tree to this build as a new tree.	将文件中的天赋树添加为当前构筑的新天赋树。
+Adds the file's skills to this build as a new skill set.	将文件中的技能添加为当前构筑的新技能组。
+Tree Import	导入天赋树
+Skill Import	导入技能
+Error processing character list, try again later	无法处理角色列表，请稍后重试。
+Failed to retrieve character data, try again.	无法获取角色数据，请重试。
+Error processing character data, try again later.	无法处理角色数据，请稍后重试。
+Unrecognised Gems	无法识别的宝石
+These gems are not recognised by this version of Path of Building and were not imported:	当前 PoB 版本无法识别以下宝石，导入时已跳过：
+Destination for Import/clear	选择导入或清空的目标。
+Currently Links Skills do not export	目前无法导出链接技能。
+Clears all the party tab imported data	清空组队页中导入的全部数据。
+Removes the effects of the supports, without removing the data	停用辅助角色的效果并保留数据。
+Use "rebuild all" to apply the effects again	点击“全部重算”即可重新应用这些效果。
+Reparse all the inputs in case they have been disabled or they have changed since loading the build or importing	重新解析所有输入内容，应用载入或导入构筑后更改或停用的效果。
+This shows the advanced info like what stats each aura/curse etc are adding, as well as enables the ability to edit them without a re-export	显示每个光环、诅咒等提供的属性，并允许直接编辑，无需重新导出。
+Do not edit any boxes unless you know what you are doing, use copy/paste or import instead	若不确定如何填写，请使用复制粘贴或导入功能。
+IPv4	网络协议 4
+IPv6	网络协议 6
+SOCKS	本地解析
+SOCKS5H	远端解析
+Experience multiplier:	经验倍率：
+Tip: You can drag items from the Items tab onto this dropdown to equip them onto the minion.	提示：将物品从装备页拖到此下拉框，即可让召唤生物装备该物品。
+Beasts in your Library must be assigned to an active	野兽库中的野兽需要分配给已启用的伙伴宝石，
+Companion gem for their buffs and curses to activate	其增益和诅咒才会生效。
+Spectres in your Library must be assigned to an active	灵体库中的灵体需要分配给已启用的召唤灵体宝石，
+Raise Spectre gem for their buffs and curses to activate	其增益和诅咒才会生效。
+Minion Stats	召唤生物属性
+Monster Stats	怪物属性
+Gem Level:	宝石等级：
+Sort by Names	按名称排序
+Sort by Life + ES	按生命与护盾总值排序
+Sort by Life	按生命排序
+Sort by Energy Shield	按能量护盾排序
+Sort by Attack Speed	按攻击速度排序
+Sort by Base Damage	按基础伤害排序
+Sort by Companion Reservation	按伙伴保留排序
+Sort by Spectre Reservation	按灵体保留排序
+Sort by Fire Resistance	按火焰抗性排序
+Sort by Cold Resistance	按冰霜抗性排序
+Sort by Lightning Resistance	按闪电抗性排序
+Sort by Chaos Resistance	按混沌抗性排序
+Sort by Total Resistance	按总抗性排序
+Sort by Movement Speed	按移动速度排序
+Skill disabled:	技能已禁用：
+You have too many passive points allocated	已分配的天赋点数超出上限。
+You have too many ascendancy points allocated	已分配的升华点数超出上限。
+You have too many secondary ascendancy points allocated	已分配的第二升华点数超出上限。

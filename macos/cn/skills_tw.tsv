@@ -1,0 +1,2466 @@
+description	abiding hex	輔助由你自身施放的詛咒技能。被輔助的技能會在使用時消耗暴擊球並獲得顯著的詛咒持續時間。無法輔助本身已經會消耗狂怒球的技能。
+description	abundant remnants i	輔助會產生痕跡的技能，使這些技能產生額外痕跡。
+description	abundant remnants ii	輔助會產生痕跡的技能，使這些技能產生額外痕跡。
+description	abyssal pact	獻祭可受傷的召喚物的部分生命，對其周圍造成範圍物理傷害。
+description	accelerated growth	輔助植物技能，使它們在過度生長後觸發一朵會爆炸的盛放花朵。
+description	acrimony	輔助可對目標造成傷害的技能。來自被輔助技能的非異常狀態持續傷害會造成更多傷害，並使目標減少生命回復速度。無法輔助由召喚物使用的技能。
+description	acute affliction	輔助任何造成傷害的技能，使效果持續時間少於一秒的技能造成更多非異常狀態的持續傷害。
+description	adhesive grenades i	輔助擲彈技能。被輔助技能的擲彈不會彈跳，而是直接停在最初落地的位置。
+description	adhesive grenades ii	輔助擲彈技能。被輔助技能的擲彈不會彈跳，而是直接停在最初落地的位置，並根據其停留的時間造成更多傷害。
+description	adhesive grenades iii	輔助擲彈技能。被輔助的技能之擲彈不會彈跳，而是直接停在最初落地的位置。被輔助的技能的擲彈冷卻較長，且有機會額外引爆一次。
+description	admixture	輔助任何會擊中的技能。由這些擊中造成的流血對中毒目標具有更強的效果，且由被輔助的技能對流血目標造成的中毒具有更強的效果。
+description	advancing storm	輔助風暴技能，使其出現在使用者的位置，並朝目標位置移動。
+description	aftershock i	輔助由自身使用的重擊，賦予它們創造一道餘震的機率。
+description	aftershock ii	輔助由自身使用的重擊，賦予它們創造一道餘震的機率。
+description	aftershock iii	輔助重擊技能。被輔助的技能有一定機率造成餘震，且其攻擊的時間越長，造成餘震的機率便會提高。
+description	ahn's citadel	輔助創造出一道直線牆的技能，使其改為沿著裂縫創造出一道牆。
+description	ahuana's aid	輔助由你自身使用的打擊技能，以傷害懲罰為代價提供強力的先祖強化。無法輔助由召喚物使用的技能，或具有使用條件的技能。
+description	ailith's chimes	輔助能夠消耗連擊的技能。使用被輔助技能消耗連擊時，你會獲得一個暴擊球。
+description	alchemist's boon	啟動時，被動給予你藥劑使用次數，並使你藥劑的生命和魔力恢復也會套用在你存在範圍內的友方身上。
+description	align fate	啟動時會間歇性的創造自身行動的有益平行時間線。這些時間線中的你會使用你第一組可用的武器組合所能使用的一種法術。在下一道時間線幻影出現前，施放和該時間線的你所用的相同法術會使命運同調，並賦能該法術。幻影僅能施放傷害性、非引導、非增益且你可以施放的無冷卻時間法術。
+description	alignment i	輔助會擊中的弓攻擊。被輔助的技能會指示四個方向的其中一個，並會在被輔助的技能之攻擊與該方向相符時變換。朝該方向施放的被輔助的技能之攻擊會造成更多傷害。無法輔助引導技能。
+description	alignment ii	輔助弓的攻擊。被輔助的技能會指示四個方向的其中一個，並會在被輔助的技能之攻擊與該方向相符時變換。朝該方向施放的被輔助的技能之攻擊會造成更多傷害。無法輔助引導技能。
+description	alignment iii	輔助弓的攻擊。被輔助的技能會指示四個方向的其中一個，並會在被輔助的技能之攻擊與該方向相符時變換。朝該方向施放的被輔助的技能之攻擊會發射額外投射物。無法輔助引導技能。
+description	amanamu's tithe	輔助任何會擊中目標的技能，使其的撲殺一名目標時賦予你一條深淵怪物詞綴。
+description	ambrosia i	輔助由自身使用且會擊中的技能。被輔助的技能會消耗一定百分比的最大魔力藥劑充能，且每消耗一點魔力藥劑充能，便會獲得一定傷害百分比的額外閃電傷害。
+description	ambrosia ii	輔助由自身使用且會擊中的技能。被輔助的技能會消耗一定百分比的最大魔力藥劑充能，且每消耗一點魔力藥劑充能，便會獲得一定傷害百分比的額外閃電傷害。
+description	ammo conservation i	輔助十字弓彈藥技能，在射擊時有機率不消耗弩箭。
+description	ammo conservation ii	輔助十字弓彈藥技能，在射擊時有機率不消耗弩箭。
+description	amplification	輔助任何會擊中目標的技能，使其感電更加有效。
+description	ancestral advantage	輔助可以消耗受招架的技能，使你在招架後的下一次打擊或重擊被先祖強化。
+description	ancestral aid	輔助由自身使用的打擊。被輔助的技能在你格擋一定數量的擊中前無法使用，但使用時會受到先祖強化。使用後，這個格擋擊中計數器會重置。無法輔助已具有使用條件的技能。
+description	ancestral call i	輔助由你自身使用的打擊技能，每隔幾秒提供一次強力的先祖強化。無法輔助由召喚物使用的技能，或具有使用條件的技能。
+description	ancestral call ii	輔助由你自身使用的打擊技能，每隔幾秒提供一次強力的先祖強化。無法輔助由召喚物使用的技能，或具有使用條件的技能。
+description	ancestral crescendo	輔助會在連擊最後造成最終打擊的打擊技能，使最終打擊受到先祖強化。
+description	ancestral cry	運用透過點燃敵人所獲得的榮耀並施展一次戰吼，讓你成為岡姆的化身。在岡姆的化身作用期間，你踏過的地方會觸發熔火步伐，近戰打擊和重擊會受到先祖強化，且你的近戰打擊會觸發火山迸發。
+description	ancestral inferno	輔助你親自使用的火焰法術技能，每隔幾秒會受到先祖強化。
+description	ancestral warrior totem	消耗 3 個耐力球呼喚一個蘊含靈魂戰士的圖騰。每一名戰士都會在使用插槽中的錘技能一次後消失。無法使用引導技能或有冷卻時間的技能。
+description	anchor drop	在沉重暈眩一名稀有或傳奇敵人後，獲得海洋王的援助，召喚一枚巨大的船錨從天而降砸向目標，短暫延遲後重擊至地面，造成極高傷害並壓碎敵人。
+description	animus exchange	獻祭你一部分的生命以回復符文保護。以此技能回復的符文保護可以溢出。
+description	animus splinters	消耗大量符文保護，立即創造一個短暫的自身副本，使其使用一次插槽技能後消失。此技能的費用等同於插槽技能的總費用。副本無法施展引導、遠端、冷卻或條件技能，也無法召喚召喚物。
+description	apocalypse	透過以元素傷害 擊中 敵人來累積榮耀。當你擁有最大榮耀時，你能在持續時間內成為行走災厄，在增益效果持續時間內週期性的觸發多個強力元素技能中的一種。
+description	arakaali's lust	輔助任何可以擊中目標的技能，目標身上越多中毒效果，使其造成的傷害逐漸提高。
+description	arbiter's ignition	輔助火焰法術技能。以被輔助的技能點燃時，有一定機率獲得元素統治者。
+description	arbiter's reach	輔助持續的增益效果技能，使你在該技能啟動期間定期為你存在範圍內的友方賦予守護。
+description	arc	從施放者向目標敵人延伸出一道閃電之弧，並對其他附近敵人連鎖。情況許可時，會消耗閃電灌注來造成更多傷害並進一步連鎖。
+description	arcane parry	啟動期間，隨時間為你的招架灌注祕法之力。當完全灌注時，你下一次成功的招架會觸發祕法波動，對所有擊中的敵人施加招架減益，並在短時間內強化你的武器以賦予魔力偷取。
+description	arcane surge	輔助你自己施放的法術，追蹤你施放法術所消耗的魔力。消耗足夠的魔力時，會獲得魔力回復和施法速度爆發。
+description	archmage	啟動時，使你的非引導法術消耗額外的魔力，並造成額外的閃電傷害，兩者皆根據你的最大魔力而定。
+description	archon of chayula	透過對敵人造成混沌傷害來累積榮耀。當你擁有最大榮耀時，你可以懇求幻夢者寄宿於你體內，短暫成為他的統治者。
+description	arctic armour	啟動時，召喚一道會隨時間增強的寒冰屏障。當屏障處於增強階段時，擊中你的近戰攻擊會移除一個階段，引發冰霜爆發，對攻擊者造成冰冷法術傷害。
+description	arctic cyclone	引導並快速旋轉，對你周遭的目標造成傷害並向前移動。和元素地面重疊時會汲取該元素，向被擊中的敵人施加該元素地面對應的減益效果。從血腥或沙戮姿態下使用此技能會在引導的前幾秒向外發射血浪或沙盤。
+description	arctic howl	變形成 狼人型態並以寒冷的姿態猛嚎，傷害並冰凍可冰凍的敵人。如果至少有一名敵人被冰凍或 擊中，此技能會以冰冷傷害賦能你的攻擊，造成會創造冰緩地面的賦能重擊，並使你的友方獲得額外冰冷傷害。此技能的冷卻時間可以透過消耗一顆耐力球以重置。
+description	arctic tomb	啟用期間，會定期獲得冰霜屏障層數，每層可提供更多護甲。當你擁有此增益時受到敵人擊中，會消耗所有層數以觸發極寒憾破，並在周圍釋放一股冰冷法術傷害爆發。
+description	arjun's medal	輔助十字弓技能，在被輔助的技能造成擊殺時，裝填一發弩箭至所有十字弓彈藥技能。
+description	armour break	輔助會擊中目標的技能，使該技能有一定機率在完全破壞目標護甲時根據其強度賦予一顆耐力球。
+description	armour break ii	輔助會擊中目標的技能，使擊中根據造成物理傷害的一部分造成護甲破壞。以被輔助的技能完全破甲時，你有機率會獲得一顆耐力球。
+description	armour break iii	輔助會擊中目標的技能，使擊中根據造成物理傷害的一部分造成護甲破壞。以被輔助的技能完全破甲時，你有機率獲得一顆耐力球。
+description	armour breaker	對目標進行一次強而有力的打擊，擊退敵人並削弱他們的護甲。
+description	armour demolisher i	輔助任何技能，加強其護甲破壞效果。
+description	armour demolisher ii	輔助任何技能，加強其護甲破壞效果。
+description	armour explosion	輔助會擊中的攻擊和戰吼，使其完全破壞目標的護甲時觸發火焰爆炸。
+description	armour implosion	輔助會造成擊中的攻擊和戰吼。當被輔助的技能擊中受到完全破甲的敵人時會觸發內爆，但會使其本身無法造成護甲破壞。無法輔助會消耗破甲的技能。
+description	arms length	輔助會擊中目標的技能，使那些擊中造成的擊退效果大幅提高。
+description	artillery ballista	佈署一個砲塔 圖騰，該圖騰會降下一輪會造成 釘身和 癱瘓的齊射弩箭。
+description	assassin's mark	標記一名目標，使其更容易被禁錮。將目標禁錮會啟動印記，施加強效的暴擊弱點並消耗該印記。
+description	astral projection	輔助新星技能，讓這些技能在使用時，作用於目標位置，而非以你為中心。
+description	atalui's bloodletting	輔助任何技能，使其一部分的魔力消耗轉換為消耗生命。被輔助的技能會獲得相當於部分生命消耗的額外物理傷害。無法輔助保留精魂的技能。
+description	atmospheric mana	輔助持續增益效果技能，使進入貧魔狀態時，在短時間內即使魔力不足，也不會阻止你施放法術或觸發。
+description	attrition	啟動時，你與稀有和傳奇敵人交戰的時間越久，對其造成的擊中傷害越高，且與其交戰足夠久之後，獲得撲殺效果。
+description	atziri's allure	輔助你自身施放的詛咒法術技能，使這些詛咒無視一般詛咒上限，但會反射至你身上。
+description	atziri's communion	輔助常駐技能，使其保留生命而非精魂。無法輔助會創造召喚物的技能。
+description	atziri's impatience	輔助由自身使用、且具有冷卻時間的技能，大幅增加其冷卻時間恢復率速度，但使用時會使你失去生命、魔力和能量護盾。無法輔助主要、持續、或是由召喚物使用的技能。
+description	auto reload	輔助十字弓彈藥技能，使其在沉重暈眩一名目標時自動裝填。
+description	avowed inexorable critical	輔助任何由你自身使用且會擊中目標的技能，使其能隨時間累積暴擊機率但也會隨時間失去暴擊傷害加成。
+description	axe slash	以你的斧施展打擊。
+description	azmerian swarms	啟動時，在擊殺受元素異常狀態影響的敵人、或擊中受元素異常狀態影響的稀有和傳奇敵人時，會召喚短暫存活的阿茲莫里群落。這些群集為無法被指定的召喚物，且會追捕並攻擊周遭的敵人，在擊中時施加仙靈之火。
+description	azmerian wolf	召喚一隻遠古的復甦阿茲莫里巨狼，被號令時將會嚎叫並呼喚魂靈開始永恆狩獵。其攻擊時將會癱瘓目標，且可以猛撲撕咬以施加流血，或嚎叫並啟發周遭友方。
+description	ball lightning	發射一個緩慢移動、可穿越敵人的投射物。該投射物本身無法擊中敵人，但會不斷對附近敵人釋放閃電。情況許可時，會消耗火焰灌注來造成持續緩速，在行進過程中產生點燃地面，並在消散後爆炸，對一個區域造成火焰傷害。
+description	ballistics	輔助投射物技能，使投射物的行進更為快速，並使投射物速度的增減也套用於傷害。
+description	barbs i	輔助打擊技能。當你以荊棘傷害進行反擊後，你也會對被輔助的技能擊中的目標造成你的荊棘傷害。
+description	barbs ii	輔助打擊。當你以荊棘傷害進行反擊後，你也會對被輔助的技能擊中的目標造成你的荊棘傷害。
+description	barbs iii	輔助打擊。當你以荊棘傷害進行反擊後，你也會對被輔助的技能擊中的目標造成兩次你的荊棘傷害。
+description	barrage	準備一波箭矢或長矛，賦能你下一次可重複的弓或投射物長矛攻擊，使其重複多次。使用時消耗你的狂怒球，以追加額外重複次數。
+description	barrier invocation	啟動時，當你的能量護盾承受到敵人的擊中傷害，便會獲得能量。收集到足夠的能量後使用祈願，將會消耗能量以觸發插槽中的法術，若有足夠的能量則可以觸發多次。
+description	bastion of light	靜止不動時，光輝壁壘會開始充能。充能完畢時，會在你腳下生成奉獻地面，並獲得光輝壁壘增益，提供生命回復、移動速度、免疫元素異常狀態以及輕微暈眩。
+description	battershout	輔助戰吼技能。被輔助的技能會消耗完全破甲來觸發對範圍內目標的物理傷害爆炸，但這些爆炸本身無法造成破甲。
+description	batwing brume	消散成一陣蝙蝠群，再次出現在目標位置並釋放一陣蝙蝠風暴。該風暴會迅速的對其中的敵人造成攻擊傷害，且為友方賦予更多閃避。
+description	beetle swarm	利用克拉里的力量以被動的消耗存在範圍內的屍體，使覆葬甲蟲召喚物迸發而出。這些甲蟲會朝著敵人衝刺並爆炸，破壞他們的護甲。
+description	beguiling shades	輔助可使你進入潛行的技能，當你即將被偵測到時，會犧牲你最近的幽影以在短時間內避免被偵測。此效果可發生多次。
+description	behead i	輔助打擊技能，使其能從擊殺的稀有怪物身上偷取 1 個詞綴。
+description	behead ii	輔助打擊技能，使其能從擊殺的稀有怪物身上偷取 2 個詞綴。
+description	berserk	啟動時，加強你的盛怒，但會使你失去生命而不會失去盛怒。
+description	bhatair's vengeance	輔助由自身使用或觸發、且可以擊中的攻擊和戰吼技能。以被輔助的技能冰凍一名敵人會短暫的以冰冷傷害強化自身和友方，持續一段時間。
+description	bidding i	輔助召喚物技能。被輔助的召喚物造成更多傷害，且號令技能的冷卻時間恢復率增加。
+description	bidding ii	輔助召喚物技能。被輔助的召喚物造成更多傷害，且號令技能的冷卻時間恢復率增加。
+description	bind spectre	捕捉遭擊敗怪物的靈魂，將這顆寶石轉變為允許你將怪物的鬼魂召喚為復甦召喚物。
+description	biting frost i	輔助任何會擊中的技能，使其對冰凍的目標造成更多傷害，但消耗其冰凍狀態。無法輔助本身就已經會消耗冰凍的技能。
+description	biting frost ii	輔助任何會擊中的技能，使其對冰凍的目標造成更多傷害但消耗他們的冰凍狀態，並改為冰緩他們。無法輔助本身就已經會消耗冰凍的技能。
+description	bitter dead	消耗符文保護並以一片區域為目標，將屍體轉化為會追蹤並冰緩周遭敵人的苦澀核心。核心會在持續時間結束時爆炸，創造會造成額外冰冷持續傷害的符文。
+description	black powder blitz	將閃避翻滾替換為爆炸輔助的跳躍，從義腿的火砲射出一發砲彈，對你所逃離區域內的敵人施加致盲和點燃。該爆炸也會使效果範圍內的任何擲彈一起爆炸。
+description	blade conduit	以你的劍傳導閃電，在你周遭呼喚一道奔騰的新星，並留下感電地面。
+description	blade eruption	輔助由你自身使用且會擊中的近戰攻擊，使其在擊中時觸發埋藏之刃。無法輔助會觸發埋藏之刃的技能。
+description	blade of night	用你的匕首揮砍，對擊中的敵人觸發黑暗之握。處於伏擊狀態時，會衝刺至你的目標並擊中大範圍內的所有敵人。
+description	blade plunge	將你的刀刃插入地面，對周遭敵人造成傷害並釋放出多道裂隙，裂隙的尾端會觸發埋藏之刃。引導結束後，所有埋藏之刃會爆炸。額外引導一次攻擊時間會使埋藏之刃進入蓄能狀態，使其爆炸造成更高傷害並擁有更大範圍。從血腥姿態或沙戮姿態下使用此技能時，會在埋藏之刃周遭創造多個血池或是沙盤，在直到你結束引導前持續對周遭敵人造成傷害。
+description	blade vortex	引導以週期性地從你周圍大範圍內的目標身上抽取穿刺，並創造出被拉向你身邊繞行旋轉的刀刃。這些刀刃在擊中敵人達固定次數後會碎裂消散，但若你停止引導則會繼續繞行。你的武器在引導期間也會化為一把刀刃繞行旋轉，但在你停止時會返回手中。
+description	blasphemy	將所有插槽中的詛咒技能轉變為惡毒光環，將效果套用於周圍所有敵人。
+description	blazing critical	輔助自身使用且會擊中目標的技能。以被輔助的技能暴擊時會在一段時間內以火焰傷害強化你的所有攻擊。
+description	blazing glare	被擊中時，釋放一道烈焰復仇新星，造成法術火焰傷害並致盲被擊中的敵人。
+description	blazing vortex	朝天射出一箭，在落點捲起一道烈焰漩渦，持續造成火焰傷害並阻礙身處其中的敵人。朝漩渦發射的箭矢、投擲的長矛與十字弓矢會被吸入其中，使漩渦朝四周噴射出一圈複製的投射物。漩渦會持續一段時間，或直到複製了一定數量的投射物為止。複製的投射物可被其他漩渦再次複製。
+description	bleed i	輔助任何會擊中目標的技能，有一定機率造成流血。
+description	bleed ii	輔助任何會擊中目標的技能，有一定機率造成流血。
+description	bleed iii	輔助任何會擊中目標的技能，使其造成流血。
+description	bleed iv	輔助任何會擊中的技能，使其對流血目標造成更多近戰物理傷害，但自身無法造成流血。被輔助的技能也會在擊中時造成切割。
+description	bleeding concoction	消耗魔力藥劑的充能，投出一個爆炸瓶，對一片區域造成物理攻擊傷害，並使受擊中敵人的流血加劇。此傷害並不基於你的空手傷害，所以不視為空手攻擊。
+description	blessing of lunaris	向月影神獻出你的能量護盾並獲取其祝福，使自身獲得冰冷傷害加成。當此增益啟動時，你的法術會於擊中時呼喚映月光束。
+description	blinding potency	輔助任何會擊中敵人的技能，增加其施加的致盲效果。
+description	blindside	輔助會造成傷害性擊中的技能。被輔助的技能對被致盲的目標更容易造成暴擊，並會對被致盲的目標造成更高的暴擊傷害，但本身無法造成致盲。
+description	blink	啟動時，以一個冷卻時間極短的法術取代你的閃避翻滾，讓你可穿越空間，立即現身於中距離外的一處。
+description	blood boil	在你存在範圍中的敵人會週期性地累積鮮血沸騰。當它們死亡後，沸騰的鮮血便會引爆，並對其附近的敵人施加腐化之血。
+description	blood hunt	朝一個目標突進，並施展穿刺。擊中一名承受失血的敵人會引發血爆，也會將流血消耗。這個技能無法受到先祖強化。
+description	blood rage	克服戰鬥的狂怒，消耗你當前所有的盛怒以獲得狂怒球。
+description	blood reave	輔助會擊中的近戰攻擊，使你在擊殺一名流血目標時獲得血浸，但會使其無法施加流血。
+description	blood reservoir	啟動時，將你透過偷取恢復的生命按一定比例儲存為血液。使用此技能會劇烈噴出儲存的血液，在短時間內對你周圍的敵人造成傷害。
+description	blood sacrifice	獻祭一部分生命以獲得鮮血聖禮，使你的攻擊擊中必定造成流血，並使你存在範圍內的敵人獲得腐化之血。持續時間會根據所獻祭的生命值延長。
+description	bloodhound's mark	對一個目標施加印記，使他們失血，並累積沉重暈眩。若目標在有印記時被沉重暈眩、或是承受足量失血並遭到擊殺時印記會啟動，消耗自身以釋放一次鮮血爆炸。帶有印記的目標承受失血時，印記持續時間不會倒數。
+description	bloodied blade	向前旋身並進行兩次劈斬打擊。擊中一名受招架的目標會消耗該減益以造成一陣會施加流血的血肉爆炸；若使用此技能時消耗一顆狂怒球，則每個被擊中的目標都會觸發爆炸。按住技能會使你進入準備姿態；若技能消耗了受招架或消耗了一顆狂怒球，則會改為進入血腥姿態。
+description	bloodlust	輔助會擊中的近戰攻擊技能，使其對流血的目標造成更多傷害，但技能不再能夠造成流血。
+description	bloodmoon crystals	發射充滿鮮血的爆裂碎片，根據目標身上流血預期傷害的一定百分比，在範圍內造成物理傷害。無法施加流血。
+description	bloodstalker	鎖定你的獵物並逼近取其性命，進入潛行狀態並創造一個幽影。系統會隨機選擇附近一名敵人作為你的獵物，而附近所有其他敵人則會受到死神之觸影響，縮短其偵測範圍。擊殺你的獵物會治療你，並觸發一把浸血匕首在受死神之觸影響的敵人之間連鎖彈射。此技能可在使用其他技能期間施放以中斷當前技能。
+description	bloodthirst	輔助會造成擊中的近戰攻擊，使其在擊中處於流血狀態的目標時產生盛怒。
+description	bone blast	施展持續一小段時間的祭祀銘文圈。持續時間結束時，會使範圍內的所有敵人身上冒出骨刺，對其造成傷害，且有可能造成流血。
+description	bone cage	在你的周圍召出一圈骨刺。敵人接觸骨刺時會將其摧毀，承受傷害並被釘身。召出一圈新的骨刺會摧毀前一圈。
+description	bone offering	使用骨刺刺穿一個骷髏以在骨刺存在的時間內為你的召喚物施加護盾，降低他們受到的擊中傷害。當受到的擊中傷害超過一定門檻，該召喚物的護盾會吸收那次擊中的所有傷害，然後護盾會引爆。骨刺屬於召喚物，並且會為自己施加護盾。如果骨刺死亡，你其他召喚物身上的護盾會消失。
+description	bone shrapnel	當你使敵人陷入釘身狀態時，造成物理法術範圍傷害。
+description	boneshatter	使用近戰打擊攻擊敵人。該打擊會對處於可暈眩狀態的敵人造成沉重暈眩。對敵人造成沉重暈眩時會產生一道衝擊波，對範圍內造成大量傷害並獲得一顆耐力球，稀有度越高的怪物會提供額外的球。
+description	bonespear field	重踏地面，使前方地面竄出一片骨矛。骨矛會持續一段時間，或在敵人接觸時爆炸，造成傷害，並使其受到癱瘓與穿刺。
+description	bonestorm	引導並在空中施展出骨刺，接著釋放以將其射向敵人並爆炸。破片會穿刺被擊中的敵人，使後續對這些目標的攻擊擊中造成額外傷害。消耗暴擊球使爆炸更為劇烈。
+description	boundless energy i	輔助主要技能。被輔助的技能產生能量的速度大幅加快。
+description	boundless energy ii	輔助主要技能。被輔助的技能的能量產生大幅加快。
+description	bounty	輔助任何會擊中目標的技能，使其擊殺的目標也會賦予藥劑和護符充能。
+description	bounty ii	輔助任何會擊中目標的技能，使得擊殺的目標也會賦予更多藥劑和護符充能。
+description	bow shot	以你的弓射出一支箭矢。
+description	brambleslam	輔助重擊技能，使其觸發荊棘叢，會在地面上產生危險的荊棘，造成傷害並癱瘓目標。無法輔助由召喚物或圖騰使用的技能。
+description	branching fissures i	輔助在地面產生裂縫的近戰攻擊，使其產生額外的第二段裂縫，自主要的裂縫發散，且具有較低的效果範圍和傷害。
+description	branching fissures ii	輔助在地面產生裂縫的近戰攻擊，使其產生額外的第二段裂縫，自主要的裂縫發散，且具有較低的效果範圍和傷害。
+description	breachlord's amalgam	輔助由自身使用的、發射投射物且原本沒有冷卻時間的閃電或冰冷技能，為其新增冷卻時間，使投射物在穿透目標後返回。
+description	breachlord's rift	輔助任何會擊中的技能，使其對被其冰凍或感電的目標造成護甲破裂，且在完全破裂護甲時增加其承受的冰冷與閃電傷害。
+description	break endurance	輔助任何會擊中的技能，使其會根據目標的強度在完全破壞目標的護甲時有機率獲得一顆耐力球。
+description	break posture	輔助攻擊，使其對完全護甲破壞的目標造成目眩。
+description	breaking pin	輔助任何會造成擊中的技能。當受到被輔助技能釘身的目標被擊中時，也會破壞其護甲。
+description	briarpatch	啟動時，儲存你造成的一部分物理攻擊傷害。施放法術會使用儲存的傷害並創造一片荊棘地面並對移動的敵人造成法術傷害。
+description	brink i	輔助會擊中的近戰攻擊技能，被輔助的技能會使沉重暈眩累積得更快，但其本身無法造成沉重暈眩。
+description	brink ii	輔助近戰攻擊技能，被輔助的技能會使沉重暈眩累積得更快，但其本身無法沉重暈眩。
+description	brittle armour	輔助任何會擊中的技能。以受輔助技能冰凍目標會使其承受的物理傷害造成護甲破壞。以被輔助技能完全破壞護甲同時也會增加其承受來自擊中的冰冷傷害。
+description	brutality i	輔助任何造成傷害的技能，犧牲所有其他傷害類型提高其物理傷害。
+description	brutality ii	輔助任何造成傷害的技能，犧牲所有其他傷害類型提高其物理傷害。
+description	brutus' brain	輔助創造召喚物的技能，使那些召喚物無法造成或承受傷害。無法輔助創造無法被傷害的召喚物的技能。
+description	bunkerbuster	指定一個位置，命令距離最近的復甦召喚物前往該處，並解除該召喚物身上的冰凍與釘身狀態，隨後犧牲該召喚物以引爆強大的法術傷害爆炸。
+description	burgeon i	輔助由自身使用的引導技能，使其引導的時間越長，造成的傷害越高。
+description	burgeon ii	輔助由自身使用的引導技能，使其引導的時間越長，造成的傷害越高。
+description	burning effigy	召喚一座圖騰，向被點燃的敵人以熔岩灌注轟炸。
+description	burst nova	輔助投射物技能，使他們以環狀方式發射額外投射物，以降低傷害和新增一個冷卻作為代價。無法輔助從上方降下投射物的技能。無法輔助原先已有冷卻時間的技能。
+description	bursting fen toad	此技能會創造一隻會短暫四處跳躍、並隨後爆炸的劇毒蟾蜍，對一片區域造成攻擊傷害並施加中毒。此傷害不基於你的武器。
+description	bursting plague	輔助任何會擊中的技能，使其造成中毒的目標會隨時間經過累積疫源，並在死亡時引起疫源爆發。無法輔助由召喚物使用的技能。
+description	cackling companions	啟動以召喚一群鬣狗盟友。鬣狗們在初次現身時會叫喊，阻礙周遭的敵人，且有機率癱瘓牠們擊中的敵人。
+description	cadence	輔助由自身使用的攻擊。每次使用被輔助的技能會提高其攻擊速度，但在短時間內過於頻繁使用，便無法使用該技能。持續技能則會改為在使用期間週期性的獲得攻擊速度。
+description	calculated traps	輔助陷阱技能，使其在敵人靠近時不會被觸發，改為可由引爆技能引爆，並造成更多傷害。
+description	called shots	每幾秒對附近一個沒有印記的敵人施加一個插槽中的印記技能。消耗插槽中的印記會使其重新施加至一個沒有印記的敵人。此重新施加最多每半秒發生一次。
+description	caltrops	輔助遠程長矛攻擊。被輔助的技能生成的投射物抵達飛行終點時，便會生成蒺藜。
+description	candlemaker's incinerate	從手中召喚出一道火焰洪流，點燃前方的敵人。火焰會隨著你持續引導而逐漸增強。如果允許，會消耗一個火焰灌注，以大幅提高射程並施加曝曬。
+description	cannibalism i	輔助持續的增益效果技能，使你在該技能啟動期間，可以透過擊殺目標恢復生命。
+description	cannibalism ii	輔助持續增益效果的技能，使你在該技能啟動期間，可以透過擊殺目標恢復生命。
+description	cast on block	啟動時，當你格擋時獲得能量，並在到達最大能量時觸發插槽中的法術。
+description	cast on charm use	啟動時，當你的其中一個護符被使用時會獲得能量，並在到達最大能量時觸發插槽中的法術。
+description	cast on critical	啟動時，當你暴擊敵人時獲得能量，並在到達最大能量時觸發插槽中的法術。
+description	cast on dodge	啟動期間，當你閃避翻滾時獲得能量，並在到達最大能量時觸發插槽中的法術。
+description	cast on elemental ailment	啟動期間，當你對敵人造成冰凍、感電或點燃時獲得能量，並在到達最大能量時觸發插槽中的法術。
+description	cast on minion death	啟動期間，你的持續召喚物被擊殺時會使你獲得能量，並在到達最大能量時觸發插槽中的法術。等級非常落後的召喚物具有一個能量產生懲罰。無法插入創造召喚物的法術。
+description	catalysing elements	被輔助的技能會被元素地面強化，觸發與友方強化元素地面相同類型的催化解放。
+description	catha's brilliance	輔助會召喚盟友的技能，使附近的目標致盲並點燃。點燃的傷害基於被輔助召喚物的生命值計算。
+description	chain i	輔助投射物技能和任何其它會連鎖的技能，使其造成額外連鎖次數。
+description	chain ii	輔助投射物技能和任何其它會連鎖的技能，使其造成額外連鎖次數。
+description	chain iii	輔助投射物技能和任何其它會連鎖的技能，使其造成額外連鎖次數。
+description	chain reaction	輔助陷阱技能，使你在伏擊時，依序觸發的每個陷阱都會使其造成更多傷害。
+description	chaos attunement	輔助會擊中敵人的技能，使其獲得混沌傷害，但消耗更多魔力。
+description	chaos bolt	對目標發射一道混沌能量。
+description	chaos mastery	輔助混沌技能，使其獲得一等額外等級。不能輔助沒有等級的技能。
+description	chaotic freeze	輔助可造成非異常狀態混沌持續傷害的法術。因被輔助技能造成的減益效果而受到持續傷害的目標，在承受任何來源的混沌傷害擊中時都會累積冰凍。無法輔助由召喚物使用的技能。
+description	chaotic surge	賦予你的武器波動。該武器的非近戰投射物攻擊會消耗波動，使得射出的投射物在抵達飛行終點時爆炸。
+description	charge inhibitor	輔助由你自己使用或觸發的任何技能，若你擁有能量球，則會使其造成更多傷害，但會防止其消耗能量球。無法輔助需要能量球才能使用的技能。
+description	charge profusion i	輔助可產生能量球的技能，使其在產生能量球時，有一定機率產生一顆額外的能量球。
+description	charge profusion ii	輔助可產生能量球的技能，使其在產生能量球時，有一定機率產生一顆額外的能量球。同時有一定機率生成額外一顆隨機類型的能量球。
+description	charge regulation	啟動時，你會根據生效的能量球獲得強力的增益效果。然而，維持增益效果需每隔幾秒消耗能量球。
+description	charged mark	輔助印記技能，使其啟動時觸發蓄電印記。 蓄電印記會在目標位置創造感電地面。
+description	charged shots i	輔助會擊中的弓攻擊。每以被輔助的技能發出三次射擊，恢復其一部分的魔力消耗，並獲得額外閃電傷害。
+description	charged shots ii	輔助弓的攻擊。每以被輔助的技能發出三次射擊，獲得額外閃電傷害。
+description	charged staff	消耗所有暴擊球為你的細杖充入電能，使細杖攻擊附加閃電傷害和一道閃電震波。在增益效果作用期間再次使用此技能會提升增益效果的持續時間以及傷害。
+description	charm bounty	輔助任何會擊中的技能，使其擊殺的目標賦予更多護符充能。
+description	chayula's grasp	召喚危險的裂痕之手，當敵人過於靠近時會製造粉碎真空。目標身上每有一個詛咒，粉碎真空便會造成額外混沌傷害。
+description	cirel's cultivation	輔助會創造圖騰的技能，使你無法擁有超過一根該圖騰，但是會根據周遭的友方圖騰給予被輔助的圖騰大量增益。無法輔助召喚物使用的技能。
+description	clarity i	輔助持續的增益效果技能，使你在該技能啟動期間，可以獲得更多的魔力回復。
+description	clarity ii	輔助持續的增益效果技能，使你在該技能啟動期間，可以獲得更多的魔力回復。
+description	clash	輔助會擊中的近戰攻擊技能。當你的生命百分比比擊中的目標還低時，被輔助的技能會造成更多傷害。反之，造成的傷害則會降低。
+description	claw stab	以你的爪施展打擊。
+description	cleaving stance	輔助會讓你進入準備姿態的技能，使你已準備時使用的技能增加範圍效果。
+description	cloak of darkness	凝聚你周圍的陰影以保護你免受傷害。此技能開啟期間，你所消耗的任何黑暗都將轉化為守護。
+description	close combat i	輔助會擊中的攻擊，使其根據目標與你的距離遠近，對目標造成更多傷害。
+description	close combat ii	輔助會擊中的攻擊，使其根據目標與你的距離遠近，對目標造成更多傷害。
+description	cloud of vipers	輔助會創造毒霧的技能，使氣雲中佈滿毒蛇，週期性地撕咬敵人並對其造成傷害與緩速。
+description	cluster grenade	發射一顆彈跳擲彈，在引信燃燒完畢後爆炸，並擲出一圈迷你擲彈，這些迷你擲彈將在停下時爆炸。
+description	cluster trap	投擲一個在觸發時會發射大量小型炸彈投射物的陷阱。炸彈會在延遲後或被引爆時爆炸。陷阱與炸彈在爆炸時皆會以破片穿刺敵人。
+description	cobra lash	投擲一枚在潛行狀態下使用時會連鎖並吞噬中毒的蛇形投射物。若該投射物擊中處於中毒狀態的目標，便會根據毒蛇鞭笞的傷害，將其身上的普通中毒替換為壞死劇毒。
+description	coiling bolts	同時朝目標發射一發物理和一發混沌投射物。這些投射物可以沒有上限的從受詛咒的目標處連鎖。
+description	cold attunement	輔助任何會擊中的技能，使其獲得冰冷傷害，但造成更少火焰和閃電傷害。
+description	cold exposure	輔助任何會擊中的技能，使其施加冰凍時造成曝曬。
+description	cold inhibitor	輔助由你自身使用或觸發的可灌注法術，若你擁有冰冷灌注，則使其造成更多火焰與閃電傷害，但會阻止其消耗冰冷灌注。
+description	cold mastery	輔助冰冷技能，使其獲得一等額外等級。不能輔助沒有等級的技能。
+description	combat frenzy	啟動時，當你冰凍、觸電或釘身一名敵人時，賦予你一顆狂怒球。此效果每幾秒只能觸發一次。
+description	combo finisher i	輔助由自身使用的近戰攻擊。在累積足夠的連擊之前，被輔助的技能無法使用，但可提高造成的傷害。無法輔助已經具有連擊的技能。
+description	combo finisher ii	輔助由自身使用的近戰攻擊。在累積足夠的連擊之前，被輔助的技能無法使用，但可大幅提高造成的傷害。無法輔助已經具有連擊的技能。
+description	combustion	輔助攻擊技能。擊殺被受輔助技能點燃的敵人時，會在短時間內為你的攻擊灌注火焰傷害。
+description	comet	從空中召下一塊寒冰，對目標地點造成高額傷害。瞄準你自己附近時會使你在施放時向後跳。情況許可時，會消耗一道火焰灌注來引起破壞力強大的冰冷和火焰爆發。
+description	commandment	輔助帶有號令技能的召喚物。被輔助的召喚物使用的號令技能有大幅提高的冷卻恢復速度，但非號令技能不會造成傷害。
+description	commiserate	輔助由自身使用或觸發、會造成傷害性擊中的技能。若你在施加被輔助的技能時有異常狀態，輔助技能便會造成更強的對應異常狀態，同時移除其對你造成的異常狀態。
+description	compound fracture	輔助會擊中的技能。被輔助的技能擊中沉重暈眩的目標時，會加劇其身上的流血。
+description	compressed duration i	輔助任何具持續時間的技能，縮短其持續時間。
+description	compressed duration ii	輔助任何具持續時間的技能，縮短其持續時間。
+description	conceal	輔助能使你進入潛行狀態的技能，使其在讓你進入潛行時賦予你黑暗。
+description	concentrated area	輔助任何有範圍效果的技能，使該範圍變得更小，但其造成的任何範圍傷害更高。
+description	concoct i	輔助由自身使用且會擊中的技能。被輔助的技能會消耗一定百分比的最大生命藥劑充能，並根據消耗的生命藥劑充能來造成更強力的流血效果。
+description	concoct ii	輔助由自身使用且會擊中的技能。被輔助的技能會消耗一定百分比的最大生命藥劑充能，並根據消耗的生命藥劑充能來造成更強力的流血效果。
+description	concussive runes	輔助會擊中的攻擊，使其在沉重暈眩時從目標位置處釋放一道符文震波。震波會消耗符文保護，且不會在你沒有足夠符文保護時觸發。
+description	concussive spells	輔助會擊中目標的法術。被輔助的技能以物理傷害暴擊目標時會施加目眩。
+description	concussive trap	投擲一個觸發時會釋放一道強力的衝擊波的陷阱，造成顯著的重擊眩暈累積。被擊中的冰凍目標其冰霜外殼會碎裂並引爆；被點燃的目標會釋放一道將點燃擴散為點燃地面的扇形餘燼；並使範圍內的毒霧擴張。
+description	conductive runes	消耗符文保護以在你正前方的錐形區域內創造數個危險符文，這些符文需要一段時間才能武裝。武裝後，當敵人踩上這些符文時會使其啟動並爆炸，造成不基於你武器傷害的攻擊傷害並施加觸電累積。
+description	conduit	當一個陷阱被觸發時會對一名周遭敵人釋放一道閃電光束。光束會連鎖至周遭敵人。
+description	consecrate	在你周圍創造一片奉獻地面。
+description	considered casting	輔助會擊中目標和由自身施放的法術技能，犧牲施法速度來提高傷害。
+description	contagion	使一名敵人受到混沌持續傷害的減益效果。如果該敵人在受到瘟疫影響時死亡，其會擴散目標上自身的效果、詛咒、和其他混沌持續傷害減益效果至附近的敵人身上。以此方式擴散的每個中毒會擴散至範圍內的單一目標，其他被擴散的減益效果則會擴散至所有目標。若復活或引爆受到瘟疫影響的屍體，召喚物或爆炸則會在擊中時散播瘟疫。
+description	contingency plan	動用你的緊急儲備，獲得一個暫時性增益，使你能投擲更多陷阱。每投擲一個陷阱都會消耗一次冷卻使用次數。
+description	controlled destruction	輔助擊中目標的法術，提升其傷害，但無法造成暴擊。
+description	controlled hazard	輔助會創造危險的技能，使該危險無法在創造之初的3秒內被觸發。
+description	convalescence	生效時賦予你一個技能，使用後可立即開始充能能量護盾，並獲得一個持續一段時間的增益效果，使充能不會遭到中斷。該增益效果在能量護盾達到最大時移除，且該技能在能量護盾已滿時無法使用。
+description	cool headed	輔助持續增益效果技能，使被輔助的技能啟動期間施加在你身上的點燃持續時間縮短。
+description	cooldown recovery i	輔助具冷卻時間的技能，增加其冷卻時間恢復率速度。無法輔助由召喚物使用的技能。
+description	cooldown recovery ii	輔助具冷卻時間的技能，增加其冷卻時間恢復率速度。無法輔助由召喚物使用的技能。
+description	corpse conservation	輔助消耗屍體的技能，使其有一定機率在生效時不摧毀屍體。
+description	corrupting cry i	輔助戰吼，使其觸發腐化戰吼，對其效果範圍內的目標施加腐化之血。
+description	corrupting cry ii	輔助戰吼，使其觸發腐化戰吼，對其效果範圍內的目標施加腐化之血。
+description	coursing current	輔助會擊中的技能。以被輔助的技能感電或觸電一名目標時會觸發雷鳴湍流，向周遭濕透的目標發射連鎖閃電投射物。
+description	crackling barrier	輔助引導技能。引導被輔助的技能時，你會根據最大魔力獲得閃電荊棘。
+description	crackling palm	當你以空手近戰攻擊擊中時會降下雷彈，對周圍的所有敵人造成空手攻擊傷害。
+description	crater	輔助會躍至空中的近戰技能，使你在落地時觸發隕坑衝擊。
+description	crazed minions	輔助會召喚復甦召喚物的召喚物技能。被輔助的召喚物若近期被復甦，造成的傷害則會大幅提高。
+description	creeping chill	輔助任何會創造冰晶的技能。使該技能如果允許的話，則消耗一顆暴擊球並在冰晶周圍創造冰緩地面。
+description	crescendo i	輔助會在連擊最後造成最終打擊的打擊技能，使你可以連續使用兩次最終打擊。
+description	crescendo ii	輔助會在連擊最後造成最終打擊的打擊技能，使你可以連續使用兩次最終打擊。同時，非最終打擊的攻擊會加快。
+description	cross slash	變形為狼人並向後躍起，同時用雙爪撕裂地面。敵人可分別被兩道爪痕擊中。以兩道爪痕同時擊中帶有印記的敵人，會啟動印記並引發額外的衝擊波。碎片會被拉向兩道爪痕交會的位置並立即引爆。此技能可在使用其他技能期間施放以中斷當前技能。
+description	crossbow shot	使用十字弓發射一支弩箭。
+description	crushing earth	引導以凝聚周圍的大地，化為一顆巨石投射物。釋放巨石會在目標地點造成毀滅性的撞擊，其範圍與威力會根據你引導的時間而提升。
+description	crushing fear	衝向一名敵人並對其進行打擊，若敵人的生命夠低則將其撲殺。當此技能擊殺敵人時，你將會抽取他們臨終的恐懼，將其粉碎並釋放一道震波。你周圍的可撲殺的敵人會被重點標示。
+description	crystalline shards	輔助會產生冰晶的技能。來自被輔助的技能的冰晶爆炸並造成傷害時，將會穿刺目標。
+description	cull the weak	衝向一名敵人並將其貫穿，若目標生命值夠低則將其撲殺；若成功撲殺目標，則會對範圍內其他可撲殺的目標發動額外的衝刺打擊。此打擊每擊殺一名敵人便會賦予一個狂怒球，擊殺高稀有度的怪物則會賦予額外能量球。你周圍可被撲殺的敵人將會被高亮標示。
+description	culling strike i	輔助會擊中的攻擊技能，使其撲殺擊中的稀有和傳奇目標。
+description	culling strike ii	輔助會擊中的攻擊技能，使其撲殺擊中的稀有和傳奇目標，並增加其撲殺目標的門檻。
+description	culmination i	輔助近戰攻擊技能。當你以其他近戰攻擊成功打擊目標時，被輔助的技能會獲得連擊。被輔助的技能使用時會重置其連擊，並根據使用時擁有的連擊越高，造成更多傷害。無法輔助已會獲得連擊、或是由召喚物使用的技能。
+description	culmination ii	輔助近戰攻擊技能。當你以其他近戰攻擊成功打擊目標時，被輔助的技能會獲得連擊。被輔助的技能使用時會重置其連擊，並根據使用時擁有的連擊越高，造成更多傷害。無法輔助已會獲得連擊、或是由召喚物使用的技能。
+description	cursed ground	輔助詛咒技能。被輔助的詛咒技能會產生區域，只要目標在這些區域內，就會受到詛咒。
+description	curtain call	當你的印記啟動時觸發，產生一陣煙霧爆發，使附近的觀眾陷入致盲、賦予你潛行，並在你原本站立的位置留下一道幽影。
+description	cyclone	引導以高速旋轉，對周圍目標造成傷害並向前移動。經過元素地表時會吸收該元素屬性，對擊中的敵人施加該元素地面的減益效果。在血腥或沙戮姿態下使用此技能時，引導的最初幾秒會向外飛出鮮血波浪或沙盤；而在鮮血地面上旋轉，則會使其轉化為鮮血強化狀態。
+description	dagger stab	以你的匕首施展打擊。伏擊時，則會衝刺至目標並打擊。
+description	dancing mirages	啟動時，被動地留下你最近期過去的砂之幻影。施放法術以回到最先前的幻影，傳送至該幻影的位置並獲得流順之風。
+description	danse macabre	輔助奉獻技能。被輔助的技能的增益效果提高，且造成更多傷害，但是在施放時會額外瞄準一個骷髏召喚物。如果沒有額外的骷髏召喚物可供瞄準，就不會賦予傷害或增益效果。
+description	daresso's passion	輔助鬥旗技能，使其使用的榮耀需求大量減少
+description	dark effigy	召出一個圖騰，對帶有混沌持續傷害減益效果的敵人進行猛烈攻擊。
+description	dark pact	犧牲一個召喚物的生命，對其周圍範圍內造成混沌傷害。如果你沒有召喚物，則改為犧牲你自己的生命。
+description	dark torture	輔助近戰攻擊，使其消耗黑暗以視為在潛行狀態下進行攻擊。
+description	dart traps	此技能會在你的危險被啟動時觸發，並朝十字方向發射可造成癱瘓與中毒的飛鏢。
+description	dauntless	輔助任何會擊中的技能。未保持靜止不動一段時間，被輔助的技能便無法使用，但你保持靜止的時間越久，其傷害便會逐漸增加。無法輔助具有冷卻時間，或另一種使用條件的技能。
+description	daze	輔助攻擊，使其根據造成物理傷害的一部分累積目眩。
+description	dazing cry	輔助戰吼，使其在使用時對目標造成目眩。
+description	dazzle	輔助會擊中的攻擊技能。被輔助的技能必會擊中目眩的目標，但會在擊中時消耗目眩，且自身無法造成目眩。無法輔助本身已經會消耗目眩的技能。
+description	deadly herald	輔助捷光環技能，使其造成更多傷害。
+description	deadly poison i	輔助任何會擊中的技能，使其造成更少傷害，但造成更強力的中毒。
+description	deadly poison ii	輔助任何會擊中的技能，使其造成更少傷害，但造成更強效的中毒。
+description	deadly resolve	輔助由自身使用的引導技能。引導被輔助的技能時，會週期性的獲得致死決意層數。在你受到擊中時消耗一層，並朝該目標觸發一道致命的斬擊。
+description	deatheater	輔助會賦予潛行的技能，使你在進入潛行時消耗附近的屍體以回復生命與魔力。
+description	deathmarch	輔助會召喚復甦召喚物的技能。被輔助的召喚物在死亡時，會為附近的友方召喚物恢復生命，並為這些召喚物移除異常狀態。
+description	decay	輔助會造成衰敗的技能，使該技能套用更多衰敗，但造成的傷害減少。
+description	decaying hex	輔助詛咒技能。被輔助的技能會在每個受其詛咒的目標身上觸發瀆神衰敗，施加一個會施加衰敗的非傷害型減益效果。
+description	decompose	消耗一具屍體以創造出一片可燃毒霧，對其中的敵人施加壞死劇毒。引爆技能會引爆毒霧，造成猛烈的火焰爆炸。
+description	deep cuts i	輔助任何會擊中的技能，使其造成更少傷害，但造成更強力的流血。
+description	deep cuts ii	輔助任何會擊中目標的技能，使其造成更少傷害，但造成更強效的流血。
+description	deep freeze	輔助任何會擊中目標的技能，使其造成的冰凍持續時間延長。
+description	defensive stance	輔助會讓你進入準備姿態的技能，讓你在進入姿態時獲得守護。
+description	defiance banner	啟動時，攻擊敵人會累積榮耀。當你擁有最大榮耀，你就能放置一面帶有光環的激勵鬥旗，在鬥旗持續期間賦予你和附近的友方護甲值、閃避和移動速度。
+description	defy i	輔助由自身使用、且會擊中的攻擊技能。 若你被包圍，被輔助的技能的擊中傷害很幸運。
+description	defy ii	輔助由自身使用的攻擊技能。 若你被包圍，被輔助的技能的擊中傷害很幸運。
+description	delayed gratification	輔助需要達成特定條件才能使用的技能。被輔助的技能在達到特定條件後可額外使用一次，但達成條件的難度將會提高。
+description	delayed reaction	輔助會產生危險的技能，使這些危險只會在創造後立即觸發，或在持續時間結束時觸發。產生的危險持續時間大幅縮短，且會造成更多傷害。
+description	deliberation	輔助可在移動期間使用的技能，使你在使用時移動較慢，但賦予更多傷害作為交換。
+description	demon form	變形成惡魔，使你的法術變得更加強大。變形為惡魔時，你每秒會獲得惡魔烈焰，導致你以持續增加的速率失去生命。惡魔烈焰最多可疊加至 10 層。生命降至 1 、使用非法術技能，或是再次啟動此技能可以變回人類。
+description	demon magus	啟動以召喚一名復甦惡魔瑪格思，施放插槽中的法術。
+description	derange	輔助由自身使用、可造成傷害的技能。被輔助的技能會獲得一個等同於其魔力消耗的能量護盾消耗，並且造成更多非異常狀態的持續傷害。
+description	despair	在短暫延遲後，對一片區域內的所有目標降下詛咒，降低其混沌抗性。
+description	desperation	輔助由自身使用的近戰攻擊技能。被包圍時，在魔力不足的情況下依舊可使用被輔助的技能。
+description	detonate	觸發你所有已放置的陷阱，使其依照你放置的順序依序引爆。若你在潛行狀態下使用此技能，所有引爆皆視同伏擊，並從你的黑暗獲得額外傷害。
+description	detonate dead	使一具屍體引發劇烈爆炸，對周圍的敵人造成傷害。
+description	detonate living	消耗符文保護並擊中一名低於撲殺門檻的敵人，使其劇烈爆炸，對周遭敵人造成傷害。會高亮處於撲殺門檻的敵人。
+description	detonating arrow	經過引導充能後，射出一發燃燒箭矢。在最大階段下，箭矢會在抵達飛行終點時引爆。
+description	devastate	輔助任何會擊中目標的技能，對目標造成沉重暈眩時施加護甲破壞。
+description	devour	變形 成 飛龍型態並吞噬一具屍體或可撲殺的敵人，以及額外的周遭屍體。根據每一吞噬的敵人或屍體數量回復自身生命並獲得一顆暴擊球。如果目標距離夠遠，則會跳躍至目標並對著地位置周遭敵人造成傷害。當以周遭敵人或屍體做為目標時並不會跳躍或重擊。
+description	dialla's desire	輔助任何有等級的技能，增加其等級和品質，並減少其消耗和保留。
+description	direstrike i	輔助持續增益效果技能，使你在被輔助的技能啟動期間，於貧血時造成的攻擊傷害增加。
+description	direstrike ii	輔助持續增益效果技能，使你在被輔助的技能啟動期間，於貧血時造成的攻擊傷害增加。
+description	discipline	施放一個光環，賦予你和你存在範圍內的友方額外的能量護盾總量。
+description	disengage	以長矛尖端崩裂正前方的地面，對敵人造成傷害，同時向後跳躍。消耗所擊中敵人帶有的受招架減益效果，同時釋放一道震波，並賦予你一個狂怒球。這個技能可搭配其他技能使用，讓你在跳躍時可躲開打擊和投射物。這個技能無法受到先祖強化。
+description	dismember i	輔助會擊中的攻擊，使其在肢解目標時從其身上割下血肉塊。
+description	dismember ii	輔助會擊中的攻擊，使其在肢解目標時從其身上割下血肉塊。
+description	doedre's undoing	輔助詛咒技能。被輔助的技能會創造一個區域，詛咒其中的目標，並在該區域生成巫蟾。巫蟾會跳向靠近的目標，並更積極地尋找被詛咒的目標。當牠們以跳躍擊中目標時，會觸發黑暗業報，使巫蟾猛烈爆炸。
+description	dominate	在短暫延遲後詛咒區域內的所有目標，並將短時間內被擊殺的任何怪物召喚至你的控制之下。
+description	dominus' grasp	輔助投射物和任何可以連鎖的技能，使他們連鎖更多次。
+description	double barrel i	輔助十字弓彈藥技能，使其犧牲裝填速度來額外裝填一發弩箭。
+description	double barrel ii	輔助十字弓彈藥技能，使其犧牲裝填速度來額外裝填一發弩箭。
+description	double barrel iii	輔助十字弓彈藥技能，使其額外裝填一發弩箭。
+description	drain ailments	輔助會造成非異常狀態持續傷害的法術，使其在對目標施加持續傷害的減益效果時，消耗目標身上的異常狀態並大幅提高造成的持續傷害。
+description	dread banner	啟動時，攻擊敵人會累積榮耀。當你擁有最大榮耀，你就能放置一面帶有光環的激勵鬥旗，在鬥旗持續期間賦予你和附近的友方元素異常狀態門檻、最大元素抗性和藥劑充能。
+description	dreamer's path	移轉至你黯焰看守者的位置，並引爆你的舊軀體，對你周圍造成混沌傷害。在此過程中，你的黯焰看守者會被犧牲，並在短暫延遲後復活。
+description	durability i	輔助所產生物件遭擊中數次後會被破壞的技能，使其可承受額外次數的擊中。無法輔助由召喚物使用的技能。
+description	durability ii	輔助會創造在受到一定次數擊中後便會被摧毀的物件之技能，使這些物件能多承受額外的擊中。無法輔助由召喚物使用的技能。
+description	earthquake	猛擊地面，對一片區域造成傷害並留下會緩速敵人的碎裂地面。在其引爆時間結束後，碎裂地面將爆發強力的餘震。若生效中的地面已達到數量上限，則無法創造碎裂地面。
+description	earthrend	以你的劍猛擊地面，創造一道傷害性的裂隙，並於其尾端使一把利刃穿刺而出。若在準備姿態下使用，則會隨著裂隙的長度創造數把刀刃。
+description	earthshatter	重擊地面，製造出裂縫對其上方敵人造成傷害，並在結束時從地面刺出大地尖刺。在大地尖刺附近使用戰吼會使其粉碎，對附近敵人造成傷害。
+description	echoing cry	輔助戰吼。被輔助的技能會迴響兩次，並隨著次數擴大範圍，但降低效果且需求你在再次使用之前移動一段距離。
+description	echoing strikes	消耗所有狂怒球以超常的迅猛之態賦能你的下一次打擊。被賦能的打擊會創造你自身短暫的殘影，在額外地點迴響該打擊。需要至少一個狂怒球才可使用。
+description	eclipse	透過獲得黑暗來累積榮耀。當你的榮耀達到上限時，便可向普洛斯彼羅祈求援助，將你的幽影束縛於你的意志之下。在技能持續期間，你發動的每一次攻擊皆視同從潛行狀態下使用，且你的幽影不會因時間到期而消失。然而，你的黑暗會以越來越快的速度流失，耗盡時技能便會結束。
+description	efficiency i	輔助任何擁有消耗的技能，使其使用所需的消耗減少。無法輔助保留精魂的技能。
+description	efficiency ii	輔助任何技能，使其使用消耗減少。無法輔助保留精魂的技能。
+description	einhar's beastrite	輔助近戰打擊技能，使其能竊取所擊殺的稀有怪物身上的一條詞綴並持續一段較長的時間，但其無法對未處於貧血狀態的目標造成傷害。無法輔助召喚物使用的技能。
+description	electrocute	輔助任何會擊中的技能，使被輔助技能造成的閃電傷害可以施加觸電。
+description	electrocuting arrow	發射一支帶電箭矢，擊中時會爆炸並影響一定範圍。擊中敵人時會在其身上附加一支電極棒，使其承受所有閃電傷害時累積觸電。敵人下次遭觸電時，會移除電極棒。
+description	electrocution trap	投擲一個陷阱，當觸發時會釋放一道電擊爆發，觸電被爆發波及的目標。被擊中之目標身上的任何穿刺皆會變為觸電穿刺，使其在被抽出時造成額外閃電傷害並造成觸電。
+description	electromagnetism	輔助會擊中的技能。當被輔助的技能擊中一名位於其他被感電或觸電目標周圍的目標時，會觸發電極裂隙，將周遭目標不斷吸入，阻礙他們並每隔一段時間造成閃電傷害。
+description	elemental armament i	輔助會擊中的攻擊技能，使其造成更多元素傷害。
+description	elemental armament ii	輔助攻擊，使其造成更多元素傷害。
+description	elemental army	輔助會創造召喚物的技能，提高這些召喚物的元素抗性。
+description	elemental confluence	輔助會擊中的攻擊技能，使其根據擊中目標身上的元素異常狀態數量造成更多傷害。但被輔助的技能本身無法造成元素異常狀態。
+description	elemental conflux	操控一股原始且無法預測的元素之力，使你造成的隨機一種元素傷害大幅提高。受影響的元素會頻繁地改變，但同樣的元素可以被連續影響多次。
+description	elemental discharge	輔助任何會擊中的法術，使其擊中時消耗元素異常狀態並觸發元素解放。無法輔助由召喚物使用、或是本身就已經會消耗元素異常狀態的技能。
+description	elemental expression	製造烈炎爆炸、電弧弩箭或冰之波動的投射物。爆炸的機率與你的力量成正比；弩箭的機率與你的敏捷成正比；波動的機率與你的智慧成正比。
+description	elemental focus	輔助任何會擊中目標的技能，使其造成更高的元素傷害，但無法造成元素異常狀態。
+description	elemental invocation	啟動時，當你冰凍、感電或點燃一名敵人，便會獲得能量。收集到足夠的能量後使用祈願，將會消耗能量以觸發插槽中的法術，若有足夠的能量則可以觸發多次。
+description	elemental penetration	輔助任何會擊中的技能，使這些擊中穿透目標的元素抗性。
+description	elemental storm	在指定位置創造一道火焰、冰冷或閃電靜止風暴，並持續存在一段時間，以擊中而觸發風暴的最高元素傷害類型為依據。擊中無法造成元素傷害則不會觸發風暴。
+description	elemental sundering	將你的長矛刺入地面來造成一道會消耗附近數名敵人、友方和屍體所附帶的冰凍、感電和點燃效果的脈衝。該脈衝不會造成傷害，但每消耗一個異常狀態，便會造成一次對應元素傷害類型的爆炸。
+description	elemental surge	賦予你的武器波動。該武器的非近戰投射物攻擊會消耗波動，使得射出的投射物在抵達飛行終點時爆炸。
+description	elemental weakness	在短暫延遲後，對一片區域內的所有目標降下詛咒，降低其元素抗性。
+description	ember fusillade	召喚出在你上方盤旋的熾熱餘燼。在短時間後，餘燼飛向敵人，擊中時對一片範圍造成火焰傷害，並優先挑選最後一個作為目標的敵人為目標。重新施放此法術會重置所有現有餘燼的持續時間。在同一次齊射中發射的多個餘燼會嘗試以不同的敵人為目標。情況許可時，會消耗一道閃電灌注，使所有齊射產生連鎖至敵人的光束。
+description	embitter	輔助擊中目標時可造成傷害的技能，使被輔助的技能的所有傷害獲得來源改為被視為獲得額外冰冷傷害。
+description	emergency reload	立即重新裝填你所有的十字弓彈藥彈匣，並賦能每個彈匣中的彈藥，使其在一段時間內造成更多傷害。
+description	empower medallion	短時間內激發你項鍊中的潛在力量，賦予你一個能提高已裝備項鍊加成效果的增益。引導可獲得層數，使該增益更加強大並刷新其持續時間。
+description	encase in jade	消耗所有翠玉疊層，每層消耗的翠玉都會根據你的最大生命賦予守護。當你擁有守護時無法獲得翠玉疊層。
+description	encroaching ground	輔助能創造地表的技能，讓那些地面隨時間經過而擴大，直至達到大小限制。
+description	enduring impact i	輔助任何會擊中的技能，使其有機會在造成沉重暈眩時獲得一個耐力球。
+description	enduring impact ii	輔助任何會擊中的技能，使其有機會在造成沉重暈眩時獲得一個耐力球。
+description	enduring legacy	使插槽中的鬥旗技能在你周遭施加光環，在不須放置鬥旗的情況下持續影響你和周遭友方。
+description	energy barrier	輔助任何你可以使用的技能，當你在使用期間被暈眩，會立即開始恢復能量護盾。
+description	energy capacitor	輔助會觸發其他技能的祈願技能。被輔助的技能擁有明顯更高的最大能量。
+description	energy retention	輔助主要技能。被輔助的技能在觸發或祈求其他技能時，有機率返還一部分的能量消耗。
+description	enervating nova	釋放一道造成閃電傷害的新星使敵人觸電。在你身旁的敵人不會受到傷害，而位於星環邊緣的敵人受到的傷害大幅提升。敵人遭擊中後，在短時間內的所有閃電傷害會使其觸電。
+description	enfeeble	在短暫延遲後，詛咒一片區域內的所有目標，使其造成更少傷害。
+description	engage	以你的武器向前突刺。擊中受招架的敵人時會消耗減益效果以在其周遭造成一陣爆炸，且賦予你一顆狂怒球。可於使用其他技能時使用此技能以中斷它們。此技能無法被先祖強化。
+description	enraged warcry i	輔助戰吼，使其消耗盛怒來略過平常的冷卻時間。
+description	enraged warcry ii	輔助戰吼，使其消耗盛怒來略過平常的冷卻時間。
+description	entangle	施放根鬚向前匍匐前進，對路徑上的敵人造成傷害。根鬚仍存在時，會迸發出藤蔓纏繞住敵人，對其造成傷害和緩速。
+description	eonyr's thunder	輔助任何會擊中的技能，使被輔助技能造成的閃電傷害可以施加觸電，但無法施加感電。於觸電時被擊殺的目標會爆炸，造成等同於一部分生命的閃電傷害。
+description	eroding sands	輔助會創造沙盤的技能，使那些沙盤擊中時會破壞護甲。
+description	escalating poison	輔助任何會擊中的技能，使其能在目標身上施加額外一層[中毒]，但會縮短中毒的持續時間。
+description	escalating totems	輔助會生成圖騰的技能，使其生成的圖騰增加持續時間，並使其技能速度隨時間增加。
+description	escape shot	向後躍起並射出一支冰寒箭矢，可使你脫離位置周圍的敵人冰緩或冰凍。此箭矢在撞擊時會觸發寒冰碎片。
+description	esh's prowess	輔助擊中的閃電技能，為其賦予額外一個等級，並使其對閃電傷害只擲出最低或最高值。無法輔助無等級的技能。
+description	esh's radiance	輔助會造成傷害型擊中的技能，賦予其額外混沌傷害，並使混沌傷害貢獻至感電。
+description	essence drain	發射一個投射物，對擊中的敵人施加強力的混沌持續傷害減益效果。
+description	essence harvest	輔助生成復甦的持續召喚物的技能。當那些召喚物陣亡時，你會補償最大魔力一定百分比的魔力。
+description	eternal flame i	輔助任何會擊中的技能，使其造成的點燃持續時間更長。
+description	eternal flame ii	輔助任何會擊中目標的技能，使其受到的點燃持續時間延長。
+description	eternal march	消耗符文保護以立即復甦你的召喚物。會以最強大的召喚物為優先。
+description	eternal mark	輔助印記技能，使其在啟動時不會被消耗。
+description	eternal rage	啟動時會不斷的回復盛怒。
+description	eternal screams	被你釘身的目標會遭受駭人尖嘯的侵襲，每隔一段時間受到一次物理擊中傷害，直到不再處於釘身狀態為止。
+description	ethereal knives	向後空翻並扇形投擲一排匕首，可多次擊中同一目標並對其造成穿刺。在潛行狀態下使用此技能不會打破潛行或進行後空翻，且會以更緊密的散射範圍投擲幽影飛刀。幽影飛刀不會擊中或造成傷害，但會施加強力的靈體穿刺。
+description	eviscerate	消耗你的狂怒球，傳送至你周圍的敵人身邊並對其發動打擊。擊殺敵人會將其肢解，並提升該次技能剩餘攻擊的效益。
+description	excise	輔助所有由自身使用的技能，使造成暴擊的機率大幅增加，但是冷卻時間延長。
+description	excision	輔助會造成擊中的攻擊。被輔助的技能在擊中時會額外抽取一層穿刺。
+description	excoriate	輔助由自身使用、且會擊中的近戰攻擊技能。被輔助的技能擊中的目標身上每有一個元素異常狀態，便會造成更多的近戰傷害，但技能本身不會造成元素異常狀態。
+description	execrate	輔助所有由自身使用的技能，使造成異常狀態的機率大幅增加，但是冷卻時間延長。
+description	execute i	輔助任何會擊中的技能，使其對貧血目標造成更多傷害。
+description	execute ii	輔助任何會擊中目標的技能，使其對貧血目標造成更多傷害。
+description	execute iii	輔助任何會擊中目標的技能，使其對貧血目標造成更多傷害，且當你在貧血狀態時，會造成更多傷害。
+description	expand	輔助由你自身施放的法術，使其隨時間獲得封印。施放時會破除封印，增加效果範圍。無法輔助引導技能、具有冷卻時間的技能，或已會獲得封印的技能。
+description	expanse	輔助所有由自身使用的技能，使它的效果範圍大幅增加，但是冷卻時間延長。
+description	exploit weakness	輔助任何會擊中的技能，使其對護甲遭破壞的目標造成更多傷害，但其本身無法破壞護甲。無法輔助會消耗護甲破壞的技能。
+description	explosive concoction	消耗魔力藥劑的充能，投出一個爆炸瓶，對一片區域造成火焰攻擊傷害。對附近受點燃敵人投擲額外的小型藥劑。此傷害並不基於你的空手傷害，所以不視為空手攻擊。
+description	explosive grenade	發射一顆彈跳擲彈，引信燃燒完畢後，會造成極具破壞性的猛烈爆炸。
+description	explosive retreat	輔助可使你進入潛行狀態的技能，使其在進入該狀態時於你腳下投擲一枚引爆炸彈投射物。
+description	explosive shot	使用擊中時引發爆炸的燃燒弩箭裝填你的十字弓。爆炸也會引爆其效果範圍內的任何擲彈。
+description	explosive spear	投出一把彈頭長矛，穿透敵人並刺入其落地的地形。長矛會在引爆時間結束或被引爆時爆炸。擁有狂怒球時會將其消耗以立即產生爆炸，在 X 型範圍內造成更多傷害，並製造點燃地面。
+description	explosive transmutation	啟動時，拾起痕跡會觸發一陣致命的爆炸，在痕跡的位置造成基於拾起痕跡種類的傷害。
+description	exposing cry	輔助戰吼。被輔助的技能擊中時施加 曝曬。
+description	exsanguinate	以連鎖血液觸手的形式噴射你的血液，攻擊前方錐形範圍內的敵人。被觸手擊中的敵人會受到物理傷害，並被施加腐化之血。
+description	extraction	輔助會造成傷害性擊中的法術技能。使用被輔助的法術時會令你犧牲一部分生命，以獲得額外的混沌傷害。
+description	eye of winter	發射一個本身不會擊中敵人的眼球投射物。眼球在飛行過程中會持續釋放出呈螺旋形分布、造成傷害的碎片投射物。如果眼球通過元素地面或球體，則會獲得該地表的效果，使碎片造成對應類型且更高的傷害。
+description	falling thunder	為你的細杖浸染電能，接著重擊地面，對前方大片扇形範圍內的敵人造成傷害。消耗你現有的暴擊球從撞擊中向前方發射閃電投射物。
+description	fan the flames i	輔助會擊中的疾風技能。被輔助的技能擊中被點燃的目標時會在其身後觸發一個錐形的火焰爆炸。
+description	fan the flames ii	輔助會擊中的疾風技能。被輔助的技能擊中點燃的目標時會在它們身後觸發一陣錐形的火焰爆炸，並將原先目標的點燃擴散至被爆炸擊中的其餘目標。
+description	fangs of agnar	向左右各揮動一次你的劍，在前方形成兩道由尖牙般的冰晶 構成的冰牆。接著讓你的劍刃覆上冰霜，再將其重擊向地面，造成傷害並摧毀範圍內的 冰晶。
+description	fangs of frost	施展一次寒冰刺擊，對已經失衡的敵人造成額外效果。擊中受招架的目標時會消耗減益效果，引發寒冰爆炸並留下冰緩地面。
+description	feast of flesh	消耗你附近的屍體。每消耗一具屍體，會在一小段時間內恢復生命和魔力。
+description	feasting blade	啟動時，偷取無法修復你的生命，而是改為會累積血償。當你累積足夠的血償，你會失去所有累積數量已獲得鮮血收割，持續一段時間。
+description	feeding frenzy i	輔助會創造可被傷害之召喚物的技能，使其造成和承受更多傷害。
+description	feeding frenzy ii	輔助會創造可被傷害之召喚物的技能，使其造成和承受更多傷害。
+description	feral invocation	啟動時，在消耗魔力時獲得能量。當累積足夠的能量後會使用祈求，消耗能量並創造幻影以使用插槽中的變形攻擊一次，並且只要有足夠的能量即可創造多道幻影。
+description	ferocious roar	變形成巨熊型態並以防禦姿態嘶吼，如果周遭有敵人的話則立即獲得盛怒，且賦能隨後的攻擊，使其護甲破壞。如果在此技能的插槽中插入人類型態的戰吼，則此技能會在施放時改為觸發該戰吼，並且增幅其傷害和範圍。可透過消耗一顆耐力球而重置此技能的冷卻時間。
+description	ferocity	輔助由自身使用的技能。若有可消耗的狂怒球，在使用被輔助的技能時，會消耗一顆狂怒球並大幅提高技能速度。被輔助的技能不能產生狂怒球。無法輔助本身就已經會消耗狂怒球的技能。
+description	fiery death	輔助會造成擊中的任何技能，使其造成點燃的目標在死亡時有機率發生爆炸。
+description	find weakness	輔助任何會擊中的技能，使其會對滿血的目標施加暴擊弱點。
+description	fire attunement	輔助任何會擊中的技能，使其獲得火焰傷害，但造成更少冰冷和閃電傷害。
+description	fire exposure	輔助任何會擊中的技能，使其施加點燃時造成曝曬。
+description	fire inhibitor	輔助由你自身使用或觸發的可灌注法術，若你擁有火焰灌注，則使其造成更多冰冷與閃電傷害，但會阻止其消耗火焰灌注。
+description	fire mastery	輔助火焰技能，使其獲得一等額外等級。不能輔助沒有等級的技能。
+description	fire penetration ii	輔助任何會擊中敵人的技能，使擊中無視敵人的火焰抗性。
+description	fire spell on hit	啟動時，當你以近戰攻擊擊中敵人時獲得能量，並在到達最大能量時觸發插槽中的火焰法術。
+description	fire trap	投擲一個陷阱，當觸發時會造成火焰傷害，且特別擅長對目標施加點燃。
+description	fireball	發射一顆大型火焰球體，在撞擊時爆炸。在可能的情況下，此爆炸會消耗一道火焰灌注以釋出一圈小型火焰彈。
+description	firebolt	朝目標發射一個火焰投射物。該投射物會在擊中時爆炸，並對小範圍內的敵人造成傷害。
+description	firestorm	在目標區域降下火焰之雨。可消耗所有三種的元素灌注，受火焰灌注時明顯增大、受閃電灌注時會產生雷彈，而受冰冷灌注時會降下寒冰彈。
+description	first blood	輔助會擊中的攻擊。被輔助的技能有更大的機率在擊中滿血的目標時施加流血。
+description	fist of kalguur	輔助由你自身使用的重擊，使其能消耗大量符文保護來獲得符文強化。符文強化的重擊會獲得額外物理傷害的賦能，並在首次擊中目標時創造一枚符文。符文會在一段時間後以餘震形式爆發。不能輔助引導技能。
+description	fist of war i	輔助由自身使用的重擊技能，每隔數秒提供強力的先祖強化。
+description	fist of war ii	輔助由自身使用的重擊技能，每隔數秒提供強力的先祖強化。
+description	fist of war iii	輔助由自身使用的重擊技能，每隔數秒提供非常強力的先祖強化。
+description	flail strike	以你的鏈錘施展打擊。
+description	flame breath	變形 成 飛龍型態 並飛向高空，以一道火焰吐息燃盡敵人。會在短暫時間後結束引導，但可以透過消耗盛怒延長。如果可以，則會消耗一顆暴擊球來賦能技能，獲得額外閃電傷害並減少消耗盛怒的速度。
+description	flame pillar	輔助你自己所使用、任何可擊中並造成傷害的技能。被輔助的技能會在擊中時消耗點燃來產生火柱，但本身不會造成點燃。無法輔助已會消耗點燃、或是由召喚物使用的技能。
+description	flame wall	在角色面前製造一道火焰之牆，點燃其範圍內的所有事物。任何由你和友方發射的投射物穿過牆壁時，會附加火焰傷害。情況許可時，會消耗一道閃電灌注，同時為該投射物附加閃電傷害。
+description	flameblast	透過引導在你周圍積聚毀滅性能量。釋放能量時會引發毀滅性的爆炸，引導時間越長，爆炸的範圍和威力越大。
+description	flamewalker	啟動期間，在拿瑪呼的榮耀庇佑下大步前行，每踏出一步都會留下一道點燃地面的軌跡。此技能施加的點燃能夠擴散。
+description	flash grenade	發射一顆彈跳擲彈，引信燃燒完畢後引發會致盲且擊暈的爆炸。
+description	flicker strike	傳送到敵人身邊並對其進行打擊。消耗暴擊球來對附近敵人進行額外次數的傳送打擊。
+description	flow	輔助需要連擊的技能。被輔助的技能若沒有獲得連擊，會在較長一段時間後失去連擊。
+description	fluke	輔助會觸發其他技能的技能。由被輔助的技能所觸發的技能，在被觸發時的消耗和傷害會隨機提高或降低，且在觸發時會恢復隨機比例的消耗。
+description	focused curse	輔助詛咒技能，使其在施放後能更快的對目標施加詛咒。
+description	font of anger	輔助會生成圖騰的技能。由被輔助技能生成的圖騰會生成憤怒之泉，為附近的友方提供額外火焰傷害。
+description	font of blood	輔助創造圖騰的技能。由被輔助的技能創造的圖騰會生成一個鮮血之泉，為身處其中的友方偷取生命。
+description	font of mana	輔助創造圖騰的技能。由被輔助的技能創造的圖騰會生成一個魔力之泉，為身處其中的友方偷取魔力。
+description	font of rage	輔助創造圖騰的技能。由被輔助的技能創造的圖騰會生成一個盛怒之泉，為身處其中的友方偷取盛怒。
+description	forge hammer	投擲一把熾熱的錘子重擊地面，並停留在原地。錘子停留在地面時，再次使用此技能會將錘子喚回，並重置技能冷卻時間。或者，在停留的錘子附近使用戰吼會使其碎裂，以螺旋狀釋放數道熔岩裂縫。
+description	fork	輔助投射物技能，使投射物分裂。
+description	fortifying cry	發出一聲戰吼，該戰吼賦予守護，並使後續盾牌攻擊造成傷害時觸發盾之波動。消耗耐力球可略過此技能的冷卻時間。
+description	fortress i	輔助創造出一道直線牆的技能，使其改為創造出一道環形牆，但造成更少擊中傷害。
+description	fortress ii	輔助創造出一道直線牆的技能，使其改為創造出一道環形牆，但造成更少擊中傷害且效果範圍減少。
+description	fragments of the past	消耗符文保護以創造一座維里西姆火山，在初始噴發時造成傷害並觸發寒冰碎片。
+description	frantic rapid attacks	輔助攻擊，使攻擊加快，但傷害減少。
+description	freeze	輔助任何會擊中的技能，使其能更有效地冰凍目標。
+description	freezing mark	對一個目標施加印記，使其更容易被冰凍。當帶有印記的目標被冰凍時，印記會啟動並獲得一個給予額外冰冷傷害的增益效果。當你有增益效果時，對其他目標施加印記會移除該增益效果。
+description	freezing salvo	被動地隨時間獲得封印。使用此技能時會發射一個投射物並破除封印，每有一個封印便重複一次，且此技能每獲得一個額外投射物也會重複一次。每次此技能正常重複時，若可行，也會額外重複一次，以效果範圍內另一個寒冰碎片為目標，並立即引爆那些寒冰碎片。
+description	freezing shards	發射寒冰投射物掃射弧形範圍。同一敵人可能遭多個投射物擊中。
+description	freezing trap	投擲一個陷阱，在觸發時釋放一道冰寒衝擊波，緊接著引發一連串小型爆炸，具有極高機率冰凍目標。從目標身上抽取穿刺會觸發寒冰碎片。
+description	frenzied riposte	輔助由自身使用或觸發、且會擊中的攻擊技能，使其在擊中時消耗受招架減益效果，來賦予你一個狂怒球。無法輔助原本就會消耗受招架減益效果的技能。
+description	frenzied slicing	輔助使用刀刃武器且會擊中的近戰攻擊。當被輔助技能肢解目標時，你會獲得一顆狂怒球。
+description	fresh clip	輔助十字弓技能，使過去 8 秒內由該技能裝填的每支弩箭造成更多傷害。
+description	from the icy brink	輔助召喚復甦召喚物的召喚物技能。被輔助且最近曾復甦的召喚物會受到死亡冰寒之力的強化。
+description	frost bomb	產生一顆脈動冰霜球體。每次脈動對附近敵人造成元素曝曬。球體持續時間結束時會引爆，對周圍敵人造成冰冷傷害，並留下一道冰冷灌注。
+description	frost nexus	輔助任何會擊中目標的技能，使其在冰凍目標周圍創造出數道冰緩地面。
+description	frost wall	創造出一道由冰晶構成、可阻隔敵人的牆。冰晶損壞到一定程度，或受到足夠的推力時會爆炸，並對周圍敵人造成傷害。遭摧毀時，在情況許可下，會消耗一道閃電灌注，加入另一個閃電爆炸。
+description	frostbolt	發射一個緩慢移動、會穿透敵人的投射物，有效對敵人造成冰緩，並在碰撞到地形時爆炸。
+description	frostfire	輔助任何會擊中的技能，在點燃一名冰凍目標時消耗所有冰凍，以強化該點燃的效果。無法輔助會消耗冰凍或點燃的技能。
+description	frostflame	啟用期間，冰霜會附著於你點燃的敵人身上，使其迅速冰凍，但在點燃效果結束前，無法再次被點燃。
+description	frostflame nova	消耗符文保護以釋放一道易變、可吞噬火焰的寒冰波浪。雖然波浪本身不會造成傷害，冰晶將會附著於被點燃的敵人，刷新點燃的持續時間並高速的累積冰凍；但會使其在當前點燃持續時間結束前無法再次被點燃。
+description	frozen locus	向後方跳躍並以你的長杖擊碎地面以呼喚冰晶，在周圍創造出可由你和敵人傷害的冰緩地面。冰晶遭摧毀時會產生寒冰爆炸。這個技能可以在使用其他技能時使用。
+description	frozen spite	輔助會擊中的技能，使其在對冰凍目標造成致命一擊時觸發寒冰碎片。無法輔助由召喚物或圖騰使用的技能。
+description	frozen vortex	輔助任何會擊中的技能，使其在粉碎時創造出一個寒冰漩渦。
+description	fulminating concoction	消耗魔力藥劑的充能，投出一個爆炸瓶，對一片區域造成閃電攻擊傷害，有高機率造成感電。此傷害並不基於你的空手傷害，所以不視為空手攻擊。
+description	fulmination	啟動時，任何技能首次擊中一名你存在範圍內的感電敵人時，該技能也會擊中你存在範圍內的其他感電敵人，同時擊中的敵人有其最大值。
+description	fungal terrain	在目標地點周圍迅速培育出一片危險蘑菇田。蘑菇會持續一段時間，或在敵人觸碰時引爆。爆炸會造成物理傷害，並留下一團孢子雲，對進入該區域的敵人造成物理持續傷害。
+description	furious slam	變形成巨熊型態並猛力重擊地面，造成一組成對的震波。可以消耗盛怒以創造出一道會留下碎裂地面的巨大震波。
+description	fury of the mountain	變形成巨熊型態並猛擊地面數次，創造會在你面前以弧形大幅隨機穿梭的熔岩裂縫。
+description	future-past	悉妮蔻拉洞悉你的未來昔日，給予你轉換悲慘命運的機會。在經過一段時間的後事之師後，她會賦予你洞燭機先，讓你在翻滾閃避的時候避免遭擊中。當你在翻滾閃避時遭擊中，悉妮蔻拉讓你在承受擊中傷害前立即恢復至最大生命，並賦予你超越境界，使你不會死亡。
+description	galvanic field	獲得一個增加感電機率的增益效果。對敵人造成感電時會消耗該增益效果，並將一個電能球體附著在敵人身上。該球體會向附近的敵人發射電擊，直到其效果結束。
+description	galvanising blades i	輔助埋藏之刃技能，使你和友方從附近的受輔助埋藏之刃獲得傷害。
+description	galvanising blades ii	輔助埋藏之刃技能，使你和友方從附近越多的受輔助埋藏之刃獲得越多傷害。
+description	gambleshot	輔助發射投射物、非以地面為目標的技能。來自被輔助的技能的投射物會隨機分裂、連鎖或穿透。
+description	garukhan's resolve	輔助由你自身使用、會擊中、且不具有使用條件的攻擊技能。被輔助的技能在累積足夠連擊前無法使用，擁有最大暴擊率，且會分岔暴擊機率。
+description	gas arrow	向地面發射一支毒性箭矢，創造出一片可燃毒霧，對其中的敵人施加壞死劇毒。被任何引爆技能擊中時都會引爆毒霧，造成猛烈的火焰爆炸。
+description	gas grenade	發射一顆會在引信燃燒完畢時爆發毒性氣體的彈跳擲彈，對敵人造成傷害並留下不斷擴大的毒霧，對其中的敵人施加壞死劇毒。引爆技能會使毒霧引發猛烈的火焰爆炸。
+description	gathering storm	向後翻身並引導，為你的細杖注入閃電。釋放時會朝目標位置衝刺，對沿途敵人造成傷害。在完美時機釋放時，會施展由閃電輔助的衝刺，並從你衝刺穿過的敵人身上釋放震波。完美時機的衝刺也會在擊中時引爆風暴之鐘，產生造成更多傷害且範圍更大的震波，並在其後方留下感電地面。此技能無法受到先祖強化。
+description	gemini surge	賦予你的武器波動。該武器的非近戰投射物攻擊會消耗波動，使得射出的投射物在抵達飛行終點時爆炸。
+description	geyser	在地面噴發一道水柱噴泉，快速擊中敵人並造成冰凍的冰冷傷害。
+description	ghost dance	啟動時，使你週期性地獲得幽魂屍布。當你擁有幽魂屍布又受到擊中時，會立刻消耗一層幽魂屍布，並根據你的閃避值恢復能量護盾。
+description	glacial bolt	使用寒冰弩箭裝填你的十字弓，抵達飛行終點時會豎立起兩道冰晶之牆。
+description	glacial cascade	向上方揮掃你的細杖，釋放出寒冰波動造成多次傷害，以及最後一下的高爆發傷害。最後一段高爆發傷害會對冰凍敵人造成極高傷害，但也會消耗冰凍效果。被最後的爆發傷害擊中的冰晶會爆炸。
+description	glacial lance	投擲一把穿透長槍，在其路徑上留下寒冰碎片。碎片會冰緩附近的敵人。在可能的情況下會消耗一個狂怒球，使第一個投射物產生的冰霜碎片在短時間後向外爆發，以彈片擊打敵人。
+description	glacier	輔助所有會創造冰晶的技能，使它們被創造出來時有較多的生命。
+description	gladiator's prowess	在周身旋轉，同時以你的兩把劍進行打擊。擊中一名受招架的目標會消耗該減益以引發一陣會施加流血的血肉爆炸，而擊中一名處於可暈眩狀態的敵人會對其造成沉重暈眩。按住技能會使你進入準備姿態。此技能可使你同時進入血腥與沙戮姿態。若你以此技能引發了血肉爆炸則獲得血腥姿態，若以此技能使敵人陷入沉重暈眩則獲得沙戮姿態。若可行，使用時會消耗一顆狂怒球，使擊中時引發血肉爆炸、在使用時射出沙盤，並自動進入血腥與沙戮姿態。
+description	glorious carnage	輔助可需要榮耀的技能，使其在你擊殺目標時產生榮耀。
+description	gorge	輔助會消耗屍體的技能。以被輔助的技能消耗屍體時會回復藥劑充能。
+description	gouge	輔助會擊中的攻擊，使其在施加流血時從目標身上割下血肉塊。
+description	greatwolf's bane	輔助可產生能量球的技能。使用被輔助技能產生耐力球時，會提供一個增益效果，使你接下來的攻擊觸發血月光束。
+description	grim bargain	你與普洛斯彼羅訂下了黑暗契約。啟動期間，當你造成暴擊時會獲得黑暗回復，且你的黑暗效果變得更加強大。
+description	grim feast	啟動時，你的復甦召喚物會儲存其最大生命的一部分，在死亡時成為可收集的殘酷痕跡。使用冷酷復活會消耗你收集的生命來復甦相當於該生命總量的死亡召喚物。
+description	grim pillars	消耗符文保護以使傷害性冰晶之槍從你周遭的地面破土而出。這些長槍可以被破壞，造成一陣冰冷傷害的爆炸。
+description	grounding rod	輔助造成擊中的攻擊。當你以被輔助的技能感電敵人時，會對其施加接地棒減益效果。以連鎖的閃電束擊中受到接地棒影響的敵人時會觸發閃電爆裂。當敵人不再處於感電狀態時，接地棒效果會被移除。
+description	growing storm	輔助風暴技能，使其範圍每秒擴大。
+description	guatelitzi's ablation	輔助奉獻技能。 被輔助的技能在使用時會犧牲一定比例的自身血量。當被輔助的技能的奉獻尖刺存在時，你會週期性的獲得暴擊球。當被輔助的技能的尖刺死亡時，根據該奉獻持續的時間按比例每秒回復一部分最大生命和魔力。
+description	guillotine	顯化行刑者的斷頭台，在短暫延遲後重擊目標，造成巨額流血傷害；並撲殺生命值足夠低的敵人。周圍可被撲殺的敵人將會被高亮顯示。
+description	haemocrystals	輔助由你自身使用、會造成擊中的攻擊技能。被輔助的技能無法施加流血，且在擊中處於流血狀態的目標時會觸發血晶，發射出充滿鮮血的爆裂碎片。
+description	haemorrhage	施展一連串的三次連續斬擊，撕裂目標身上的傷口。被擊中的流血目標會使其流血撕裂，使該流血傷害被更快地造成。最終打擊的攻擊距離更長，會撕裂更多流血，且若你在準備姿態下使用此技能，將會立即施放。擊中一名流血的目標時會使其鮮血爆裂，形成一場血肉飛濺的爆炸。
+description	hailstorm rounds	被動生成冰雹彈藥，生成頻率等同於裝填時間，最高可達上限。啟動此技能可將累積的彈藥裝填入你的十字弓。所有裝填的彈藥會一次全數發射，如冰雹般傾瀉在目標區域上。
+description	hammer of the gods	透過沉重暈眩敵人以累積榮耀。當你擁有最大榮耀時，可以向祖先祈求碾碎敵人，召喚一把巨大的戰錘從天而降砸向目標，短暫延遲後重擊至地面，並根據你的武器造成極高傷害。
+description	hand of chayula	衝向一名敵人並對其進行打擊，觸發插槽中的印記且強化其效果，並施加插槽中的詛咒，且其持續時間增加。
+description	harbinger of madness	抽取出你最近期擊殺敵人的恐懼和你所擊中的稀有或傳奇敵人，使其成為會衝向敵人並爆炸的不穩定鬼魂。
+description	hardy totems i	輔助會產生圖騰的技能，使這些圖騰擁有更多生命。
+description	hardy totems ii	輔助會產生圖騰的技能，使這些圖騰擁有更多生命。
+description	harmonic remnants i	輔助生成痕跡的技能，使這些痕跡能在更遠的距離收集。
+description	harmonic remnants ii	輔助生成痕跡的技能，使這些痕跡能在更遠的距離收集。
+description	hayoxi's fulmination	輔助詛咒技能，使其擁有短暫的冷卻時間，但會產生使範圍內目標受到詛咒的區域。來自被輔助的技能的被詛咒區域會積蓄能量，並在延遲後觸發湮滅。
+description	healing runes	輔助持續的增益效果技能，使你失去符文保護並根據失去的符文保護量治療附近的友方。治療量會在生命未滿的友方之間均分。
+description	heart of ice	對你存在範圍內的所有敵人施加冰緩。
+description	heavy projectiles i	輔助投射物技能，使投射物的行進更為緩慢並造成更多傷害。
+description	heavy projectiles ii	輔助投射物技能，使投射物的行進更為緩慢並造成更多傷害。
+description	heavy swing	輔助近戰攻擊技能，增強其物理傷害，但犧牲攻擊速度。
+description	heft	輔助造成傷害的技能，提高其擊中的最大物理傷害。
+description	heightened accuracy i	輔助攻擊，使其增加命中值。
+description	heightened accuracy ii	輔助會擊中的攻擊，使其增加命中且必定命中滿血的敵人。
+description	heightened charges	輔助任何消耗能量球的技能，賦予一定機率使該次消耗獲得的增益加倍。
+description	heightened curse	輔助詛咒技能，增強其力量。
+description	helbrym's hide	輔助變形技能，使其在使你變形時短暫賦予海爾賓姆的沉著一段時間。 在增益效果持續時間結束前變形成其他型態會移除此效果。
+description	her declaration	輔助持續的增益效果技能，使進入你存在範圍的目標在該技能啟動期間成為被威嚇狀態。
+description	herald of ash	啟動時，以非捷光環攻擊對敵人造成足夠的溢出傷害時會引發爆炸，並根據溢出的傷害對附近的敵人施加點燃。
+description	herald of blood	啟動期間，流血造成的傷害提高，且以失血擊殺敵人會引發血腥爆炸，對周圍敵人造成物理攻擊傷害。此傷害不取決於你的武器，而是部分取決於敵人累積的失血量。
+description	herald of chayula	使你的非捷類攻擊擊中會施加衰敗，且當你的攻擊對目標造成致命一擊時，會消耗該目標身上的衰敗並引發混沌傷害爆炸，此傷害不取決於你的武器。使用「幻夢者之怒」亦可在目標被擊殺前引發此類爆炸。
+description	herald of ice	啟動時，以非捷光環攻擊擊中並粉碎敵人會引發冰霜爆炸，並對周圍敵人造成攻擊傷害。
+description	herald of plague	啟動時，擊殺中毒的敵人會使中毒效果擴散至附近的其他敵人，且也有機會阻礙他們。
+description	herald of the royal queen	以失血擊殺一名敵人時會使其血腥的爆炸，對周遭敵人造成物理攻擊傷害。此攻擊不基於你的武器傷害，而是基於目標累積的失血。爆炸會視同敵人為普通或魔法般摧毀其屍體。
+description	herald of thunder	啟動時，以非捷光環攻擊擊中並擊殺感電敵人會使後續的攻擊擊中釋放雷擊，對周圍所有敵人造成攻擊傷害。
+description	herbalism i	輔助持續的增益效果技能，使你在該技能啟動期間，可以從藥劑獲得更多的生命恢復。
+description	herbalism ii	輔助持續增益效果的技能，使你在該技能啟動期間，可以從藥劑獲得更多的生命恢復。
+description	hex bloom	輔助詛咒，在受詛咒目標死亡時散播其效果。
+description	hexblast	引爆區域內所有敵人身上的一個詛咒，造成帶有混沌傷害的爆炸，但同時移除該詛咒。持續時間已過至少一半的詛咒所造成的爆炸範圍更大且傷害更高。
+description	high velocity rounds	以穿透弩箭裝填你的十字弓，其會對完全破甲的敵人施加碎甲，使任何對該敵人的擊中造成額外傷害。
+description	hinder	輔助造成非異常狀態混沌持續傷害的法術，使其造成的持續傷害同時也會阻礙目標。無法輔助由召喚物使用的技能。
+description	hit and run	輔助由自身使用的攻擊技能。被輔助的技能只能在你移動一定距離後使用，但大幅增加技能速度。無法輔助具有冷卻時間或已擁有使用條件的技能。
+description	hoarfrost	輔助生成冰晶的技能。被輔助的技能會生成冰緩區域，並造成冰冷持續傷害，而不是生成冰晶。
+description	hobble	輔助會擊中的技能，使擊中根據造成物理傷害的一部分對流血目標造成跛行。
+description	hollow focus	啟動時，幻影之鐘會週期性的在你周遭出現。你的擊中會立即摧毀鐘，創造一道會對周遭敵人造成傷害並沉重暈眩可暈眩敵人的震波。這些鐘本身總是可暈眩，且可以被撲殺，且以其為目標的擊中總是暴擊。
+description	hollow form	引導以在目標位置創造短暫持續的奔竄靈體分身。此分身會施展一次插槽中的近戰攻擊並於隨後消失，若允許則會以最近的敵人為目標。分身無法施展引導或條件技能。可以消耗暴擊球以創造額外分身。
+description	hollow resonance	將一座幻影之鐘扛到你的背上。以其他技能暴擊擊中時會使鐘聲迴盪，對周遭敵人造成傷害。
+description	hollow shell	犧牲你的符文保護以釋放一道能量波動，賦予周遭友方守護。
+description	holy descent	輔助躍至空中的技能，使其在你落地時生成奉獻地面。.
+description	holyflame link	指定一名友方施放增益效果，將你與其連結。處於連結狀態時，目標會根據你的最大生命造成額外火焰傷害。被連結的召喚物承受的傷害會大幅降低。
+description	honourbound blade	在戰鬥中產生英勇以進入榮譽附體狀態，使你的打擊會消耗英勇來向前發射正義浪湧。
+description	hourglass	輔助任何由自身使用的傷害技能，使其造成的傷害大幅提升，但冷卻時間延長。無法輔助已具有冷卻時間的技能。
+description	hulking minions	輔助會召喚持續召喚物的技能。被輔助的召喚物更加龐大、具有更多生命，且會造成更多傷害，但消耗的精魂大幅增加。
+description	hyrri's draw	輔助弓攻擊技能，使其發射額外的投射物，但減少其攻擊與投射物速度。
+description	ice bite i	輔助由你自身使用或觸發的傷害性技能與戰吼。使用被輔助技能冰凍目標時，會獲得一個短暫以冰冷灌注你傷害的增益。
+description	ice bite ii	輔助由你自身使用或觸發的傷害性技能與戰吼。使用被輔助技能冰凍目標時，會獲得一個短暫以冰冷灌注你傷害的增益。
+description	ice nova	朝所有方向施展一道寒冰之潮，根據敵人與你的距離造成擊退。如果在寒冰彈投射物附近施放冰霜新星，則會改為從寒冰彈釋放，而非你身上。情況許可時，會消耗一道冰冷灌注，產生一塊冰緩地面。
+description	ice shot	射出一支冰箭，在擊中一個目標時朝扇形範圍內噴出碎冰。
+description	ice strike	施展一次快速的寒冰打擊。短時間內使用此 攻擊三次時，最後一下攻擊的施展速度較慢但傷害較高。
+description	ice-tipped arrows	備好你當前的弓或長矛，賦能你接下來的可重複弓或投射物長矛攻擊，將物理傷害轉換為冰冷傷害，並在擊中時觸發寒冰碎片，每次技能使用對每名敵人至多觸發一次。可透過消耗一個狂怒球來無視此技能的冷卻時間。無法賦能持續技能。
+description	icestorm	呼喚無數寒冰彈如冰雹一般灑落在目標區域。前方敵人身上的冰緩和冰凍會被消耗，透過製造強化冰彈為冰風暴提供燃料。
+description	icicle	輔助所有會創造冰晶的技能，使它們被創造出來時有較少的生命。
+description	idle hands	效果期間，你的雙手將獲得自己的意志，定期創造出你自己的傀儡，並使用你第一個有效武器組合中的其中一個法術。你的傀儡每施放一種不同的法術，你便獲得增加技能速度。傀儡只能施放你能夠施放的、無冷卻時間、具有傷害效果且非引導、非增益效果的法術。
+description	ignite i	輔助任何會擊中目標的技能，使其更容易施加點燃並使施加於其的點燃造成傷害的速度更加快速。
+description	ignite ii	輔助任何會擊中目標的技能，使其更容易施加點燃並使施加於其的點燃造成傷害的速度更加快速。
+description	ignite iii	輔助任何會擊中目標的技能，使其更容易點燃並使造成的點燃更快造成傷害。
+description	imminent doom	輔助由你自身施放的詛咒技能，使其在目標身上的詛咒被移除後不久觸發厄運枯萎。
+description	immolate	輔助攻擊，使它們對處於點燃狀態的敵人造成額外火焰傷害，但使它們自身無法點燃敵人。
+description	impact shockwave	輔助會擊中的近戰打擊和疾風攻擊，使其對一名目標造成重度暈眩時，創造出一道傷害性的餘震。
+description	impale	輔助會擊中的攻擊，使其在擊中時造成穿刺，但無法抽取穿刺。
+description	impaling blade i	輔助會由你自己使用的打擊技能，在擊中你面前的目標時，會定期從地下突刺出一把巨劍。
+description	impaling blade ii	輔助會由你自己使用的打擊技能，在擊中你面前的目標時，會定期從地下突刺出一把巨劍並穿刺他們。
+description	impaling blade iii	輔助會由你自己使用的打擊技能，在擊中你面前的目標時，會定期從地下突刺出一把巨劍並穿刺他們。
+description	impending doom	輔助由你自身施放的詛咒技能，使得受詛咒的目標在死亡時觸發厄運枯萎。
+description	impurity	施放一個光環，使你和你存在範圍內的友方獲得混沌抗性。
+description	incinerate	透過任何技能消耗魔力來獲得燃料，並使用累積的燃料施展一道火焰波浪，對你前方的敵人施加點燃。你引導的時間越長，火焰就越熾烈。情況許可時，會消耗一道火焰灌注來產生點燃地面。使用此技能時無法獲得燃料。
+description	incision	輔助會擊中的攻擊技能。被輔助的技能擊中時也會造成切割，使目標更容易受到流血效果。造成流血時便會移除目標的所有切割效果。
+description	inevitable agony	在短暫延遲後減益效果一片區域內的所有目標，使其受到的一部分擊中傷害被減益效果效果追蹤。當減益效果效果的持續時間結束或目標會被其擊殺時，他們會失去等同於追蹤傷害的生命。
+description	inexorable critical	輔助任何由自身使用的擊中目標的技能，使其隨時間累積暴擊率。
+description	infernal cry	如果附近有敵人，使用戰吼會賦能接下來的攻擊。戰吼範圍內的敵人會變得不穩定，並會在死亡時觸發戰燃。消耗耐力球可略過此技能的冷卻時間。
+description	infernal empowerment	輔助會賦能自身以外技能的技能。由被輔助技能賦能的近戰攻擊在造成致命一擊擊殺目標時會使其燃燒。
+description	infernal legion i	輔助創造可被傷害之召喚物的技能，使其和附近目標點燃。點燃的傷害根據被輔助召喚物的生命而定。
+description	infernal legion ii	輔助創造可被傷害之召喚物的技能，使其和附近目標點燃。點燃的傷害根據被輔助召喚物的生命而定。
+description	infernal legion iii	輔助創造可被傷害之召喚物的技能，使其和附近目標點燃。點燃的傷害根據被輔助召喚物的生命而定。
+description	infernal step	穿越煉獄領域，在承受承受火焰傷害的同時傳送至敵人身旁進行打擊。你使用此技能的次數越多，受到的獻祭之火標記也越多，進而提高使用此技能時所承受的傷害、造成的傷害，以及額外進行的打擊次數。
+description	inferno	輔助任何會擊中目標的技能，使其造成暴擊時刷新點燃效果。
+description	infusion	輔助持續增益效果技能，使其賦予的增益效果更高。
+description	infusion inhibitor	輔助由你自身使用或觸發的可灌注法術，若你擁有元素灌注，則使其造成更多傷害，但會阻止其消耗元素灌注。
+description	inner rage	輔助攻擊，使其在消耗黑暗時賦予盛怒。
+description	innervate	輔助由自身使用或觸發的傷害性技能。使用被輔助的技能對目標造成感電或觸電時，會使你在短時間內以閃電灌注自身的傷害。
+description	innocence's ambition	輔助可發射投射物的技能。最初由被輔助的技能生成的投射物必定會穿透點燃的目標，但被輔助的技能本身無法施加點燃。
+description	intense agony	輔助會造成非異常狀態持續傷害的法術，使其具有較短的持續時間，但對滿血目標施加的減益效果會大幅提高造成的持續傷害。
+description	intimidate	發出一聲戰吼，使附近敵人受到威嚇，並使接下來的近戰攻擊獲得賦能，在擊中時觸發一道造成傷害的衝擊波。消耗一顆耐力球可無視此技能的冷卻時間。
+description	into the breach	在你周圍製造一道裂痕，使你可以看見附近的夏烏拉之炎。此技能啟動時，你被視為處於裂痕中。
+description	into the shadows	你超乎常人的強化反射神經能讓你反制敵人。此技能會在你被擊中時自動觸發，使你進入潛行狀態、創造一個幽影，並遲鈍周圍敵人的感官，降低他們偵測到你的能力，效果視同受到致盲。
+description	invocation	輔助由你自身施放的法術技能，使其於使用時會縮短其他技能的施放時間。不能輔助引導或是立即技能。
+description	iron ward	啟動時，儲存一定比例你護甲或其他傷害減免來源所防止的物理傷害。使用此技能會以尖刺新星釋放儲存的傷害。
+description	ixchel's torment	輔助會觸發其他技能的技能。由被輔助的技能所觸發的技能，在被觸發時的傷害、效果範圍及投射物速度會隨機提高或降低，且在觸發時會恢復隨機比例的消耗量。
+description	jagged edge	啟動期間，抽取穿刺會使你的近戰武器覆滿碎片。每枚碎片都會為你的近戰擊中賦予基礎物理傷害。
+description	jagged ground	輔助重擊技能，使其在使用時會消耗耐力球來產生碎裂地面。無法輔助會本身就已經會消耗耐力球的技能。
+description	kalisa's crescendo	輔助詛咒技能。於被輔助的詛咒最後一段持續時間內，受被輔助的技能施加的詛咒影響的目標變得平靜。
+description	kaom's madness	輔助在地面創造裂縫的技能，使其以降低傷害、攻擊速度和效果範圍為代價來創造多條額外的裂縫。
+description	keeper of the flame	召喚一名復甦盟友協助你戰鬥。看守者會使用鑲嵌的細杖技能。
+description	kelari's deception	號令, 範圍效果, 物理, 持續時間
+description	kelari's judgement	號令, 範圍效果, 物理, 引導
+description	kelari's malediction	利用克拉里的力量以被動的消耗存在內的屍體，使覆葬甲蟲召喚物迸發而出。這些甲蟲會被動地跟隨你，直到你下號令。當收到你的號令時，它們會衝刺至目標並爆炸。
+description	kelari, the tainted sands	召喚克拉里，一名聽從你的號令的無敵沙之巨靈召喚物。克拉里僅會在你對他發出號令時行動，做出極易暴擊的迅捷擊中。
+description	khatal's rejuvenation	輔助會生成痕跡的技能。拾起來自被輔助的技能所生成的痕跡時會賦予卡塔爾的回春。
+description	killing palm	衝向一名敵人並對其進行打擊，若敵人的生命夠低則將其撲殺。如果你的目標被撲殺，則額外衝刺並打擊至周遭範圍內可撲殺的敵人。打擊每擊殺一名敵人即賦予一個暴擊球，稀有度越高的怪物會賦予額外的能量球。你周圍的可撲殺敵人會被重點標示。
+description	knockback	輔助任何會擊中的技能，使其擊退目標。
+description	kulemak's dominion	輔助奉獻技能，使你的可爆發法術爆發至奉獻周圍的區域。
+description	kurgal's leash	輔助可命令的召喚物，使你與被輔助的召喚物在你號令他們時獲得不潔之力。
+description	last gasp	輔助會創造復甦召喚物的技能，使這些召喚物在承受致命傷害時仍可持續戰鬥，並在短暫延遲後死亡。
+description	lasting ground	輔助能創造地面的技能，讓那些地面可以存留更久。
+description	lasting shock	輔助任何會擊中目標或造成感電的技能，使其感電的頻率較低，但持續時間更長。
+description	leap slam	朝著目標區域躍起，並在落地時以你的武器重擊並擊退範圍內的敵人。被踩到的敵人將會 被推出去。
+description	leverage	輔助任何會擊中的技能。被輔助的技能在攻擊受禁錮的目標時，有更高的暴擊機率。
+description	leylines	啟動時，定期在你附近顯現強烈符文能量的區域。站在其上會給予你強大的傷害加成，但會持續消耗你的符文保護。符文保護耗盡時，能量將會暫時消散。
+description	liberator's chariot	透過攻擊敵人來累積榮耀。當你的榮耀達到上限時，你可以進行引導並駕馭解放者戰車衝入戰場，造成顯著的暈眩累積，推擠並穿過敵人，並在撞擊無法被推擠的障礙物時引爆。在引導期間提供鬥旗光環，並在衝鋒結束時插下。此技能的速度受移動速度而非攻擊速度影響。
+description	life bounty	輔助會擊中目標的技能，使其擊殺的目標賦予更多的生命藥劑充能。
+description	life drain	輔助任何會擊中的技能，在撲殺目標時恢復生命。
+description	life leech i	輔助會擊中的攻擊，使其物理傷害偷取生命。
+description	life leech ii	輔助會擊中的攻擊，使其物理傷害偷取生命。
+description	life leech iii	輔助攻擊技能，使其物理傷害可以偷取生命，且此方法獲得的偷取不會在滿血時被移除。
+description	life remnants	飲下敵人的鮮血以恢復你的生命。啟動期間，你擊殺的敵人有機率生成生命痕跡，並且每隔數秒擊中目標時會生成一個生命痕跡。拾取生命痕跡會賦予你生命值，且能溢出至超過最大生命值。
+description	lifetap	輔助任何技能，使其的魔力消耗轉換為消耗生命。無法輔助保留精魂的技能。
+description	lightning arrow	對目標射出一發充滿閃電能量的箭矢，擊中敵人或牆壁時，箭矢會向附近的敵人發射連鎖的閃電光束。
+description	lightning attunement	輔助任何會擊中的技能，使其獲得閃電傷害，但造成更少冰冷和火焰傷害。
+description	lightning bolt	呼喚一發感電雷電打擊小範圍內的敵人。
+description	lightning conduit	召喚閃電擊中你面前扇形範圍內的所有敵人，對感電敵人造成顯著更多傷害。如果目標區域內有感電敵人，額外的雷彈會在擊中的目標間分配。目標位置離你較近時，施展此技能會使你朝後方跳躍。
+description	lightning exposure	輔助任何會擊中的技能，使其施加感電時造成曝曬。
+description	lightning inhibitor	輔助由你自身使用或觸發的可灌注法術，若你擁有閃電灌注，則使其造成更多火焰與冰冷傷害，但會阻止其消耗閃電灌注。
+description	lightning mastery	輔助閃電技能，使其獲得一等額外等級。不能輔助沒有等級的技能。
+description	lightning rod	發射一支從上方落下的箭矢，引起閃電爆發。箭矢會嵌入地面，任何連鎖閃電光束可與其連鎖。受到連鎖時，箭矢會先進行短暫充能，接著釋出另一次的閃電爆發。閃電箭矢技能會降低這個延遲，使爆發來臨的更加迅速。
+description	lightning spear	投出所持長矛的一個複製品。它會在擊中敵人時爆發，對大範圍內多個其他敵人射出第二發閃電箭投射物。在可能的情況下會消耗一個狂怒球，使主要長矛在衝擊時分裂成多個複製品，隨後每個複製品都會爆炸。
+description	lightning warp	如果一名敵人處於撲殺門檻內，則傳送至目標體內，使其發生劇烈爆炸；反之則為其施加減益效果，使其在減益持續時間內若生命降至撲殺門檻時觸發同樣的效果。此技能也可以對天雷之珠的投射物使用。傳送時目標會被摧毀，且爆炸會對周圍的敵人造成閃電傷害。以敵人為目標時，該爆炸也會創造出感電地面。成功使用時會產生一道閃電灌注。會對撲殺門檻內的敵人以醒目提示標註。
+description	lingering illusion	啟動時，每當你閃避翻滾，會創造出一個自己的幻影分身，持續一小段時間。該分身可由敵人造成傷害，並在遭敵人摧毀時給你一個暴擊球。
+description	living bomb	在敵人體內植入火焰種子。對敵人造成足夠傷害，或是直接擊殺時，會使得種子爆炸，對一定範圍造成傷害，並留下一道火焰灌注痕跡。
+description	living lightning i	輔助會擊中的技能。當這些技能以擊中造成閃電傷害時，會觸發活體閃電以召喚數道活體閃電，並多次使用對應的活體電光技能。目標不會直接與這些閃電交戰，且可以穿過它們。無法輔助由召喚物使用的技能。
+description	living lightning ii	輔助會擊中的技能。當這些技能以擊中造成閃電傷害時，會觸發活體閃電以召喚數道活體閃電，並多次使用對應的活體電光技能。目標不會直接與這些閃電交戰，且可以穿過它們。無法輔助由召喚物使用的技能。
+description	lockdown	輔助任何會擊中的技能，當目標與你的距離越近，技能造成的釘身累積更高。
+description	long fuse i	輔助具有引爆時間的技能，使這些技能的引爆時間明顯延長、爆炸傷害明顯提高。
+description	long fuse ii	輔助具有引爆時間的技能，使這些技能的引爆時間明顯延長、爆炸傷害明顯提高。
+description	longshot i	輔助攻擊，使其在遠處造成更多傷害。
+description	longshot ii	輔助攻擊，使其在遠處造成更多傷害。
+description	loyalty	輔助創造可受到傷害之盟友的技能。由被輔助的技能產生的召喚物會承受你原本要承受的一部分擊中傷害，但其最大生命減少。
+description	lunar assault	變形成 狼人型態並揮舞雙爪，發射一枚新月型彈道的冰晶弦月投射物。
+description	lunar blessing	變形成 狼人型態並向月亮獻上盛怒以獲得恩賜，使你和你來自掠食者印記和召喚惡狼的狼召喚物們得到額外冰冷傷害、攻擊速度和移動速度。可在使用技能時藉由消耗你的所有盛怒來延長增益的持續時間。當增益生效時, 你的狼人型態攻擊 擊中 時會召喚映月光束落下。
+description	lunar bombardment	輔助可產生能量球的技能。使用被輔助技能產生狂怒球時，會提供一個增益，使你接下來的攻擊觸發映月光束。
+description	lundara's gale	輔助風暴技能，使其在持續期間內反覆觸發烈風，發射造成法術傷害的龍捲風，並從元素地面表面獲得額外傷害。
+description	mace strike	以你的錘施展打擊。
+description	magma barrier	啟動時被動增加你的格擋率，並持續用岩漿灌注你的盾牌。當盾牌完全注能時，你下次舉起盾牌的格擋會擴散岩漿並觸發岩漿噴濺技能，且賦予你一顆耐力球。
+description	magnetic remnants	輔助生成痕跡的技能，使這些痕跡能在更遠的距離收集。
+description	magnetic salvo	瞄準天空並對你前方由你其他的閃電攻擊所產生的殘留弩箭或箭矢發射能量導彈。導彈落在殘留弩箭或箭矢附近時會爆炸，在更大的範圍內造成更多傷害，但在過程中會摧毀弩箭或箭矢。
+description	magnified area i	輔助任何有範圍效果的技能，使其範圍擴大。
+description	magnified area ii	輔助任何有範圍效果的技能，使其範圍擴大。
+description	maim	輔助會擊中的攻擊，使其癱瘓目標。
+description	malady	輔助會擊中的技能，使被輔助的技能造成流血的基礎機率改為套用至中毒的基礎機率，並使中毒的基礎機率改為套用至流血機率。
+description	malice	啟動時，散發一道 光環，持續對你 存在存在範圍內的敵人造成暴擊弱點。
+description	maligaro's extraction	引導馬雷葛蘿之力，伸出手臂將前方目標身上的穿刺強行扯出，把碎片吸入手中。釋放技能時會將這些碎片發射出去。
+description	malignant growth	輔助植物技能，使它們在過度生長短暫延遲後觸發一團會爆炸的盛放花海。
+description	mana bounty	輔助會擊中目標的技能，使其擊殺的目標賦予更多的魔力藥劑充能。
+description	mana burst	輔助任何會擊中目標的技能，使其在滿魔力時施放會觸發魔力閃焰。魔力閃焰會消耗你的魔力來造成火焰傷害。無法輔助召喚物的技能。
+description	mana drain	在很長一段時間內從一名敵人偷取魔力，並短暫造成阻礙。
+description	mana flare	輔助任何會擊中目標的技能，使其暴擊觸發魔力閃焰。魔力閃焰會消耗你的魔力並造成火焰傷害。
+description	mana leech	輔助會擊中的攻擊，使其物理傷害偷取魔力。
+description	mana remnants	召喚奧術能量來回復自己的魔力。啟動時，你所擊殺的受元素異常狀態影響之敵人有一定機率生成一個魔力痕跡，對受元素異常狀態影響之目標造成暴擊則每隔數秒生成一個魔力痕跡。拾起一個魔力痕跡會賦予你魔力，可溢出最大魔力。
+description	mana tempest	產生一道奧術能量風暴，身處其中會賦能消耗魔力的法術。身處風暴中會持續消耗你的魔力，施放越多法術會使魔力消耗更快。當你離開範圍或魔力耗盡時，風暴便會消散。
+description	manifest weapon	幻化出一個你主手近戰軍用武器的複製體，讓它成為不朽盟友與你並肩作戰。除了標準的打擊之外，幻化武器會根據其武器類型獲得一種額外的攻擊。
+description	mantra of destruction	透過成功使用其他技能打擊敵人以累積連擊。達到連擊上限後，使用此技能以賦能你的下一次細杖攻擊，使其造成額外混沌傷害。每次以賦能攻擊造成擊殺時會賦予 夏烏拉之紫炎並持續一段時間。
+description	mark for death i	輔助印記技能。增強施加於被輔助印記影響之目標身上的護甲破裂效果。
+description	mark for death ii	輔助印記技能。增強施加於被輔助印記影響之目標身上的護甲破裂效果。
+description	mark of siphoning i	輔助印記技能，使你的攻擊擊中被該技能標記的目標時偷取魔力。
+description	mark of siphoning ii	輔助印記技能，使你的攻擊擊中被該技能標記的目標時偷取生命和魔力。
+description	master's will	輔助召喚物技能。被輔助的召喚物對號令技能的冷卻時間恢復率大幅增加。
+description	maul	變形成巨熊型態並以尖爪揮掃攻擊敵人，並在擊中時會產生盛怒。
+description	measured ammo conservation	輔助十字弓彈藥技能，以裝填速度為代價，在射擊時有機率不消耗弩箭。
+description	meat shield i	輔助會創造可被傷害之召喚物的技能，使其造成和承受更少傷害。
+description	meat shield ii	輔助會創造可被傷害之召喚物的技能，使其造成和承受更少傷害。
+description	meditate	引導以回復能量護盾。允許充能至溢出。引導會在你受到傷害或能量護盾達到平時上限的兩倍時結束。當你的能量護盾已達平常上限的兩倍，或是並無能量護盾上限時，則無法使用此技能。
+description	medved's felling	輔助由自身使用的近戰攻擊，使其根據盛怒量增加攻擊速度，且於擊中時賦予盛怒，但也會使你在使用被輔助的技能時根據你的盛怒量失去生命。
+description	meginord's pride	輔助由你自身使用的近戰攻擊技能，使其獲得榮耀需求，並在攻擊敵人時累積榮耀。被輔助的技能會造成更多傷害，並對處於完全破甲狀態的目標施加破碎護甲。無法輔助已有榮耀需求的技能。
+description	midnight zenith	啟動時，使用其他技能造成暴擊擊中並擊殺目標，或對強大目標造成暴擊擊中時，會使你獲得極地花瓣。一旦擁有足夠的極地花瓣，它們將被消耗，並在最近一個目標附近創造冰晶。
+description	minion instability	輔助會創造可被傷害之召喚物的技能，使其貧血時劇烈的爆炸。
+description	minion mastery	輔助召喚物技能，使其獲得一等額外等級。不能輔助沒有等級的技能。
+description	minion pact i	輔助由自身使用的傷害技能，使用時自你的召喚物汲取生命來強化技能傷害。只有在擁有生命值足夠、可以承受該汲取量的召喚物時才會生效。
+description	minion pact ii	輔助由自身使用的傷害技能，使用時自你的召喚物汲取生命來強化技能傷害。只有在擁有生命值足夠、可以承受該汲取量的召喚物時才會生效。
+description	minion splash i	輔助會創造能打擊的召喚物的技能，使該召喚物的打擊近戰擴散。
+description	minion splash ii	輔助會創造能打擊的召喚物的技能，增加它們的範圍效果並使該召喚物的打擊近戰擴散。
+description	mirage deadeye	啟動時，發射投射物攻擊會觸發一道使用插槽中投射物攻擊的幻影，並在持續短暫時間後消失。
+description	mirror of refraction	反射鏡面會在你的存在中週期性的出現。以法術投射物擊中鏡面時會使其碎裂，在被摧毀的鏡面處以新星狀環繞複製該投射物。被複製的投射物可以再透過碰撞其他鏡面被複製。
+description	mist raven	召喚一隻神秘、且不可受傷的迷霧渡鴉。被號令時將會向目標地點俯衝，在沿途粉碎一面異界之鏡，並對範圍內的敵人造成傷害。渡鴉每撲殺一名敵人即會賦予你一顆狂怒球。
+description	mobility	輔助移動時可使用的技能，讓你在使用時移動得更快。
+description	molten blast	刺穿地上的熔融岩石並投向目標。該投射物會在撞擊時爆炸，對敵人造成傷害，對其後方扇形範圍發散出破片。
+description	molten crash	變形成一名燃燒的兇獸並躍至空中，隨後猛地向大地砸擊，重擊兩次並創造熔岩裂縫。消耗盛怒以創造額外 熔岩裂縫。
+description	molten forge	從天際召喚一座鐵砧降下，延遲後重擊地面。打擊鐵砧會創造一股造成傷害的衝擊波，並在你的武器上累積鑄於烈火，使你的重擊技能造成額外火焰傷害。被點燃時，會使衝擊波擁有額外火焰傷害。
+description	molten shower	對擊中的目標發射熔岩投射物，會於掉落在周遭時爆炸，在範圍內造成攻擊傷害。
+description	moment of vulnerability	釋放一道暫時的新星 並利用敵人露出的可趁之機。擊中可暈眩、可觸電、或是可冰凍的敵人會創造一道他們的幻象，幻象的持續時間等同於原目標用於創造分身所承受的禁錮效果持續時間。對幻象所造成的傷害有一部分會轉移至原主。
+description	momentum	輔助任何由自身使用的傷害技能，若在使用技能時移動足夠的距離，則技能會造成更多傷害。傳送不會被計入移動的距離。
+description	morgana's tempest	輔助風暴技能，增加其上限，並使其從使用者快速移動至目標位置。無法輔助觸發技能。
+description	mortar cannon	召喚一個使用插槽中擲彈技能的巨砲砲塔圖騰，其冷卻時間恢復率大幅增加。
+description	multishot i	輔助投射物技能，使其發射額外的投射物，同時降低被輔助的技能的攻擊和施法速度，並減少其傷害。
+description	multishot ii	輔助投射物技能，使其發射額外的投射物，同時降低被輔助的技能的攻擊和施法速度，並減少其傷害。
+description	multitrap	輔助陷阱技能，使其額外投擲一枚陷阱，但造成的傷害較少。每投擲一枚陷阱都會消耗一次冷卻使用次數。
+description	murderous intent	輔助可賦能本身以外技能的技能，使賦能的技能能撲殺目標。
+description	muster	輔助會召喚不死族召喚物的技能。被輔助的不死族召喚物會根據你已召喚的每一不同種類的復甦召喚物而造成更多傷害。
+description	mysticism i	輔助持續增益效果技能，使你在被輔助的技能啟動期間，於能量護盾全滿時增加造成的法術傷害。
+description	mysticism ii	輔助持續增益效果技能，使你在被輔助的技能啟動期間，於能量護盾全滿時增加造成的法術傷害。
+description	mórrigan's insight	輔助任何會擊中的技能，使其造成更多傷害，並在消耗目標身上的冰凍時觸發自然交換。無法輔助會消耗冰凍的技能。
+description	navira's fracturing	號令, 範圍效果, 冰冷
+description	navira's oasis	號令, 範圍效果, 持續時間
+description	navira's well	號令, 持續時間
+description	navira, the last mirage	召喚納維拉，一名聽從你的號令的無敵水之巨靈召喚物。納維拉僅會在你對她發出號令時行動，以法術為你和你的友方降下恢復性的賜福。
+description	neural overload	輔助任何會擊中的技能。當附近目標可觸電時會被標記，以被輔助的技能擊中被標記的目標會對其造成觸電。
+description	ngamahu's fire	輔助由你自身使用的火焰法術，使其若允許，則會消耗一顆耐力球以受到先祖強化。
+description	nightmare	透過創造幽影來累積榮耀。當你的榮耀達到上限時，喚起不可言說的力量來創造一個新的幽影，隨後將你所有的幽影轉化為無敵的夢魘生物。這些魔化幽影會自行採取行動且不再複製你的技能或造成你的傷害，但能自由移動並發動攻擊，直到賦予它們活力的能量耗盡為止。
+description	nimble reload	輔助十字弓彈藥技能，使裝填弩箭的速度大幅加快。
+description	nova projectiles	輔助投射物技能，使其以環狀方式發射投射物，但傷害較低。無法輔助從上方降下投射物的技能。
+description	null trap	投擲一個在觸發時會撕裂空間裂隙的陷阱，造成混沌傷害並對每個擊中的目標觸發黑暗之握。
+description	oaksworn flame	啟用時，你將能看見火山橡木樹根形成的路徑。站在其上時，可獲得強大的火焰傷害加成。
+description	oil barrage	變形 成 飛龍型態 並對敵人噴吐油，在投射物著地的位置造成油滑地面。 如果可以，則會消耗一顆暴擊球來改為引導連續但不會造成的油滑地面通電油。投射物會以一連串的形式發射，使複數投射物能擊中同一目標。
+description	oil grenade	發射一顆彈跳擲彈，在引信燃盡或撞擊敵人時爆發出油，造成少量傷害，但油會覆蓋在地面和附近的敵人身上。透過此方式製造的油可以被引爆器技能或點燃地面點燃。
+description	oisín's oath	輔助會擊中敵人的技能，使其魔力偷取基於元素傷害而不是物理傷害。
+description	olroth's conviction	輔助可賦能特定數量其他技能的技能，使其套用至更多次技能使用。
+description	olroth's hubris	輔助由你自身使用或觸發、且會擊中的攻擊，使其消耗符文保護來使用，但會根據其符文保護消耗量造成額外物理和冰冷傷害，並使物理傷害貢獻至冰凍累積。不能輔助引導技能、持續技能或沒有消耗的技能。
+description	open wound	輔助會造成擊中的攻擊技能。使被該技能施加流血的目標，在受該流血影響期間增加來自所有來源的承受物理傷害。
+description	open wound ii	輔助會造成擊中的攻擊技能。延長該技能所施加的流血持續時間，且使被該技能施加流血的目標，在受該流血影響期間增加來自所有來源的承受物理傷害。
+description	opening move	輔助會擊中的快行技能。被輔助的技能擊中滿血的目標時會使它們目眩。
+description	orb of storms	創造一個會對周圍敵人發射連鎖雷彈的電能球體。球體在持續時間結束時會留下一道閃電灌注痕跡。
+description	outmaneuver	輔助由自身使用且會造成傷害性擊中的技能。被輔助的技能會對受招架的目標造成護甲破壞。
+description	overabundance i	輔助那些同時只能擁有有限數量效果的技能，增加該上限，但會縮短效果持續時間。僅適用於使用「上限」一詞的限制。
+description	overabundance ii	輔助那些同時只能擁有有限數量效果的技能，增加該上限，但會縮短效果持續時間。僅適用於使用「上限」一詞的限制。
+description	overabundance iii	輔助同時只能擁有有限數量效果的技能，將上限增加至兩倍，但使用時會詛咒你自己。僅適用於使用「上限」一詞的限制。無法輔助持續技能。
+description	overamplification	輔助任何會擊中目標的技能，提升其感電效果但也會反射給你。
+description	overchannel	輔助會引導的技能。引導被輔助的技能達足夠時間後會使其造成更多傷害。在結束引導後立即使用非引導技能，會使該技能獲得相同的賦能加成。
+description	overextend	輔助由自身使用、且會擊中的攻擊技能。被輔助的技能的暴擊會造成更多傷害，但暴擊一名目標會使自己短暫的目眩。
+description	overpowering fury	輔助由你自身使用或觸發的傷害與戰吼技能。使用被輔助的技能對目標造成沉重暈眩時，你的傷害會在短時間內附帶物理傷害。
+description	overreach	輔助會在一定範圍造成傷害的攻擊技能。被輔助的技能會大幅增加範圍效果，但對附近目標擁有更少命中。
+description	overwhelming presence	啟動時，產生一個光環，使你存在範圍內的敵人更容易被暈眩和造成元素異常狀態。
+description	pain offering	用骨刺穿透一具骷髏，使附近的召喚物進入狂暴狀態，只要骨刺存在，它們的技能就會更快且傷害更高。骨刺本身也被視為召喚物。如果它死亡，效果就會立即結束。
+description	paquate's pact	輔助戰吼，使其以你的生命為代價，觸發扭曲契約，對其效果範圍內的目標施加腐化之血。
+description	parry	備妥你的輕盾或圓盾來招架即將承受的下一次擊中，格擋該次擊中，並還以一次會使敵人失衡的快速揮掃反擊，在短時間內大幅增加其承受的攻擊傷害。招架會使你獲得沉重暈眩累積。你無法閃避可招架的擊中，但閃避會賦予同等的機率來避免該沉重暈眩累積。在準備姿態下使用此技能時，你會先衝向目標，再進行招架。
+description	payload	輔助會發射擲彈的技能，使發射的擲彈有機率再次啟動，但是延長其冷卻時間。
+description	perfect draw	引導以將你的劍收鞘，隨後釋放並向前衝刺穿過敵人。在完美時機釋放會使你在衝刺結束時拔刀斬擊一名目標敵人。引導期間對你造成的擊中都會被格擋，並對敵人施加受招架減益。若未能在完美時機施放此技能，則會使其進入冷卻。
+description	perfect squall	引導為你的弓充能，隨後釋放出強力的射擊。若在完美時機釋放，箭矢將轉化為咆哮的狂颮投射物。在命中或到達持續時間結束時，狂颮投射物會爆裂成一組較小且軌跡不定的小狂颮。若小狂颮觸及來自你其他技能的旋風，將會消耗該旋風以創造額外且造成更多傷害的小狂颮。穿過元素地面或消耗元素旋風會賦予狂颮該對應元素的額外傷害。
+description	perfect strike	引導來為你的武器充入火焰。在完美時機施放會產生一道會造成傷害的熾烈火焰波動。
+description	perfected endurance	輔助完美時機時使用具有效益的技能。成功在完美時機擊中目標時，被輔助的技能會給予至少一顆耐力球。
+description	perfection	輔助能因完美時機而受益的技能。以被輔助的技能成功施展完美時機時，將會獲得能強化傷害的完美增益效果。但是，如果沒能施展任何完美時機（就算使用不受完美輔助的技能），將會移除你身上的所有完美效果。
+description	perforate	快速連續向前刺擊三次。連擊的最終打擊會向前鑽刺，快速造成額外擊中並施加流血。在準備姿態下使用此技能時，會立即施放最終打擊；此外，若你處於血腥姿態，鑽刺第一次擊中每個敵人時會釋放鮮血新星；若你處於沙戮姿態，則會釋放沙盤。
+description	perpetual charge	輔助使用時消耗暴擊球、狂怒球或耐力球的技能，使其有一定機率不消耗能量球，卻能獲得消耗時的增益效果。
+description	persistent ground i	輔助會生成地面的技能，使生成的地面持續時間大幅延長。
+description	persistent ground ii	輔助會生成地面的技能，使生成的地面持續時間大幅延長，且只會在其持續時間結束後消失。
+description	persistent ground iii	輔助會生成地面的技能，使生成的地面持續時間大幅延長，同時降低受其影響目標的冷卻時間恢復率。被輔助的技能生成的地面只有在其持續時間結束後才會消失。
+description	pervasive profanity	輔助由自身的技能。被輔助的技能在使用時會消耗一具屍體，以造成更多混沌傷害。
+description	pestilent volley	向後跳躍並投擲多把飛刀，飛刀會刺入目標或地形並在短暫延遲後引爆。嵌入中毒敵人的飛刀會在同一區域創造毒霧，將該敵人身上效果最強的中毒以壞死劇毒的形式擴散。若毒霧被引爆技能擊中則將會引爆，產生火焰爆炸。
+description	phantasmal arrow	發射一支箭矢嵌入擊中處，並持續一小段時間。持續時間結束後，箭矢會以靈體烈焰的形式爆炸，化為灰燼並對敵人造成傷害，且有高機率使其點燃。若該爆炸點燃任何敵人，則也會對範圍內的敵人施加點燃。
+description	phasing	輔助投射物技能，使該投射物移動得更為快速，並使其不會與周遭敵人碰撞。
+description	physical mastery	輔助物理技能，使其獲得一等額外等級。不能輔助沒有等級的技能。
+description	pierce i	輔助投射物技能，使其投射物會穿透一個目標，但穿透後會造成更少傷害。
+description	pierce ii	輔助投射物技能，使其投射物會穿透一個目標。
+description	pierce iii	輔助投射物技能，使其投射物會穿透目標且沒有數量上限，但每次穿透後都會失去傷害。
+description	pin	輔助任何會擊中目標的技能，使其物理傷害可以釘身，但無法再暈眩目標。
+description	pin ii	輔助任何會擊中目標的技能，使其物理傷害可以釘身，但無法再暈眩目標，同時賦予對於受禁錮目標的暴擊率。
+description	pin iii	輔助任何會擊中目標的技能，使其物理傷害可以釘身，但無法再暈眩目標。被輔助的技能的釘身累積會減少，但釘身持續時間大幅延長。
+description	pinnacle of power	消耗所有暴擊球來主宰元素，獲得元素傷害，以其他傷害類型施加元素異常狀態的能力。只能在暴擊球達到最大數量時使用。
+description	pinned	輔助任何會擊中目標的技能，使其施加的釘身持續更久。
+description	pinpoint critical	輔助任何會擊中目標的技能，使其較常暴擊，但造成更少的暴擊傷害。
+description	plague bearer	啟動時會儲存一部分你的中毒對目標施加的傷害。使用此技能會釋放儲存的毒素，對你周圍的敵人造成傷害並施加壞死劇毒。
+description	planned fuse	輔助擲彈技能，使擲彈變為可引爆且在爆炸時造成更多傷害，但會阻止其以任何其他方式爆炸，並限制場上同時存在的擲彈數量。
+description	plasma blast	使用電漿強擊矢裝填你的十字弓，其需要較長的發射時間，但會造成毀滅性的傷害並在擊中地形時爆炸，但只有在完全充能時才能擊發。與其他十字弓 技能不同的是，額外的投射物會以擴散狀射出。
+description	poison i	輔助任何會擊中的技能，有一定機率使目標中毒。
+description	poison ii	輔助任何會擊中的技能，有一定機率使目標中毒。
+description	poison iii	輔助任何會擊中的技能，有一定機率使目標中毒，並對流血的目標造成更強力的中毒。
+description	poison spores	輔助會擊中的植物技能，使其觸發劇毒膿包。
+description	poison trap	投擲一個觸發時會噴出毒性氣體的陷阱。毒霧會於被引爆技能擊中時引爆，造成猛烈的火焰爆炸。
+description	poisonburst arrow	發射一支劇毒弩箭，擊中時會產生毒爆，影響區域內的所有敵人。
+description	potent exposure	輔助會對目標造成曝曬的技能，提高該施加曝曬的效果。
+description	potential	輔助由自身使用的技能。若是可能，在使用被輔助的技能時會消耗一顆暴擊球，使造成暴擊的機率大幅提高。被輔助的技能不能產生暴擊球。無法輔助會消耗暴擊球的技能。
+description	pounce	變形成 狼人型態 並跳躍至目標地點，對著地範圍內的敵人造成傷害。被擊中稀有度最高的敵人會觸發掠食者印記，或是觸發任何此技能插槽中的印記技能。使用此技能會使你的任何惡狼召喚物立即跳躍。
+description	power leylines	啟用期間，大地會將自身的生命力賦予你，揭示潛藏力量的區域。站在該區域上直到效果完整持續時間結束，能量便會消散，並使你獲得一顆暴擊球。
+description	power siphon	嘗試剝奪一名敵人的生命力。位於撲殺範圍內的敵人會被重點標示，在被擊中時立即被擊殺，並賦予一顆暴擊球。只能以撲殺範圍內的敵人作為目標。
+description	powered by verisium	消耗保護以生成維里西姆注能，可以替換任意元素灌注使用。
+description	practical magic	輔助會擊中的技能。以被輔助的技能沉重暈眩目標時會在持續時間造成更多法術傷害。
+description	practical magic ii	輔助會擊中的技能。以被輔助的技能沉重暈眩目標時會在持續時間造成更多法術傷害。
+description	practiced combo	輔助打擊技能。被輔助的技能有機會在擊中時累積額外的連擊。不能輔助召喚物使用的技能。
+description	precision i	輔助持續的增益效果技能，使你在該技能啟動期間，可以獲得更多的命中值。
+description	precision ii	輔助持續的增益效果技能，使你在該技能啟動期間，可以獲得更多的命中值。
+description	premeditation	輔助可賦能本身以外技能的技能，使賦能的技能造成更多傷害。
+description	primal bounty	賦能下一個由你使用的投射物技能，使其創造額外投射物並飛的更快。
+description	primal strikes	使出一次閃電充能刺擊，最多可以透過三次攻擊連鎖成組合技。前兩次攻擊若擊中感電敵人，便會召喚一個衝鋒荒林魂靈並重置感電持續時間。第三次攻擊是一次大範圍的掃擊，可造成元素曝曬，且會消耗感電以召喚一波魂靈的踐踏。
+description	profane ritual	以粗陋符文標記一具屍體，對周圍敵人造成混沌持續傷害。祭祀結束後會消耗該屍體，而你會獲得一個暴擊球。
+description	profanity	輔助由自身的技能。被輔助的技能在使用時會消耗一具屍體，以造成更多混沌傷害。
+description	projected mirage	啟動時，閃避翻滾會觸發一道幻影，在短時間內使用插槽中的投射物攻擊，之後消失。
+description	projectile acceleration	輔助投射物技能，使投射物的行進更為快速。
+description	prolonged duration i	輔助任何具持續時間的技能，延長其持續時間。
+description	prolonged duration ii	輔助任何具持續時間的技能，延長其持續時間。
+description	prolonged duration iii	輔助任何有持續時間的技能，使其持續時間大幅延長，但會附加一個較長的冷卻時間。無法輔助已具有冷卻時間的技能。
+description	prolonged electrocution	輔助會造成擊中的任何技能，使其施加的觸電持續時間更長，並對目標施加電斥疊層，以提高其受到的閃電傷害。
+description	prototype seventeen	輔助任何由你自身使用、且會擊中目標的非引導技能，使其根據盛怒獲得暴擊機率，但會在你暴擊時消耗所有盛怒。
+description	punch	施展空手打擊。
+description	punch through	輔助會擊中的近戰攻擊技能。被輔助的技能擊退目標時會施加易攻目標，使他們被下一個投射物攻擊擊中時，受到更多傷害。
+description	puppet master i	輔助持續增益效果技能，使你的召喚物在被輔助技能啟用期間復甦時，有機率獲得一層魁儡大師。
+description	puppet master ii	輔助持續增益效果技能，使你的召喚物在被輔助技能啟用期間復甦時，有機率獲得一層魁儡大師。
+description	pure brutality	輔助任何造成傷害的技能，犧牲所有其他傷害類型來提升其物理傷害。
+description	purity of fire	施放一個光環，使你和你存在範圍內的友方獲得火焰抗性。
+description	purity of ice	施放一個光環，使你和你存在範圍內的友方獲得冰冷抗性。
+description	purity of lightning	施放一個光環，使你和你存在範圍內的友方獲得閃電抗性。
+description	pursuit i	輔助近戰攻擊。若你在過去八秒內以投射物攻擊擊中，被輔助的技能造成的近戰傷害便會提高，但自身不會造成投射物傷害。
+description	pursuit ii	輔助近戰攻擊。若你在過去八秒內以投射物攻擊擊中，被輔助的技能造成的近戰傷害便會提高，但自身不會造成投射物傷害。
+description	pursuit iii	輔助近戰攻擊。若你在過去兩秒內以投射物攻擊擊中，被輔助的技能造成的近戰傷害便會提高，但自身不會造成投射物傷害。
+description	pyromantic pact	使你的非引導法術根據你的最大魔力消耗額外魔力，並根據你當前的魔力造成額外火焰傷害。
+description	quarterstaff strike	以你的細杖施展打擊。
+description	queen's procession	啟動時，衝刺會使你成為一陣蝗蟲群，在你周遭的區域內造成不基於武器傷害的物理攻擊傷害。若此擊中任何目標，你會承受傷害並累積沉重暈眩，但你衝刺期間不會受到來自其他來源的沉重暈眩累積或被中斷衝刺。
+description	quench	同時輔助埋藏之刃與會觸發它的技能，使該觸發技能在允許時消耗一顆狂怒球以獲得冰冷傷害，且若該觸發技能以此方式消耗了狂怒球，則會使埋藏之刃獲得冰冷傷害並創造冰緩地面。無法輔助本身已經會消耗狂怒球的技能。
+description	quill burst	輔助會造成擊中的近戰攻擊技能。被輔助的技能會觸發驟羽爆發，對被擊中目標周圍區域造成相當於你荊棘傷害的傷害。驟羽爆發僅能在你進行荊棘反擊傷害後的擊中時觸發。無法輔助召喚物使用的技能。
+description	radiance	從你的頭盔放射耀眼光芒，根據你的照亮範圍點燃你周遭的敵人。
+description	rage i	輔助近戰攻擊，使其在擊中時賦予盛怒。
+description	rage ii	輔助近戰攻擊，使其在擊中時賦予盛怒。
+description	rage iii	輔助近戰攻擊，使其在擊中時賦予盛怒。當使用者未達最大盛怒時，被輔助的技能會大幅提高攻擊速度。
+description	rageforged i	輔助任何由自身使用或觸發的傷害技能，使其消耗盛怒來造成更多傷害。如果你的盛怒不足，則無法獲得傷害加成。
+description	rageforged ii	輔助任何由自身使用或觸發的傷害技能，使其消耗盛怒來造成更多傷害。有一定機率在不消耗盛怒下，仍視為已消耗而獲得效益。如果你的盛怒不足以消耗，則無法獲得傷害加成。
+description	raging cry	輔助戰吼技能，使用時會根據納入計算的怪物強度賦予你盛怒。
+description	raging spirits	啟動期間，你自己施放的火焰法術也會召喚憤怒狂靈，這種持續時間短暫的火焰骷髏會衝向附近的敵人並快速攻擊，但會無視號令。敵人不會直接與這些召喚物交戰，並可穿過他們。
+description	rain of arrows	將一道箭雨射向空中，使其從天上落下。消耗你的狂怒球可增加射出的箭矢數量。
+description	rain of blades	將你的符文保護傾瀉至凝聚的刀刃之中。在增益效果期間，這些刀刃會落於你的投射物攻擊擊中的敵人。
+description	rain of steel	透過對敵人造成沉重昏眩來累積榮耀。當榮耀達到最大值時，你可以在目標位置召喚劍雨。每把劍在落地時都會對敵人造成傷害，並留下一把埋藏之刃。
+description	raise husk	喚醒一具不死軀殼召喚物，其在死亡時會留下中毒地面。軀殼每秒會失去生命，且存在時間越長，衰敗速度越快。
+description	raise shield	舉起你的盾牌來格擋所有來襲的可格擋擊中。當附近有敵人時，在格擋後立即釋放以使出一次盾牌重擊，對敵人造成傷害並使其暈眩。當你舉起盾牌且成功格擋擊中時，不會因其被輕微暈眩，但格擋過多傷害可能會導致你被沉重暈眩。當你舉起盾牌時無法閃避，但閃避會賦予同等的機率來避免該沉重暈眩累積。
+description	raise zombie	消耗一具屍體或一顆暴擊球來創造一個短暫存在的殭屍。透過暴擊球創造的殭屍會被賦能，同時創造兩名未強化的殭屍。
+description	rake	向前衝向一名敵人，並施展撕裂斬擊，對所有擊中的敵人施加流血。
+description	rakiata's flow	輔助會造成傷害型擊中的技能，使其擊中將目標元素抗性視為顛倒。
+description	rally	輔助由你自身使用的近戰攻擊技能。使用被輔助的技能時會消耗所有耐力球，每消耗一個耐力球，便使你恢復最大生命一定百分比的生命。無法輔助本身已會消耗耐力球的技能。
+description	rampage	變形成巨熊型態並向前猛襲，在奔跑過程中重擊地面。引導會在短暫時間後結束，但可以透過消耗盛怒延長。
+description	rapid assault	施展六次快速刺擊。最後一下刺擊會造成流血，並會把利鋒留在目標身上，癱瘓他們一段時間。引爆器技能會使利鋒爆炸，對目標和附近的其他敵人進一步造成傷害。
+description	rapid attacks i	輔助攻擊，使攻擊加快。
+description	rapid attacks ii	輔助攻擊，使攻擊加快。
+description	rapid casting i	輔助法術，使其施法速度加快。
+description	rapid casting ii	輔助法術，使其施放得更快。
+description	rapid clip	輔助十字弓技能，使過去 4 秒內由該技能裝填的每支弩箭造成更多傷害。
+description	rapid shot	為你的十字弓裝填一個裝有高熱矢的大容量彈匣。發射時會在你的十字弓上累積熱能，其他技能可消耗熱能以獲得額外加成。再次使用此技能會重新裝填彈匣。
+description	ratha's assault	輔助十字弓彈藥技能，使其裝填多發額外弩箭並攻擊得更快。被輔助的技能無法正常重新裝填，而是在你躲避時裝填弩箭。
+description	ravenous swarm	啟動期間且存在敵人時，會從你的體內湧出蟲群追擊附近敵人。蟲群為無法做為目標的召喚物，會攻擊敵人，使其中毒並破壞其護甲。
+description	reap	召喚一把血腥鐮刀橫掃指定區域，對敵人造成物理傷害並施加暴擊弱點。無法受觸發。
+description	reaper's invocation	啟動時，當你以近戰攻擊擊殺一名敵人，會獲得能量。收集到足夠的能量後使用祈願，將會消耗能量以觸發插槽中的法術，若有足夠的能量則可以觸發多次。
+description	rearm i	輔助會產生危險的技能。被輔助的技能產生的危險有機會在觸發後重新佈署一小段時間。
+description	rearm ii	輔助會產生危險的技能。被輔助的技能產生的危險有機會在觸發後重新佈署一小段時間。
+description	reflection	劃破現實本身的結構。破碎的存在碎片重組為來自另一現實、無敵的你的倒影。該倒影會自行行動，使用你插槽中的劍技能，並消耗你的資源來支付其消耗。
+description	refraction i	輔助鬥旗技能，使受到其創造之光環影響的人獲得折射護板，這是一種增益效果，會賦予偏斜值，並使護甲值部分套用至元素擊中傷害。
+description	refraction ii	輔助鬥旗技能，使受到其創造之光環影響的人獲得折射護板，這是一種增益效果，會賦予偏斜值，並使護甲值部分套用至元素擊中傷害。
+description	refutation	消耗你所有的符文保護以獲得一個短暫的增益效果，使你格擋所有可格擋的擊中，並對你曾格擋擊中來源的敵人施加受招架。若你被沉重暈眩，此增益效果將會解除。此增益效果生效期間，你不會被輕微暈眩，但格擋過多傷害可能使你沉重暈眩。
+description	reinforced totems i	輔助會創造圖騰的技能。被輔助的技能所創造的圖騰擁有額外的元素抗性。
+description	reinforced totems ii	輔助會創造圖騰的技能，使被輔助的技能所創造的圖騰擁有額外的元素抗性。].
+description	release toxins	當陷阱被觸發時釋放一朵毒性氣體雲霧。該毒霧若被引爆技能擊中時會發生引爆，造成劇烈的火焰爆炸。
+description	relentless rage	輔助能夠消耗盛怒的技能，在消耗盛怒時獲得一個增益效果。使用被輔助的技能時會消耗此增益效果並獲得盛怒。
+description	relentless stun	輔助任何會擊中目標的技能，使其暈眩累積大幅加快但減少傷害。
+description	remnant potency	輔助會產生痕跡的技能，使這些痕跡更加強大。
+description	remnant potency iii	輔助會產生痕跡的技能，使這些痕跡更加強大，但延遲其效果。
+description	remnant resonance	輔助會產生痕跡的技能，使這些痕跡更加強大但會延緩其效果。
+description	remnants of kalguur	啟動時，你禁錮或擊殺的敵人有機率生成符文保護痕跡。這些痕跡可以溢出你的符文保護。
+description	rend	變形 成 飛龍型態 並以翼爪施展一次寬廣的斬擊。如果可以，則會消耗一顆暴擊球並給予自身一個會造成額外閃電傷害的增益。在你有該增益時，撕扯的範圍會更加擴大，但速度更慢。
+description	rending apex	輔助在連擊結束時發動終結一擊的打擊技能，使該終結一擊在擊中時造成護甲破裂。
+description	rending dash	穿過一名敵人或朝目標地點突刺，在移動路徑上造成傷害，並撲殺生命值夠低的敵人。擊中敵人時，其身上的疾風刀刃會立即啟動並造成額外傷害，而處於失血狀態的敵人則會失去額外生命。可在準備姿態中使用且不會解除該姿態。此突刺每擊殺一名敵人便會賦予一個狂怒球，更高稀有度的怪物會賦予額外能量球。你周圍可被撲殺的敵人將會被高亮標示。
+description	reprieve	輔助由你自身使用的技能，使周遭目標在使用技能時被略為緩速。
+description	repulsion	消耗符文保護以鎖定一個區域並以維里西姆符文詛咒範圍內的敵人，對其施加易碎。擊中這些敵人會使詛咒觸發爆炸，在範圍內造成傷害，並對受詛咒目標附近的其他敵人施加強力擊退，依據目標被擊中時的易碎程度累積更多暈眩。
+description	requiem	你武器中罪魂會被動累積悲痛。充能完成時，使用此技能會譜成安魂曲，將你的十字弓射擊轉換為一道無盡悲痛，持續一小段固定時間。不會使用彈藥。
+description	resilient shades i	輔助會創造幽影的技能。強化所創造幽影的最大生命。
+description	resonating shield	以武器反覆錘打自己所持的盾牌，在自身周圍產生傷害性震波。遭震波擊中的敵人會在一段時間內損失護甲。引導共鳴之盾時，你會舉起盾牌並格擋所有來襲的可格擋擊中。
+description	retaliate i	輔助由自身使用、且會擊中的近戰攻擊技能。當你累積越高的沉重暈眩值，被輔助的技能便會獲得越高的傷害。
+description	retaliate ii	輔助由自身使用、且會擊中的近戰攻擊技能。當你累積越高的沉重暈眩值，被輔助的技能便會獲得越高的傷害且造成更多暈眩累積。
+description	retreat i	輔助會生成投射物的技能。若你在過去八秒內以近戰擊中，被輔助技能的投射物便會造成更多傷害，但技能自身無法造成近戰傷害。
+description	retreat ii	輔助會生成投射物的技能。若你在過去八秒內以近戰擊中，被輔助技能的投射物便會造成更多傷害，但技能自身無法造成近戰傷害。
+description	retreat iii	輔助會生成投射物的技能。若你近期以近戰擊中，被輔助技能的投射物便會造成更多傷害，但技能自身無法造成近戰傷害。
+description	reverberate	輔助重擊技能。有一定機率造成餘震的被輔助的技能，其攻擊的時間越長，造成餘震的機率便會提高。
+description	rhoa mount	使用弓或長矛時，駕馭一隻可騎乘的恐喙鳥盟友。騎乘時，你可以使用弓、投擲長矛和印記技能，且使用技能時的減速程度降低，但你遭擊中時會累積沉重暈眩。未騎乘時，恐喙鳥會用其嘴喙來攻擊敵人，但能夠受到傷害。
+description	ricochet i	輔助所有會創造投射物的技能，讓這些投射物在擊中地形時，有機會造成連鎖。
+description	ricochet ii	輔助所有會創造投射物的技能，讓這些投射物在擊中地形時，有機會造成連鎖。
+description	ricochet iii	輔助所有會創造投射物的技能，消耗額外的投射物，讓這些投射物在擊中地形時造成連鎖，並使其必定穿透。
+description	righteous descent	以神聖之翼躍然騰空，並以你的長矛對著地位置的敵人造成傷害。如果你周遭或目標位置附近有一枚 神性碎片，此攻擊會消耗它並賦能你的躍擊，造成更多傷害並賦予生命和魔力回復。此技能在受到強化時不會消耗其冷卻。
+description	rigwald's ferocity	輔助攻擊技能，賦予其攻擊速度，但犧牲傷害；或是賦予傷害，但犧牲攻擊速度，根據其使用的武器套裝而定。無法輔助由召喚物使用的技能。
+description	rime	輔助創造地表的技能，使被那些地表冰緩的目標更容易被冰凍，但會犧牲部分冰緩幅度。
+description	rip	輔助由自身使用或觸發、且會擊中的近戰攻擊技能。被輔助的技能對流血目標造成最後一擊時，會產生一個鮮血痕跡。拾起鮮血痕跡後會在短時間內提高你的生命回復率。
+description	rising tempest	輔助會造成傷害的技能，使其在過去8秒內根據使用的每一種不同元素類型的技能，提高被輔助的技能所造成的元素傷害。不能輔助召喚物技能。
+description	rite of restoration	放置 1 個咒符於地面，給予在範圍內的你和友方強大的增益效果，提供生命回復和增幅護甲、閃避、和能量護盾。當你站在咒符範圍內時，消耗越多的魔力，增益效果就會變得越強大。
+description	ritual sacrifice	獻祭一個稀有怪物的屍體，賦予你持續一段時間的該怪物詞綴，或是以自身生命能量作為代價以獲得一條隨機的詞綴。
+description	ritualistic curse	輔助詛咒技能，使其範圍更廣，但需要更長時間來詛咒目標。
+description	rolling magma	變形 成 飛龍型態 並拋投出撞擊地面時會爆炸的岩漿球。此技能會連鎖，向前彈跳並造成多次傷害。若其撞擊到熔岩裂縫 或火山，則會視同被重擊一樣觸發它們。
+description	rolling slam	重擊地面，將敵人擊暈並擊退，接著繼續前進，施展第二次的毀滅性重擊。
+description	runeforged blades	輔助由你自身使用且會擊中的攻擊，使其消耗目標的完全護甲破壞以消耗符文保護釋放一道符文投射物新星。投射物無法擊中其來源的目標。無法輔助會消耗護甲破壞的技能。
+description	runic extraction	輔助任何會造成傷害的技能。以被輔助的技能擊殺目標時，有機率掉落一個維里西姆灌注痕跡。
+description	runic infusion	輔助你使用或自行觸發的攻擊，使其消耗符文保護來使用，但會根據其符文保護消耗量造成額外物理傷害。不能輔助引導技能、持續技能或沒有消耗的技能。
+description	runic reprieve	引導以在你四周創造一道防護氣泡，格擋對你的擊中。引導此技能時，你無法被你所格擋的擊中被輕微暈眩，且你承受的擊中傷害會在影響生命前先從符文保護中扣除。以此方式格擋擊中會使你累積沉重暈眩。此技能啟動時，你無法恢復符文保護。
+description	runic tempering	引導以為你的護甲注入符文。當你擁有這些符文時被擊中，你所承受的一部分傷害將被避免，並對你的攻擊者造成反擊，對攻擊者的周遭範圍內造成荊棘傷害。
+description	rusted spikes	輔助擊中時會造成傷害的技能。當被輔助的技能釘身一名目標時，也會加劇該目標的流血。
+description	ruthless	輔助攻擊，反覆使用該技能時能更有效地暈眩目標。
+description	ruzhan's fury	號令, 投射物, 範圍效果, 火焰
+description	ruzhan's gambit	號令, 投射物, 範圍效果, 火焰, 持續時間, 危險
+description	ruzhan's reckoning	號令, 範圍效果, 火焰
+description	ruzhan, the blazing sword	召喚魯兹安，一名聽從你的號令的無敵火之巨靈召喚物。魯兹安會在你使用傷害型技能時現身並以巨劍打擊敵人，並且在你對他下號令時施放破壞性的火焰法術。
+description	sacrifice	啟動時，你的不死復甦召喚物可以用來替代你的技能所使用的屍體，但你的召喚物復甦速度減慢。
+description	sacrificial lamb i	輔助會創造召喚物的技能，讓能夠以召喚物為目標的技能在情況允許時優先以被輔助的技能的召喚物而不是其他召喚物為目標。
+description	sacrificial lamb ii	輔助能創造召喚物的技能，讓能夠以召喚物為目標的技能在情況允許時優先以被輔助的技能的召喚物而不是其他召喚物為目標，並使其總是視為可引爆。
+description	sacrificial offering	輔助奉獻技能。使用被輔助的技能時會犧牲你的一部分生命，但是造成更多傷害，並且獲得更強大的增益效果。
+description	salvo	輔助由自身使用、會發射投射物的攻擊技能，使其隨時間獲得封印。使用時會破除封印，使其發射額外投射物。被輔助的技能的投射物會朝隨機方向發射。無法輔助需要連擊、具有冷卻時間或已會獲得封印的技能。
+description	sand and death	輔助會擊中敵人的近戰技能。使用被輔助技能的擊中擊殺處於致盲狀態的敵人時，賦予沙埋。
+description	sand blink	啟動時，將你的翻滾閃避替換為短冷卻時間的法術，讓你駕馭時之砂穿梭空間，並立刻重現在中等距離之外。擁有多次冷卻次數。
+description	sand scour	後撤並向前斬擊和射出沙塵，使敵人致盲、並沉重暈眩可暈眩的敵人。若允許，會消耗一顆狂怒球，以額外發射沙盤。此技能可以在使用其他技能時施放以中斷該技能；且可在使用後按住以進入準備姿態，若敵人受到沉重暈眩或消耗了狂怒球，則改為進入 沙戮姿態。
+description	sandblast	透過使用攻擊擊中敵人來累積榮耀。當你的榮耀達到上限時，捲起一道致命沙盤，該沙盤會持續環繞你一段時間，每隔一段時間對附近敵人造成傷害。在沙盤附著於你身上期間創造額外沙盤，會延長其持續時間，最高可達延長上限。
+description	sandstorm	輔助會創造沙盤的技能，使由被輔助技能創造的沙盤造成更少物理傷害，並獲得等同於一部分傷害的額外閃電傷害。
+description	sanguine revelry	喚起憎惡能量作為你盛怒和生命的燃料。啟動時，你擊殺的流血敵人有機率生成一個憎惡痕跡，且擊中一名流血目標時會每幾秒生成一個憎惡痕跡。拾起憎惡痕跡會賦予你盛怒和根據你當前盛怒回復生命。
+description	savage fury	啟動時，你攻擊敵人時會累積怒氣。使用此技能時會釋放你的狂怒並使你進入野獸般的瘋狂狀態，獲得傷害和猛攻 但會持續失去生命且會強制你處於動物型態。狂怒狀態會在你回到人類型態時立即結束。你無法在狂怒狀態期間獲得怒氣。
+description	scapegoat	當你陷入棘手險境時，誘餌正是甩開追兵的絕佳手段。啟動期間，被擊中會觸發在你附近創造一個幽影。
+description	scavenged plating	啟動時，使用自敵人收集而來的護甲碎片加強自己的護甲。完全破壞敵人的護甲時，會依據其稀有度賦予你數層的拾荒者護板，持續一段時間，每層使你獲得護甲值和荊棘。普通敵人賦予 1 層、魔法敵人賦予 2 層、稀有敵人賦予 5 層，而傳奇敵人賦予 10 層。
+description	scouring flame	輔助任何會擊中目標的技能，使施加的點燃造成更多傷害，但技能會增加符文保護消耗。
+description	searing flame i	輔助任何會擊中目標的技能，使點燃造成更高的傷害，但降低擊中造成的傷害。
+description	searing flame ii	輔助任何會擊中目標的技能，使點燃造成更高的傷害，但降低擊中造成的傷害。
+description	searing flame iii	輔助任何會擊中目標的技能，使其造成更多的點燃傷害，但更少擊中傷害。
+description	second wind i	輔助由你自身使用、非立即、且擁有冷卻時間的技能，給予其在冷卻時間內的使用次數。
+description	second wind ii	輔助由你自身使用、非立即、且擁有冷卻時間的技能，給予其在冷卻時間內的使用次數。
+description	second wind iii	輔助會由你自己使用、非即時且具有冷卻時間的技能，賦予該冷卻時間額外的使用次數，並使該技能在使用且進入冷卻時恢復你的生命。
+description	see red	輔助會擊中的攻擊。被輔助的技能所造成的流血持續時間大幅延長，但你以被輔助的技能對目標施加流血後，也會使其移動和攻擊加快。
+description	seismic cry	發出一聲傷害性戰吼，擊退附近敵人，並對可暈眩的敵人造成沉重暈眩。若敵人遭沉重暈眩，或擊中正處於沉重暈眩的敵人，此技能會賦能後續重擊，使其釋放一次額外的餘震。消耗耐力球可略過此技能的冷卻時間。
+description	seismic upheaval	輔助在地面創造裂縫的近戰攻擊，使其犧牲傷害和攻擊速度來創造額外的裂縫。
+description	self sacrifice	獻祭自己的生命力，駕馭芮勒蓋許的力量。當蘊含力量的鮮血重新流入體內時，會以能量護盾的形式恢復比失去生命更多的數值。
+description	selfless remnants	輔助生成痕跡的技能，使收集的痕跡會影響你存在範圍內的友方，而不會影響你自己。
+description	seraph's heart	輔助持續的增益效果技能，使目標有機率以你的抗性為 90% 計算其擊中傷害，該技能啟動期間生效。
+description	sevira's devotion	輔助會造成擊中的攻擊，從被擊中的敵人身上觸發鮮血新星。
+description	sevira's malice	輔助任何會擊中的技能，使其消耗目標身上的冰凍狀態以施加腐化之血。無法輔助本身已會消耗冰凍的技能。
+description	shadow assault	快速進行三次打擊，其最終打擊會創造一個衝刺過敵人的幽影，並使任意其他你的幽影傳送至目標處並重複該衝刺。處於伏擊狀態時，會衝刺至目標並立即施展最終打擊。
+description	shadow extraction	向前旋轉，對周圍的目標造成兩次擊中。擊中處於沒於影中狀態的敵人時會消耗該減益，顯化一道幽影背刺該敵人。
+description	shadow illusion	啟動期間，每當你翻滾閃避時便會創造一個短暫存在的幽影。以此方式創造的幽影擁有 1 點生命，若被敵人擊中摧毀則會觸發一次爆炸。若你在衝刺期間被擊中，也會觸發相同的爆炸。
+description	shadowstep	啟動期間，將你的翻滾閃避替換為一個短冷卻時間的法術，使你能穿梭暗影，瞬間出現在中距離外的位置，並在原地留下一個幽影。
+description	shard of winter	召喚一枚懸浮在你頭頂的冰凍裂片，每次重新施放此法術都會使其變大。經過一小段時間後，裂片會朝一名敵人射出，優先鎖定最後指定為目標的敵人，並在撞擊時造成範圍冰冷傷害。裂片體積越大，撞擊的作用範圍就越大。若允許，會消耗一個冰冷灌注以創造冰緩地面並觸發寒冰碎片。冰凍裂片不會與敵人發生碰撞。
+description	shard scavenger	啟動期間，消耗敵人身上的冰凍、感電、點燃或完全破甲時，會重新裝填你的十字弓、恢復一次手榴彈的冷卻使用次數，並賦予一個增益，使你的十字弓攻擊在一段時間內不消耗弩矢。此效果每幾秒僅能觸發一次。
+description	sharpened blades	輔助透過刀刃武器造成、且會擊中的近戰攻擊。當被輔助的技能肢解一名目標時，你會獲得使你造成額外物理傷害的增益效果。
+description	shattering concoction	消耗魔力藥劑的充能，投出一個爆炸瓶，對一片區域造成冰冷攻擊傷害，並造成曝曬。此傷害並不基於你的空手傷害，所以不視為空手攻擊。
+description	shattering palm	衝向一名敵人，以攻擊對其進行打擊，並釋放一股寒冰震波，將周圍的敵人覆蓋在寒冰碎片中。對這些敵人造成足夠的傷害會粉碎寒冰碎片並觸發爆炸，造成攻擊傷害。
+description	shattering parry	輔助會施加受招架的技能，使其在施加該效果時同時破壞護甲。
+description	shattering spite	猛擊你的長矛，破壞你存在中的每一名敵人身上的血石之槍以在該敵人周遭造成傷害性的爆炸。每一次爆炸都會根據從敵人身上移除的血石之槍數量而獲得效果，並在達到不同門檻時賦予更多傷害、增加範圍、對受爆炸影響的敵人偷取生命等。
+description	shield charge	引導並向目標方向衝鋒。在過程中撞擊到敵人時，衝鋒便會停止，並對區域內敵人造成傷害，對與你碰撞的敵人則會造成額外傷害。衝鋒時，你會舉起盾牌並格擋所有來襲的可格擋擊中。
+description	shield wall	以你的盾牌猛擊地面，揚起一道由大地之牆。敵人可以攻擊你的牆壁區段，而你的重擊、戰吼和重盾衝鋒會立即將所有區段擊碎。區段碎裂時會爆炸，對前方及周圍的敵人造成傷害。
+description	shifting rapid casting	輔助法術，使你過去8秒每施展一個不同法術，使其施放得更快。
+description	shock	輔助任何會擊中目標的技能，使其更容易施加感電。
+description	shock and awe	透過施加感電來累積榮耀。當榮耀達到上限時，為你的武器賦予閃電增益，持續一段時間，在近戰擊中時觸發蓄能雷彈，並使攻擊附加額外閃電傷害。
+description	shock conduction i	輔助任何會擊中的技能，使你在感電一名目標時，有一定機率同時感電附近的目標。
+description	shock conduction ii	輔助任何會擊中的技能，使你在感電一名目標時，有一定機率同時感電附近的目標。總是感電濕透的目標。
+description	shock siphon	輔助任何會擊中的技能，使其擊殺感電目標時恢復能量護盾。
+description	shockchain arrow	發射一支帶有閃電能量的箭矢，會自動追蹤受到閃電異常狀態的敵人。擊中這類敵人會使箭矢充能，釋放出造成傷害的衝擊波，並連鎖至附近目標。若這些連鎖的箭矢擊中另一名受到閃電異常狀態的敵人，會重複此過程。在最後連鎖後，箭矢會掉落至地面並形成雷霆之杖。此技能會消耗敵人身上的感電，但不會消耗觸電。
+description	shocking leap	輔助會躍至空中並造成傷害的技能，使其首次對一名目標造成暴擊時創造感電地面。
+description	shockwave totem	召出一個圖騰重擊附近地面，對附近敵人造成多次傷害。碎裂地面被此重擊擊中時會噴發，對身處其中的敵人造成傷害。圖騰無法製造碎裂地面。此技能可以在變形期間使用。
+description	short fuse i	輔助在經過一段時間後引爆的技能，縮短其引爆前的時間。
+description	short fuse ii	輔助在經過一段時間後引爆的技能，大幅縮短其引爆前的時間，但使其傷害減少。
+description	shrapnel trap	投擲一個陷阱，當觸發時會噴射出金屬碎片，對附近的敵人造成傷害並穿刺。
+description	shred	變形為狼人並揮出一連串狂暴爪擊。第一下攻擊可衝向遠處的敵人，而最後一下攻擊會打擊兩次。攻擊處於冰凍狀態的敵人會觸發寒冰碎片。
+description	shroud	將自己籠罩在陰影中，朝目標方向衝刺並進入潛行，同時在你原先的位置創造一道幽影。幽影附近的目標會受到微量傷害並被致盲，且傳奇怪物會受到更大範圍的致盲。此技能可在使用其他技能時使用以中斷它們。
+description	siege ballista	召喚一個對空中發射箭矢的砲塔圖騰，箭矢會在落地後不久爆炸。
+description	siege cascade	使用圍城爆發裝填你的十字弓，其會在目標範圍內所有敵人附近掉落一支追蹤弩箭。這些弩箭會停留在地面，並在短暫延遲後爆炸。
+description	siege of sands	引導將遠古之砂聚於你的劍中，隨後突襲穿過一名敵人或目標地點，並在移動過程中造成傷害。抵達後，根據達成的層數，將會出現沙之幻象並使用沙影突襲技能斬擊你的目標。被擊中敵人身上的疾風刀刃會立即啟動並造成更高的傷害。
+description	sigil of power	放置 1 個咒符於地面，給予在範圍內的你和友方強大的法術傷害增益效果。當你站在咒符範圍內時，消耗越多的魔力，增益效果就會變得越強大。
+description	silas' hunger	輔助由你自身使用的打擊技能，以對你施加腐化之血為代價，提供強大的吸血強化。 無法輔助由召喚物使用的技能。
+description	sin's lament	輔助可發射投射物的技能。當最初的投射物擊中冰凍的目標時，被輔助的技能的投射物必定會分裂，但被輔助的技能本身不會累積冰凍。
+description	sione's temper	輔助投射物法術。被輔助的法術按遞增機率以環形發射更多額外的投射物。引起環狀發射後機率重置。
+description	siphon elements	啟動時，每當你對目標造成冰凍、感電或點燃，有一定機率產生灌注痕跡。
+description	siphoning strike	衝向一名目標，以你的細杖進行打擊。目標帶有感電時，消耗其感電效果向周圍釋放閃電震波，並賦予你一個暴擊球。這個技能無法受到先祖強化。
+description	siren's scales	啟用時，持續消耗魔力以駕馭黛莫拉的鱗片，降低所受到的物理與冰冷擊中傷害。
+description	sitting duck	輔助任何會造成擊中的技能。被輔助技能釘身的目標在受到釘身期間增加承受的物理傷害。
+description	skeletal arsonist	啟動以召喚投擲炸彈的復甦骷髏縱火者，可經由號令命其引爆其他召喚物。
+description	skeletal brute	啟動以召喚力量超群的復甦骷髏蠻兵，其可以暈眩可暈眩的敵人，可經由號令施放戰吼。該戰吼會威嚇附近敵人，並消耗敵人身上的冰凍來對其周圍區域造成傷害。
+description	skeletal cleric	啟動以召喚復甦骷髏牧師，其可治療其他召喚物並復甦陣亡的骷髏。
+description	skeletal frost mage	啟動以召喚復甦骷髏寒霜法師，其可經由號令為你的召喚物施加冰霜護盾。
+description	skeletal reaver	啟動以召喚積極攻擊的復甦骷髏掠奪者，可經由號令將其激怒。骷髏掠奪者會根據他們的盛怒造成更多攻擊傷害並增加攻擊速度。
+description	skeletal sniper	啟動以召喚遠距離攻擊的復甦骷髏狙擊手，可經由號令命其發射毒氣箭矢。
+description	skeletal storm mage	啟動以召喚復甦的骷髏風暴法師，可經由號令命其對陣亡的骷髏所在處施放閃電風暴。
+description	skeletal warrior	啟動以召喚復甦的骷髏戰士。
+description	skewer	衝刺至目標身邊並將其開膛破肚以施加弱點，處於重度暈眩狀態的目標會有更多生命受到影響。以此方式被施加弱點的敵人，在受到重度暈眩前對額外施加的弱點免疫。若在雙持武器時使用，則額外施加一層弱點。
+description	skitterbots	輔助陷阱技能，附加機械腿使陷阱能夠衝向敵人。
+description	skittering stone i	輔助會產生大地造物的技能，使受輔助技能產生的造物在粉碎時觸發飛掠之石召喚物。
+description	skittering stone ii	輔助會產生大地造物的技能，使受輔助技能產生的造物在粉碎時觸發飛掠之石召喚物。
+description	skyfall	透過消耗符文保護以累積榮耀。當你達到最大榮耀時，你可以從天穹之上呼喚一團質量巨大的維里西姆，在目標位置造成高額傷害並召喚一名暫時召喚物。以距離你較近的位置為目標時，則會使你施法時向後跳躍。若允許，則會消耗一個維里西姆灌注以增加召喚的召喚物數量。
+description	slicing winds	消耗所有狂怒球以疾風包覆你的劍，附加物理傷害，使你的劍攻擊施加疾風刀刃，並為你的劍攻擊附加一道物理風浪。在該增益效果作用期間再次使用此技能會增加該增益效果的持續時間與傷害。
+description	slow potency	輔助任何技能，使得施加的緩速效果更強。
+description	snap	消耗受冰凍、感電或點燃敵人的元素能量，產生一道元素爆發並留下一道灌注痕跡。爆發會散播至受到同一異常狀態影響的其他敵人，但爆發無法進一步散播。也可對寒冰彈施放來產生更大範圍的冰冷爆發。
+description	snipe	引導來為你的弓充能，接著放出一發強力射擊。在完美時機釋放會使箭矢在撞擊時爆炸，並在直接擊中時消耗冰凍。消耗冰凍會進一步強化爆炸。
+description	sniper's mark	對一個目標施加印記。該目標承受的下一次暴擊會啟動該印記，消耗它以造成額外傷害並賦予你一個狂怒球，更高稀有度的怪物會賦予額外能量球。
+description	soaring midnight	將你的盾牌當作投射物擲出，其會於飛行至最大距離時迴旋。此技能在盾牌飛行途中會被夜殞之擁取代。以夜殞之擁破壞冰晶或接住迴旋的盾牌會無視此技能的冷卻時間。
+description	solar orb	創造出一顆週期性地釋放火熱脈衝的火熱球體。非常靠近球體的敵人也會被點燃。烈焰爆破可鎖定日耀球，以球體做為中心，而非你的位置。
+description	solerai's spite	輔助任何由你自身施放且可造成擊中的法術。被輔助技能無法造成點燃，且會在擊中時消耗點燃以創造索拉萊烈陽，擴散被消耗的點燃並追隨敵人。無法輔助已經會消耗點燃的技能，或由召喚物使用的技能。
+description	sorcery ward	被動地幻化出一道防護屏障，在耗盡之前可為你承受來自擊中的元素傷害。若你停止承受傷害或是完全耗盡了屏障，屏障會在短暫延遲後立即恢復到滿溢狀態。
+description	soul drain	輔助任何會擊中的技能，在撲殺目標時恢復魔力。
+description	soul extraction	向前伸出手臂引導並撕裂敵人的靈魂，造成混沌傷害。移除敵人身上的衰敗可巨幅增加造成的傷害。
+description	soul offering	用骨刺穿透一具骷髏，在骨刺持續期間賦予你強力的法術傷害增益效果。無法影響你的召喚物。骨刺本身也被視為召喚物。如果它死亡，效果就會立即結束。
+description	soulbreaker	輔助由自身使用的技能，使其在破壞目標的能量護盾時觸發一道傷害性的混沌新星。
+description	soulrend	發射一枚會追蹤敵人的穿透投射物。被擊中的敵人會受到一個減益效果影響，在短時間內造成混沌持續傷害。移除敵人身上的衰敗可造成大幅提升的傷害。
+description	spar	輔助會擊中的近戰攻擊技能。當你越接近沉重暈眩狀態，被輔助的技能使目標暈眩的能力越強。
+description	spark	發射飛散的閃爍投射物，它們會在地面上不規則移動，直到擊中敵人或消失為止。情況許可時，會消耗一道冰冷灌注，發射呈環狀分布的許多電球。
+description	spear of solaris	透過對敵人施加冰凍、感電或點燃來累積榮耀。當你達到最大榮耀時，可以呼喚阿茲莫里日耀女神，向後跳躍並將你的長矛擲向空中。長矛落地時會在區域內造成巨額傷害，隨後降下神聖天光，週期性脈動並創造出不斷擴散的燃燒地面。此技能不會受到投射物數量修正詞綴的影響。
+description	spear stab	以你的長矛施展打擊。
+description	spear throw	猛力投出你的長矛。若你有狂怒球便會將其消耗，使長矛在抵達飛行終點時爆炸。
+description	spearfield	刺擊地面，使長矛在自身前方大範圍內從地表刺出。這些長矛會持續一段時間，或在接觸敵人時爆炸，造成傷害並使其癱瘓。
+description	spectral staggershot	輔助由你自身使用的弓或長矛投射物攻擊。被輔助的技能會產生會短暫滯延的靈體投射物，並在一段時間內不再產生新的靈體投射物時發射。每個發射的靈體投射物之間都會有短暫延遲。無法輔助引導技能、跳躍技能，或從上方降下投射物的技能。
+description	spectral twinshot	輔助由你自身使用的弓或長矛投射物攻擊。被輔助的技能初始會造成較低傷害，但會產生會短暫滯延的靈體投射物，並在一段時間內不再產生新的靈體投射物時發射。無法輔助引導技能、跳躍技能，或從上方降下投射物的技能。
+description	spectral volley	輔助由你自身使用的弓或長矛投射物攻擊。被輔助的技能初始會造成較低傷害，但會產生會短暫滯延的靈體投射物，並在一段時間內不再產生新的靈體投射物時發射。無法輔助引導技能、跳躍技能，或從上方降下投射物的技能。
+description	spell cascade	輔助可爆發法術，使這些法術沿隨機軸向同時影響目標區域其中一側的額外區域爆發。
+description	spell echo	輔助由你自身施放的可爆發法術。被輔助的法術會迴響。
+description	spell totem	消耗任意的3顆暴擊或耐力球以召喚一根使用插槽法術的 圖騰。無法使用擁有冷卻時間的技能。
+description	spellslinger	啟動時，當你施展法術，便會獲得能量。收集到足夠的能量後使用祈願，將會消耗能量以觸發插槽中的法術，若有足夠的能量則可以觸發多次。
+description	spiral volley	為你的弓裝填大量的附魔箭矢，並在你向前方旋轉前進時以環形射出，在可能的情況下會直接朝著目標射擊。消耗狂怒球可使箭矢造成更多傷害，並且連鎖攻擊其他目標。每一目標只能擊中一次。
+description	spiralling conspiracy	以迷霧渡鴉群環繞自身，對進入領域的敵人造成持續傷害。擊殺敵人、或是位於危險敵人存在範圍內時將會增加群集的數量，但渡鴉群整體會視為單一一個召喚物。你可以號令牠們以使一部分鴉群飛出，離開鴉群並攻擊你的目標。
+description	spirit of ngamahu	當你使用先祖強化的火焰法術擊中敵人時，召喚一名拿馬乎之魂。拿馬乎之魂會尋找敵人並施放你的先祖怒炎法術。
+description	spirit vessel	召喚一個變形魂靈容器盟友，會使用插槽中巨熊、狼人、和飛龍技能的複製。
+description	spirits of solerai	啟動期間，由你自身使用的火焰法術同時會在短時間內顯現一個索拉萊之魂。這些無敵的靈魂會搜尋敵人並施放你的靈魂之火法術。
+description	splinter totem i	輔助會創造圖騰的技能，使你無法同時擁有多於一根啟動中的圖騰，但該圖騰使用攻擊或法術後自身會散裂成較小的分身，而各自造成更少圖騰傷害。散裂出的每個圖騰仍可再度散裂，直到達到上限。無法輔助由召喚物施放的技能。同一時間僅能有一根散裂的圖騰。
+description	splinter totem ii	輔助會創造圖騰的技能，使你無法同時擁有多於一根啟動中的圖騰，但該圖騰使用攻擊或法術後自身會散裂成較小的分身，而各自造成更少圖騰傷害。散裂出的每個圖騰仍可再度散裂，直到達到上限。無法輔助由召喚物使用的技能。同一時間僅能有一根散裂的圖騰。
+description	splintering ice	輔助會創造冰晶的技能。被輔助技能所創造的冰晶會在失去生命時觸發對應的寒冰碎片技能。
+description	spreading frost	輔助任何會擊中的技能，使其在將目標冰凍時同時會冰緩附近目標。
+description	staggering palm	衝向一名敵人並對其進行打擊，立即使可暈眩的敵人遭到沉重暈眩。如果你的目標被沉重暈眩，則額外衝刺並打擊至周遭範圍內可暈眩的敵人。以此技能使敵人沉重暈眩會賦予你一個增益效果，使你的細杖攻擊在短時間內也會發射投射物。對額外敵人造成沉重暈眩會延長增益效果的持續時間。
+description	stampede	向前衝鋒劃開地面，每一步都會留下一塊碎裂地面。衝鋒結束後，一次巨大的跳躍重擊會對敵人造成傷害，並使附近所有碎裂地面爆炸，對站在上方的敵人造成傷害。此技能的速度會受到移動速度而不是攻擊速度影響。
+description	starborn onslaught	透過冰凍或冰緩敵人來累積榮耀。當你達到最大榮耀時，你可以向後躍起，將錘像墜落的彗星般全力砸向目標。碰撞會釋放熔岩裂隙，並導致星辰在該區域短暫落下。
+description	static shocks	輔助會擊中的技能。以被輔助的技能擊中一名目標並使其感電或觸電時會觸發靜電震盪，使該目標成為 閃電傷害的來源，向周朝目標持續發射脈衝。
+description	steadfast i	輔助由自身使用的引導技能，使你在引導它們時提高暈眩門檻。
+description	steadfast ii	輔助由自身使用的引導技能，使你在引導它們時提高暈眩門檻及異常狀態門檻。
+description	stoicism i	輔助由自身使用的攻擊技能。被輔助的技能會穩定地獲得更多傷害，直至達到上限。此傷害加成會在你使用閃避翻滾或快行技能時重置。
+description	stoicism ii	輔助由自身使用的攻擊技能。被輔助的技能會穩定地獲得更多傷害，直至達到上限。此傷害加成會在你使用閃避翻滾或快行技能時重置。
+description	stomping ground	輔助快行技能，使用該技能後，你的腳步會使大地崩毀並射出會造成傷害的衝擊波。
+description	stone ward	技能開啟期間，儲存你從承受的擊中中所防止的一部分物理傷害。使用此技能會創造一層堅石護甲，根據儲存的傷害防止量給予守護。
+description	storm caster	駕馭風暴的力量，定期召喚一道追逐敵人的冰冷龍捲風，並使其緩速。
+description	storm lance	投擲一支帶電的長矛，其會插在地面上並週期性釋放閃電電流擊中附近的敵人。若此長矛被其他技能引爆，則會立刻釋放一連串電流並隨即消散。在可能的情況下會消耗一個狂怒球，使其在較短時間內更頻繁地射出電流，並在持續時間結束時自動引爆，於引爆時創造感電地面。
+description	storm wave	以細杖進行橫掃，在你前方的地面上投射出一道長條裂縫狀的閃電。
+description	stormblast bolts	為你的十字弓裝填雷暴彈藥，這些弩箭會落在目標地點周圍，並在被引爆技能擊中或有閃電光束連鎖至其上時發生爆炸。再次使用此技能會重新裝填彈匣。
+description	stormcaller arrow	發射一支箭矢嵌入擊中處，持續短暫時間。時間結束後，閃電彈會擊中箭矢，將其摧毀並對敵人造成傷害，且有極高的機率使其感電。由此閃電彈對任何敵人造成的感電時，感電會擴散至衝擊點附近的所有敵人。
+description	stormchain	輔助投射物技能以及可連鎖的技能。當最初擊中一名感電的目標時，被輔助的技能必定會連鎖，但被輔助的技能本身無法施加感電。無法輔助不會連鎖的技能。
+description	stormfire	輔助任何會擊中目標的技能。受到被輔助的技能感電的目標，在承受點燃造成的火焰傷害時，會承受額外閃電傷害。
+description	streamlined rounds	輔助十字弓彈藥技能。被輔助的技能攻擊速度及弩箭裝填數量大幅增加，但造成更少傷害且具有更長的裝填時間。
+description	strong hearted	輔助持續增益效果技能，使被輔助的技能啟動期間施加在你身上的感電持續時間縮短。
+description	stun i	輔助任何會擊中目標的技能，使其暈眩累積更快。
+description	stun ii	輔助任何會擊中目標的技能，使其暈眩累積更快。
+description	stunforged	輔助由你自身使用的打擊，使被這些打擊造成沉重暈眩的敵人在受到打擊時賦予鑄於烈火。
+description	styrn's ferocity	輔助會擊中的盾牌技能，使那些擊中壓碎目標，此外當對被壓碎的目標造成任何物理傷害擊中時，同時會破壞護甲。
+description	styrn's mountain	輔助格擋技能，使你使用被輔助技能格擋擊中後，你的其他近戰攻擊在一段時間內造成更多傷害。
+description	subjugation	輔助鬥旗技能，使其範圍內的目標減少元素抗性。
+description	summon infernal hound	啟動以召喚一頭復甦獄炎獵犬，點燃其附近的敵人。可被號令在目標身上引爆。
+description	summon squire	召喚一名復甦盟友來協助你戰鬥。你可以在技能面板中為你的侍從穿戴裝備，且其會使用插槽中的技能。
+description	sunder	重擊地面，造成一波翻騰的裂縫，對你前方一連串區域內的敵人造成傷害。被波浪擊中的敵人中的一些將釋放一道震波，對其他敵人造成傷害。擊中完全破甲的敵人時，會施加破碎護甲，使其承受額外物理傷害增加。
+description	supercharged slam	透過引導蓄力施展沉重揮擊，從地面汲取土石使你的錘變大。放開以重擊地面，對撞擊點周圍區域造成傷害，隨後由餘震在更大範圍造成傷害。此技能有自己的攻擊時間，不受你武器的攻擊速度影響，且無法被調整。
+description	supercritical	輔助任何會擊中敵人的技能，使其暴擊造成更多傷害，但降低暴擊率。
+description	supporting fire	招募會在你後方就定位的砲火召喚物。他們會等待你的號令，隨後朝目標位置發射無數的箭矢。
+description	surprise attack	輔助任何會擊中的技能，使其擊中時致盲滿血的目標。
+description	suspend in time	在施放觸發法術的位置創造一個凝滯於時間中的沙之幻象。若達到沙之幻象的上限，所有幻象皆會完成法術施放並隨之消失。
+description	swift affliction i	輔助任何造成傷害的技能，使其造成更多持續傷害，但縮短其持續時間。
+description	swift affliction ii	輔助任何造成傷害的技能，使其造成更多持續傷害，但縮短其持續時間。
+description	sword slash	使用你的劍進行打擊。在準備姿態下時使用會改為釋放一道劍波、鮮血姿態下會發射一道血浪、沙戮姿態則是一個沙盤。
+description	syzygy	輔助由你自身使用的重擊技能。被輔助的技能擊中點燃和完全破甲的目標時，會被視為粉碎重擊。使用被輔助的技能擊中點燃和完全破甲的目標並造成沉重暈眩時，會對其施加威嚇。
+description	tacati's ire	輔助會擊中的技能。你的盛怒越高，被輔助的技能施加的中毒造成傷害的速度越快。
+description	tame beast	召喚阿茲莫里妖精，在一段時間內吞噬稀有野獸，並阻礙牠們。當你在野獸被妖精吞噬時將其擊敗，牠將會被這顆寶石捕獲，將寶石轉變為允許你將野獸召喚為復甦盟友。
+description	tangmazu's thurible	輔助召喚盟友的技能，使其極大，並根據你自身的閃避和偏斜獲得相應加成。
+description	tasalio's charge	朝一名敵人突進並以長矛刺穿目標。擊中處於冰凍狀態的敵人會消耗該冰凍效果，引發內爆將附近敵人拉向中心，緊接著造成二次冰冷傷害爆炸。此技能無法獲得先祖強化。
+description	tawhoa's tending	輔助會產生圖騰的技能，使這些圖騰擁有更多生命。被輔助的技能產生的圖騰會在死亡時爆炸，依據其生命造成物理傷害。
+description	tear	輔助由自身使用或觸發、且會擊中的近戰攻擊技能。被輔助的技能對流血目標造成最後一擊而觸發擊殺效果時，有機會發生兩次。
+description	tear through reality	衝鋒穿過敵人或目標位置，在移動時造成傷害。可以在準備姿態下使用以在現實中撕開一道裂隙，使混沌火焰湧向附近的敵人，直到裂隙閉合。
+description	tecrod's revenge	輔助創造出持續召喚物的技能，使這些召喚物在承受致命傷害時仍可持續戰鬥，並在一小段時間後死亡。進入此狀態時，被輔助的技能的召喚物獲得噬魂者及瞬間加速。
+description	tectonic ground	輔助重擊技能，使其所產生的餘震必定會產生碎裂地面。
+description	tectonic slams	輔助你親自使用的重擊，使其在重擊後方同時產生餘震，但會降低被輔助的技能的餘震傷害與效果範圍。無法輔助會產生裂縫的技能。
+description	temper weapon	引導以鍛鍊你的主手近戰軍用武器。每次用錘子敲打鐵砧會賦能後續的攻擊，在擊中敵人時造成戰燃。
+description	tempest bell	以其他技能成功打擊敵人時累積連擊。連擊達到最大值時，使用此技能會讓長杖上的鐘巨大化，接著再將其砸落至地面。鐘落地時會對敵人造成傷害，且可以被你的技能擊中，產生一道會造成傷害的震波。對鐘施加元素異常狀態後，會使震波造成對應類型的額外傷害，且能造成擊退的擊中會增加震波的效果範圍。
+description	tempest flurry	施展猛烈的打擊。快速連續施展時，第三次打擊為三段攻擊，第四次則會使出一下最終打擊，並召出強勁的感電打擊。
+description	temporal chains	詛咒一個區域內的所有敵人，緩速其速度，並使其帶有的其他效果更慢消退。
+description	temporal rift	啟動時，被動地留下你最近的過往殘影。施放法術時以返回至最舊的殘影處，將你傳送到該位置並使你的生命、魔力和能量護盾重置為當時的值。在使用時移除所有由迷蹤形態延遲、且即將到來的傷害。
+description	the stars answer	憑藉你強大的魔法力量駕馭群星，令維里西姆彗星從天空中墜落至你周圍。較大的彗星定期墜落，在短暫時間內留下冰冷地面。
+description	thornskin i	輔助持續增益效果技能，使你在被輔助的技能啟動期間造成的荊棘傷害增加。
+description	thornskin ii	輔助持續增益效果技能，使你在被輔助的技能啟動期間造成的荊棘傷害增加。
+description	thrashing vines	促使巨大的藤蔓生長，隨機出現在目標區域內。藤蔓會在猛砸地面後收回，並在可能的情況下攻擊附近的敵人。
+description	thrill of the kill i	輔助由你自身使用且會造成擊中的任何技能。使用被輔助的技能撲殺被感電或觸電的目標時，在短時間內賦予你閃電傷害。
+description	thrill of the kill ii	輔助由你自身使用且會造成擊中的任何技能。使用被輔助的技能撲殺被感電或觸電的目標時，在短時間內賦予你閃電傷害與提高感電機率。
+description	thundergod's wrath	啟動時，當你以近戰攻擊擊中敵人時獲得能量，並在到達最大能量時觸發插槽中的閃電法術。
+description	thunderous impact	以雷霆萬鈞之勢重擊地面，造成不基於你武器傷害的攻擊傷害，並在該範圍留下感電地面
+description	thunderous leap	躍向空中，並把長矛刺入目標地面，釋放一道閃電衝擊波。
+description	thunderstorm	創造一陣閃電風暴，在範圍內引起雷電劈落和滂沱大雨落下。範圍內的敵人會陷入濕透狀態，使其更容易被感電或冰凍。 範圍內的植物會變得過度生長。
+description	time freeze	釋放一道巨大的波動，在持續時間內暫停所有受影響敵人的時間。敵人被暫停時間的次數越多，效果的持續時間越短。
+description	time of need	啟動時，祈求神聖的祝褔，每隔一段治療你並移除你身上的詛咒和元素異常狀態。
+description	time snap	操縱時間以重置其他技能的冷卻時間。
+description	tireless	輔助可以賦能其他技能特定次數的技能。受被輔助的技能賦能的攻擊有機會在使用時不會降低被輔助的技能的賦能值。
+description	tornado	製造一個在持續時間內吸入敵人並造成物理持續傷害的龍捲風。龍捲風若與友方元素地面重疊則會吸取該地面的減益效果，並對龍捲風內的敵人施加該簡益並造成該元素地面種類的對應額外元素傷害。
+description	tornado shot	朝天空發射一支箭矢，在落地處捲起一陣龍捲風，持續造成物理傷害並阻礙身處其中的敵人。射向龍捲風的箭矢、投出長矛和十字弓弩箭會被吸入，使龍捲風朝外射出環狀的複製投射物。複製投射物無法再次被複製，即使是其他的龍捲風。
+description	toxic domain	在你的周圍的地面產生一片劇毒之花。身處其中會增加你的技能消耗、回復生命，並使你的投射物攻擊擊中時觸發劇毒膿包。
+description	toxic growth	朝空中發射劇毒膿包之雨。毒囊在衝擊時造成傷害，接著在一段延遲後引爆。它們可以被施加中毒，使其引爆效果加快和加劇。
+description	trail of caltrops	技能作用期間，當你進行閃避翻滾或使用快行技能時，會在你的身後一路撒下鐵蒺藜。
+description	transience	釋放一道光環，提升你與你存在範圍內友方的技能速度與冷卻時間恢復率。
+description	tremors	輔助由自身使用的重擊技能。被輔助的技能獲得多個造成餘震的獨立機會，但造成更少傷害。
+description	trickster's shard	輔助你所施放的非立即法術。被輔助的法術會觸發破碎仿身，創造一個會在你擁有足夠數量時施放該法術的破碎複製體。
+description	trinity	與所有元素同調，並根據你擊中所造成的最高元素傷害類型來累積火焰、冰冷和閃電親和。你任一類型的親和越高，造成的元素傷害便會強化。
+description	triskelion cascade	消耗符文保護並借助三曲烈焰的力量以賦能你施放的下一個可爆發法術。賦能的法術會以你的位置為中心，並以三曲的形狀同時以6個額外區域為目標爆發。
+description	tul's avalanche	輔助由你自身施放的可爆發法術，在你格擋時封印它們。使用時破除封印，使每個法術迴響。無法輔助具有冷卻時間或已獲得封印的技能。
+description	tul's stillness	輔助會造成傷害型擊中的技能，賦予其額外混沌傷害，並使混沌傷害貢獻至冰凍累積。
+description	tumult	輔助由自身使用且會造成傷害性擊中的技能。被輔助的技能會在使用時消耗狂怒球並強力護甲破壞。
+description	twister	揮動長矛來掀起一道龍捲風。龍捲風會不規則地向前移動，使其中的敵人遭到致盲，並重複擊中他們。如果龍捲風接觸到你其他技能生成的旋風，它會消耗旋風並生成造成更多傷害的額外龍捲風。越過元素地面或消耗元素旋風時，會賦予龍捲風該元素的額外傷害。
+description	uhtred's augury	輔助可升級的技能，若被輔助的技能恰好搭配兩顆其他輔助寶石，則賦予其額外等級。無法輔助無等級的技能。
+description	uhtred's constellation	輔助由自身使用、具有冷卻時間的非即時技能，為其額外賦予兩次冷卻用量，並根據你最近使用過的不同冷卻時間技能數量獲得更多傷害。
+description	uhtred's exodus	輔助擁有等級的技能，若被輔助的技能沒有搭配其他輔助寶石，則賦予其許多額外等級。
+description	uhtred's omen	輔助可升級的技能，若被輔助的技能恰好搭配一顆其他輔助寶石，則賦予其額外等級。無法輔助無等級的技能。
+description	uhtred's rite	輔助具有冷卻時間的技能，使其使用時獲得滿溢聖杯。被輔助的技能在你的生命藥劑效果期間造成更多傷害，並在你的魔力藥劑效果期間獲得更高的魔力消耗效用。
+description	unabating	輔助由自身使用的攻擊技能。使用被輔助的技能時，你會獲得較高的護甲值，而被輔助的技能的攻擊時間越長，調幅的數值就越高。無法輔助引導技能。
+description	unbending	輔助由自身施放的法術技能。使用被輔助的技能時，一定百分比的承受傷害會補償為魔力，而被輔助的技能的施法時間越長，百分比就越高。無法輔助引導技能。
+description	unbound avatar	透過擊中敵人造成元素異常狀態以獲得無縛之怒。無縛之怒達到上限後，將其消耗以進入持續一段時間的無縛狀態，大幅增強你的元素效力。
+description	unbreakable	輔助任何你可使用的技能，使你在使用期間更難被暈眩。
+description	undermine	輔助會擊中的攻擊。以被輔助的技能擊中時會消耗癱瘓，破壞受癱瘓目標一定百分比的護甲值。被輔助的技能本身無法造成癱瘓。
+description	unearth	從你前方的大地升起骨刺，對敵人造成傷害。範圍內的屍體與死亡的復甦召喚物會被扯出並重新組合成存在時間短暫的骨骼構裝體不死族召喚物為你而戰。較大的屍體會產生多個骨骼構裝體。
+description	unerring power	輔助由自身使用的攻擊技能。當被輔助的攻擊受到賦能時，會大幅降低其消耗，並提高命中。
+description	unleash	輔助由你自身施放的可重複法術，使其隨時間獲得封印。施放時會破除封印，每個封印都會使該法術重複。無法輔助具有冷卻時間的技能，或已會獲得封印的技能。
+description	unstable ground	輔助重擊技能。由被輔助的重擊技能所產生的碎裂地面會增加目標承受的傷害。
+description	unsteady tempo	輔助由自身使用的近戰攻擊技能。以被輔助的技能進行攻擊時會依序循環各種效果，循環中的第一次攻擊會對你施加跛行。循環中的第二次和第三次攻擊會分別大幅提高暴擊機率和整體傷害，之後循環會重置。無法輔助引導技能。
+description	untether	在敵人的心臟種下一顆深淵能量種子。對敵人造成足夠傷害或擊殺時會引爆其心臟，在範圍內造成物理傷害。
+description	untouchable	輔助由自身使用的攻擊技能。使用被輔助的技能時，你的閃避值增加，且被輔助的技能的攻擊時間越長，增加幅度越高。無法輔助引導技能。
+description	unyielding	輔助由自身使用的近戰攻擊技能。使用輔助技能時，一定百分比的承受傷害會補償為生命，而被輔助的技能的攻擊時間越長，調幅的百分比就越高。無法輔助引導技能。
+description	upheaval	輔助在地面創造裂縫的近戰攻擊，使其犧牲傷害和攻擊速度來創造一條額外的裂縫。
+description	upwelling i	輔助持續增益效果技能，使你在被輔助的技能啟動期間，於魔力未滿時你的召喚物造成的傷害增加。
+description	upwelling ii	輔助持續增益效果技能，使你在被輔助的技能啟動期間，於魔力未滿時你的召喚物造成的傷害增加。
+description	urgent totems i	輔助會產生圖騰的技能，使這些技能更加快速地放置圖騰。
+description	urgent totems ii	輔助會產生圖騰的技能，使這些技能更加快速地放置圖騰。
+description	urgent totems iii	輔助會產生圖騰的技能，使這些技能更加快速地放置圖騰。被輔助的技能所產生的圖騰會增加攻擊和施法速度。
+description	uruk's smelting	輔助任何技能，加強其施加的護甲破壞效果。以被輔助的技能造成完全護甲破壞時，會永久增加該目標承受的物理傷害，直到上限。
+description	uul-netol's embrace	輔助會造成傷害型擊中的技能，賦予其額外混沌傷害，並使混沌傷害可以護甲破壞。
+description	valako's charge	啟動時，承受的閃電傷害會在你身上累積充能。充能全滿時會花費所有充能以觸發此技能，創造一顆會對周圍敵人施放電弧的連鎖雷彈。
+description	vampirism	輔助由你自身使用的打擊，每幾秒會獲得強大的吸血強化。無法輔助由召喚物使用的技能。
+description	vanguard i	輔助盾牌技能，使你以被輔助的技能暈眩目標時獲得守護。
+description	vanguard ii	輔助盾牌技能，使你以被輔助的技能暈眩目標時獲得守護。
+description	varashta's blessing	輔助任何可以造成傷害的技能，使其根據過去幾秒內所使用的不同號令技能數量造成更多傷害。無法輔助由召喚物使用的技能。
+description	vaulting impact	跳向前方重擊地面，發出一道震波。震波會對受目眩的敵人施加卸防姿態，對這些敵人的任何擊中會造成額外傷害。
+description	verglas	輔助由自身使用且會擊中目標的技能。當你摧毀冰晶時，被輔助的技能會獲得等同於其傷害一定百分比的冰冷傷害。
+description	verisium manifestations	啟動時，以攻擊擊中會消耗符文保護以召喚一個維里西姆顯化，一個會迅速攻擊周遭敵人、無視號令的短暫暫時召喚物。敵人不會主動與這些召喚物交戰，並可穿越它們。
+description	vilenta's propulsion	輔助發射火焰投射物的法術技能，使施法速度的增減同時套用至投射物速度。
+description	vine arrow	朝空中發射一支箭矢，在短時間後落地，對敵人造成傷害，並在著地點生長出一株植物。該植物會生長出藤蔓並纏繞附近的敵人，緩速其移動速度並造成混沌持續傷害。植物可以被施加中毒，使其造成更多傷害。
+description	viper strike	向前衝刺並施展一次充滿毒性的刺擊，使敵人中毒。如果目標距離你較遠，你則會衝刺至目標位置並在刺擊之外額外觸發劇毒炸裂。伏擊目標時會賦能後續數次的近戰攻擊，使其在第一次擊中目標時也會觸發劇毒炸裂。
+description	viper's bite	向前猛衝並使用塗毒利刃刺擊目標。若目標處於中毒狀態，該目標身上所有的普通中毒都會轉化為壞死劇毒，並刷新其持續時間。處於重度中毒狀態的目標將被標記，刺擊這些目標時會引誘巨蛇攻擊牠們，施加更多壞死劇毒。巨蛇在現身時會造成傷害，並在巨顎猛然閉合時再次造成傷害。
+description	viridi's lead	輔助盟友技能。當你使用攻擊造成暴擊時，使該夥伴獲得暴擊率與暴擊傷害加成。
+description	virtuous barrier	啟動時，召喚一道閃耀屏障，隨時間積累每種屬性類型的保護寶石碎片，但每次受到擊中時會失去一個隨機碎片。
+description	vitality i	輔助持續的增益效果技能，使你在該技能啟動期間，可以獲得更多的生命回復。
+description	vitality ii	輔助持續增益效果的技能，使你在該技能啟動期間，可以獲得更多的生命回復。
+description	vivid stampede	呼喚靈鹿之魂，令其向前躍動。每一隻靈鹿在著地時都會釋放傷害性的震波，且任何行進至最大可行近距離的靈鹿都會留下感電地面。
+description	void illusion	啟動期間，每當你翻滾閃避時便會創造一個短暫存在的幽影。以此方式創造的幽影擁有 1 點生命，若被敵人擊中摧毀則會觸發一次爆炸。
+description	volatile dead	消耗一具屍體來創造出一個易爆核心。該核心會追尋敵人並對附近的敵人造成點燃。核心會在持續時間結束時爆炸。
+description	volatile power	輔助由自身使用的技能。使用賦能後的被輔助的技能時，你會獲得易爆。
+description	volatile shades	輔助會創造幽影的技能，使這些幽影在死亡時觸發一陣爆炸。
+description	volatility	輔助由自身使用、且會擊中的技能。被輔助的技能暴擊時會賦予易爆。
+description	volcanic eruption	輔助由自身使用的打擊。被輔助的技能擊中點燃的目標時會觸發火山迸發。
+description	volcanic fissure	重擊地面，製造一道分支的熔岩裂縫，在向外蔓延時造成傷害，並持續存在一段時間。對熔岩裂縫使用不同的重擊會產生擴散的餘震。
+description	volcano	從大地抬升出一座火山，對站立其中的一人造成傷害並噴發一陣熔岩投射物。當火山存在時，重擊它會造成額外的投射物噴發。引導此技能會使其在初次噴發時更加殘暴，但不影響後續的投射物。
+description	volt	輔助由自身使用、且會擊中的投射物攻擊技能。當你移動時，被輔助的技能會獲得電流充能，直至達到上限。使用時，被輔助的技能會消耗充能，獲得額外閃電傷害。
+description	voltaic barrier	消耗符文保護使一組電塔在你面前升起，在電塔之間架起一座雷電之牆，對其中的敵人造成傷害並使其觸電。你發射的投射物在穿透牆體時會被充能，並在擊中敵人時以觸發伏打光束。
+description	voltaic grenade	發射一顆彈跳擲彈，在引信燃燒完畢時釋放出會施加觸電的閃電爆發，使得所有對敵人的閃電擊中在一段時間內貢獻至觸電累積。
+description	voltaic mark	對一個目標施加印記，使其更容易被觸電。當帶有印記的目標觸電時，印記會啟動，賦予一個給予額外閃電傷害的增益效果並消耗該印記。當你持有該增益效果時，標記其他敵人會移除增益效果。
+description	vorana's siege	輔助擊中目標且具有範圍效果的技能，擴大其影響範圍，並使其對孤立目標造成更多擊中傷害。
+description	vruun's aftermath	輔助戰吼，使其摧毀冰晶與寒冰碎片。被輔助的技能若摧毀足夠的冰晶與寒冰碎片，便會賦能額外攻擊次數。
+description	vruun's inevitability	輔助近戰攻擊技能。當你以其他近戰攻擊成功打擊目標時，被輔助的技能獲得連擊。使用被輔助的技能時即消耗其連擊，使用時擁有的連擊數越多，範圍效果就越大。無法輔助已能獲得連擊、或由召喚物使用的技能。
+description	vulnerability	在短暫延遲後，詛咒一片區域內的所有目標，使針對它們的擊中無視一部分的護甲值。
+description	walking calamity	當在巨熊型態時，透過在擁有最大盛怒時獲得更多盛怒來累積榮耀。當你擁有最大榮耀時，向天穹咆哮並使隕石降臨至你的敵人之上。在技能持續時間內，隕石會在你周遭傾瀉而下，且你會獲得火焰傷害和盛怒回復。此技能的效果會在脫離巨熊型態時暫停，但會在持續時間內重回巨熊型態時繼續效果。
+description	war banner	啟動時，攻擊敵人會累積榮耀。當你擁有最大榮耀，你就能放置一面帶有光環的激勵鬥旗，在鬥旗持續期間賦予你和附近的友方攻擊傷害、攻擊速度及命中。
+description	wardbound minions	消耗你所有的符文保護以召喚暫時戰縛施法者。這些召喚物會以附近敵人為目標，施放造成傷害的冰冷法術。
+description	warm blooded	輔助持續增益效果技能，使被輔助的技能啟動期間施加在你身上的冰凍持續時間縮短。
+description	warmth	釋放一個光環，賦予你和存在範圍內的友方傷害補償為生命和魔力。
+description	wasting hex	輔助詛咒技能。被輔助的技能會在每個受其詛咒的目標身上觸發敗亡苦痛，施加一個造成傷害的減益效果。
+description	wave of frost	向後翻並朝你前方釋放一道冰凍波，將可冰凍的敵人立即冰凍。
+description	weaver's trap	一次投擲所有插槽中的陷阱，並消耗其冷卻時間。在啟動時立即觸發的陷阱，會依照其鑲嵌的順序從左至右依序觸發。若某個鑲嵌的技能沒有可用的冷卻次數，或此技能投擲的陷阱數量多於鑲嵌的技能數量，則會依序投擲下一個陷阱。
+description	werewolf pack	啟用以召喚一群狼人盟友。狼人死亡時會引發爆炸，造成冰冷傷害。狼人可以受到月光賜福增益。
+description	whirling assault	向前旋轉打擊，揮掃周圍的敵人。
+description	whirling blades	向前旋轉並朝周圍以螺旋軌跡投擲出一排飛刀，對擊中的目標造成穿刺。多把飛刀可擊中同一名目標。處於伏擊狀態時，會根據消耗的黑暗量投擲額外飛刀。
+description	whirling slash	施展環形斬並在你周圍引起一陣旋風，緩速和致盲效果範圍內的敵人。離開區域會使風暴消散，造成傷害和擊退。
+description	whirlwind lance	以足夠的力道投擲一把長矛，在其落地處掀起一道旋風，使其效果範圍內的敵人緩速和致盲。進入旋風會使其瓦解，造成傷害和擊退。在可能的情況下會消耗一個狂怒球，創造出比平常最大疊層數還要多一層的旋風。
+description	whispers of the damned	低語一段詛咒，使所有聆聽者承受共同的命運。對其中一個連結目標造成的混沌傷害，會使其他所有連結目標失去等同於部分該混沌傷害的生命。此外，亦會賦能你後續的攻擊，以造成額外混沌傷害。此效果不會打破潛行。
+description	wild protector	召喚熊之魂靈盟友爪擊敵人。熊之魂靈會躍向敵人並癱瘓他們，透過其重擊偷取生命，且週期性的怒吼以威嚇敵人。召喚熊之魂靈不視作占用盟友上限。
+description	wildfire	輔助任何會擊中目標的技能，在短暫延遲後將其造成的點燃擴散至附近的目標。
+description	wildshards i	輔助投射物法術。被輔助的法術有機率以環形發射更多額外的投射物。
+description	wildshards ii	輔助投射物法術。被輔助的法術有機率以環形發射更多額外的投射物。
+description	wildwood's gifts	你已被阿茲莫里魂靈選中，提供你引導並指引你看見周遭的遠古之綻。
+description	wind blades	輔助透過刀刃武器造成、且會擊中的近戰攻擊，使他們擊中時施加疾風刀刃。
+description	wind blast	揮擊時產生一道強風，打擊範圍內的敵人，依據與敵人之間的距離使其目眩並擊退。
+description	wind dancer	啟動時，週期性地賦予多層增益效果，每層增益效果使你獲得更多閃避值。在此增益效果期間遭敵人擊中時會消耗所有層數以觸發疾風之力，對周圍敵人造成傷害並將其擊退。
+description	wind serpent's fury	消耗所有狂怒球，執行一次會擊退敵人的巨型長矛突刺。每消耗一個狂怒球，長矛經過會產生一隻勁風蝮蛇。每隻蝮蛇會對敵人造成傷害並擊退他們。
+description	wind wave	輔助任何由你自身使用的技能，若你在使用期間遭擊暈，會觸發一陣擊退目標的暴風。
+description	window of opportunity i	輔助在完美時機釋放將擁有特殊效果的引導技能，使其在完美時機釋放時造成更多傷害，但縮短完美時機的空檔。
+description	window of opportunity ii	輔助在完美時機釋放將擁有特殊效果的引導技能，使其在完美時機釋放時造成更多傷害，但縮短完美時機的空檔。
+description	wing blast	變形成 飛龍型態並煽動雙翼向後移動，發射強大的氣流擊退敵人。可沉重暈眩的敵人會被暈眩並發出一道衝擊波，並且有機率給予你一顆暴擊球.。此技能可以在其他技能施放期間使用來中斷它們。
+description	wither	引導衰弱的咒術，讓範圍內的敵人受到凋零。
+description	withering presence	啟動時，產生一個光環，週期性使你存在範圍內的敵人凋零。
+description	withering touch	輔助任何會擊中的技能，使其有一定機率在擊中時為目標施加凋零。
+description	wolf pack	啟動以召喚一群惡狼盟友。
+description	worldcutter	引導以力量包覆你的劍刃，釋放時將天地一分為二。在血腥或沙戮姿態下使用此技能，會製造鮮血地面或一道具傷害性的風牆。每層階段都會增加打擊的範圍與傷害。此技能擁有獨立的攻擊時間。
+description	xibaqua's rending	輔助由你自身使用、且會躍至空中的技能，使你著地時觸發燃炎回收。
+description	xoph's pyre	輔助會造成傷害型擊中的技能，賦予其額外混沌傷害，並使混沌傷害貢獻至點燃。
+description	zarokh's refrain	輔助由你自身施放的可爆發法術。被輔助的法術會迴響三次，但被輔助的技能會增加一小段冷卻時間。無法輔助已有冷卻時間的技能。
+description	zarokh's revolt	輔助由你自身施放的可重複法術，使其隨時間獲得封印，並給予其適中的冷卻時間。施放時會破除封印，每個封印都會使該法術重複。無法輔助已具有冷卻時間或會獲得封印的技能。
+description	zenith i	輔助法術技能。你的魔力高於最大魔力的 90% 時使用，被輔助的技能會造成更多傷害。無法輔助由召喚物使用的技能。
+description	zenith ii	輔助法術技能。 使用時若你的魔力高於最大魔力的 90%，被輔助的技能會造成更多傷害。無法輔助由召喚物使用的技能。
+description	zerphi's infamy	輔助自身使用的攻擊和戰吼。被輔助的技能獲得榮耀消耗需求，且在你消耗生命施放技能時累積榮耀。被輔助的技能造成更多傷害，且顯著 的提升範圍效果。
+gem	abiding hex	永久咒術
+gem	abundant remnants i	豐沛痕跡 I
+gem	abundant remnants ii	豐沛痕跡 II
+gem	abyssal pact	深淵冥約
+gem	accelerated growth	飛速生長
+gem	acrimony	毒辣
+gem	acute affliction	迅疾苦痛
+gem	adhesive grenades i	黏性擲彈 I
+gem	adhesive grenades ii	黏性擲彈 II
+gem	adhesive grenades iii	黏性擲彈 III
+gem	admixture	混合劑
+gem	advancing storm	推進風暴
+gem	aftershock i	餘震 I
+gem	aftershock ii	餘震 II
+gem	aftershock iii	餘震 III
+gem	ahn's citadel	漢恩的城塞
+gem	ahuana's aid	阿呼阿娜的援助
+gem	ailith's chimes	艾里絲的管鐘
+gem	alchemist's boon	煉金師恩惠
+gem	align fate	命運同調
+gem	alignment i	聯合 I
+gem	alignment ii	聯合 II
+gem	alignment iii	聯合 III
+gem	amanamu's tithe	阿姆那姆的稅賦
+gem	ambrosia i	仙饌蜜酒 I
+gem	ambrosia ii	仙饌蜜酒 II
+gem	ammo conservation i	彈藥保存 I
+gem	ammo conservation ii	彈藥保存 II
+gem	amplification	放大增幅
+gem	ancestral advantage	先祖優勢
+gem	ancestral aid	先祖援助
+gem	ancestral call i	先祖怒嚎 I
+gem	ancestral call ii	先祖怒嚎 II
+gem	ancestral crescendo	先祖漸強
+gem	ancestral cry	先祖戰吼
+gem	ancestral inferno	先祖煉獄
+gem	ancestral warrior totem	先祖戰士圖騰
+gem	anchor drop	錨落
+gem	animus exchange	意志轉換
+gem	animus splinters	意志斷片
+gem	apocalypse	壞滅災變
+gem	arakaali's lust	艾爾卡莉之慾
+gem	arbiter's ignition	仲裁者的燃灼
+gem	arbiter's reach	仲裁者的延伸
+gem	arc	電弧
+gem	arcane parry	祕法招架
+gem	arcane surge	秘能波動
+gem	archmage	大法師
+gem	archon of chayula	夏烏拉統治者
+gem	arctic armour	極地裝甲
+gem	arctic cyclone	極地冰旋
+gem	arctic howl	極地狂嚎
+gem	arctic tomb	極寒墓守
+gem	arjun's medal	亞瓊的獎章
+gem	armour break	護甲破壞
+gem	armour break ii	護甲破壞 II
+gem	armour break iii	護甲破壞 III
+gem	armour breaker	護甲碎擊
+gem	armour demolisher i	護甲破壞者 I
+gem	armour demolisher ii	護甲破壞者 II
+gem	armour explosion	護甲爆破
+gem	armour implosion	護甲內爆
+gem	arms length	伸手可及
+gem	artillery ballista	火砲砲塔
+gem	assassin's mark	刺客印記
+gem	astral projection	星空投影
+gem	atalui's bloodletting	阿特路伊的出血
+gem	atmospheric mana	魔能氣場
+gem	attrition	損耗
+gem	atziri's allure	阿茲里的魅惑
+gem	atziri's communion	阿茲里的共融
+gem	atziri's impatience	阿茲里的不耐
+gem	auto reload	自動裝填
+gem	avowed inexorable critical	宣誓無情暴擊
+gem	axe slash	斧鉞斬
+gem	azmerian swarms	阿茲莫里群落
+gem	azmerian wolf	阿茲莫里巨狼
+gem	ball lightning	天雷之珠
+gem	ballistics	彈道學
+gem	barbs i	倒刺 I
+gem	barbs ii	倒刺 II
+gem	barbs iii	倒刺 III
+gem	barrage	彈幕
+gem	barrier invocation	屏障祈願
+gem	bastion of light	光輝壁壘
+gem	battershout	猛擊吶喊
+gem	batwing brume	蝠翼薄霧
+gem	beetle swarm	甲蟲潮群
+gem	beguiling shades	迷惑幽影
+gem	behead i	斬首 I
+gem	behead ii	斬首 II
+gem	berserk	狂戰
+gem	bhatair's vengeance	瓦特爾的復仇
+gem	bidding i	出價 I
+gem	bidding ii	出價 II
+gem	bind spectre	束縛幽魂
+gem	biting frost i	刺骨冰霜 I
+gem	biting frost ii	刺骨冰霜 II
+gem	bitter dead	苦澀衰亡
+gem	black powder blitz	火藥疾行
+gem	blade conduit	雷刃聚導
+gem	blade eruption	破土刀刃
+gem	blade of night	夜刃
+gem	blade plunge	裂地刃落
+gem	blade vortex	飛刃風暴
+gem	blasphemy	瀆神
+gem	blazing critical	燃焰暴擊
+gem	blazing glare	怒炎之視
+gem	blazing vortex	燃焰漩渦
+gem	bleed i	流血 I
+gem	bleed ii	流血 II
+gem	bleed iii	流血 III
+gem	bleed iv	流血 IV
+gem	bleeding concoction	流血混合物
+gem	blessing of lunaris	月影祝福
+gem	blinding potency	致盲強度
+gem	blindside	偷襲
+gem	blink	閃現
+gem	blood boil	鮮血沸騰
+gem	blood hunt	鮮血狩獵
+gem	blood rage	鮮血狂怒
+gem	blood reave	鮮血掠奪
+gem	blood reservoir	蓄血儲備
+gem	blood sacrifice	鮮血獻祭
+gem	bloodhound's mark	鮮血獵犬印記
+gem	bloodied blade	浴血之刃
+gem	bloodlust	嗜血
+gem	bloodmoon crystals	血月結晶
+gem	bloodstalker	嗜血潛獵
+gem	bloodthirst	渴血
+gem	bone blast	骨之爆破
+gem	bone cage	骨牢
+gem	bone offering	骸骨奉獻
+gem	bone shrapnel	骨片爆炸
+gem	boneshatter	碎骨
+gem	bonespear field	骨矛陣
+gem	bonestorm	骸骨風暴
+gem	boundless energy i	無盡能量 I
+gem	boundless energy ii	無盡能量 II
+gem	bounty	懸賞
+gem	bounty ii	懸賞 II
+gem	bow shot	弓箭射擊
+gem	brambleslam	荊棘猛擊
+gem	branching fissures i	分岔裂縫 I
+gem	branching fissures ii	分岔裂縫 II
+gem	breachlord's amalgam	裂痕領主的融合
+gem	breachlord's rift	裂痕領主的裂隙
+gem	break endurance	打破忍耐
+gem	break posture	破壞姿態
+gem	breaking pin	碎釘破身
+gem	briarpatch	荊棘叢
+gem	brink i	邊緣 I
+gem	brink ii	邊緣 II
+gem	brittle armour	易碎鎧甲
+gem	brutality i	野性殘暴 I
+gem	brutality ii	野性殘暴 II
+gem	brutus' brain	布魯特斯的腦
+gem	bunkerbuster	掩體爆彈
+gem	burgeon i	萌發 I
+gem	burgeon ii	萌發 II
+gem	buried blade	埋藏之刃
+gem	burning effigy	燃燒密偶
+gem	burst nova	新星迸裂
+gem	bursting fen toad	爆發沼地蟾蜍
+gem	bursting plague	爆裂瘟疫
+gem	cackling companions	奸笑鬣狗群
+gem	cadence	終止
+gem	calculated traps	精心設陷
+gem	called shots	預告射擊
+gem	caltrops	蒺藜
+gem	candlemaker's incinerate	製燭者的焚炎
+gem	cannibalism i	食人 I
+gem	cannibalism ii	食人 II
+gem	cast on block	格擋時施放
+gem	cast on charm use	使用護符時施放
+gem	cast on critical	暴擊時施放
+gem	cast on dodge	閃避時施放
+gem	cast on elemental ailment	元素異常狀態時施放
+gem	cast on minion death	召喚物死亡時施放
+gem	catalysing elements	催化元素
+gem	catha's brilliance	凱莎的輝煌
+gem	chain i	連鎖 I
+gem	chain ii	連鎖 II
+gem	chain iii	連鎖 III
+gem	chain reaction	連鎖反應
+gem	chaos attunement	混沌同調
+gem	chaos bolt	混沌弩箭
+gem	chaos mastery	混沌專精
+gem	chaotic freeze	混沌冰凍
+gem	chaotic surge	混沌波動
+gem	charge inhibitor	能量抑制
+gem	charge profusion i	充能滿盈 I
+gem	charge profusion ii	充能滿盈 II
+gem	charge regulation	充能調節
+gem	charged mark	蓄電印記
+gem	charged shots i	充能射擊 I
+gem	charged shots ii	充能射擊 II
+gem	charged staff	充能長杖
+gem	charm bounty	護符恩惠
+gem	chayula's grasp	夏烏拉之握
+gem	cirel's cultivation	西瑞爾的耕植
+gem	clarity i	清晰 I
+gem	clarity ii	清晰 II
+gem	clash	交鋒
+gem	claw stab	利爪刺擊
+gem	cleaving stance	斬切姿態
+gem	cloak of darkness	黑暗斗篷
+gem	close combat i	近身戰 I
+gem	close combat ii	近身戰 II
+gem	cloud of vipers	毒蛇之霧
+gem	cluster grenade	集束擲彈
+gem	cluster trap	集束陷阱
+gem	cobra lash	毒蛇鞭笞
+gem	coiling bolts	寂纏彈
+gem	cold attunement	冰冷同調
+gem	cold exposure	冰冷曝曬
+gem	cold inhibitor	冰冷抑制
+gem	cold mastery	冰冷專精
+gem	combat frenzy	戰鬥狂怒
+gem	combo finisher i	連擊終結 I
+gem	combo finisher ii	連擊終結 II
+gem	combustion	燃燒
+gem	comet	彗星
+gem	commandment	誡命
+gem	commiserate	憐憫
+gem	compound fracture	破裂累積
+gem	compressed duration i	縮短持續時間 I
+gem	compressed duration ii	縮短持續時間 II
+gem	conceal	隱藏
+gem	concentrated area	集中範圍
+gem	concoct i	調製 I
+gem	concoct ii	調製 II
+gem	concussive runes	震盪符文
+gem	concussive spells	震盪法術
+gem	concussive trap	震盪陷阱
+gem	conductive runes	傳導符文
+gem	conduit	導雷
+gem	consecrate	奉獻
+gem	considered casting	細思施法
+gem	contagion	瘟疫
+gem	contingency plan	應急計畫
+gem	controlled destruction	精準破壞
+gem	controlled hazard	危險抑制
+gem	convalescence	恢復期
+gem	cool headed	冷靜
+gem	cooldown recovery i	冷卻時間恢復 I
+gem	cooldown recovery ii	冷卻時間恢復 II
+gem	corpse conservation	屍體保存
+gem	corrupting cry i	汙染戰吼 I
+gem	corrupting cry ii	汙染戰吼 II
+gem	coursing current	雷鳴湍流
+gem	crackling barrier	電流屏障
+gem	crackling palm	閃光掌
+gem	crater	隕石坑
+gem	crazed minions	發狂召喚物
+gem	creeping chill	寒冰蔓延
+gem	crescendo i	逐漸增強 I
+gem	crescendo ii	逐漸增強 II
+gem	cross slash	縱橫劈斬
+gem	crossbow shot	十字弓射擊
+gem	crushing earth	破碎大地
+gem	crushing fear	死懼碎擊
+gem	crystalline shards	結晶碎片
+gem	cull the weak	撲殺弱者
+gem	culling strike i	撲殺 I
+gem	culling strike ii	撲殺 II
+gem	culmination i	頂點 I
+gem	culmination ii	頂點 II
+gem	cursed ground	詛咒地面
+gem	curtain call	終章謝幕
+gem	cyclone	旋風斬
+gem	dagger stab	匕首刺擊
+gem	dancing mirages	舞砂影
+gem	danse macabre	骷髏之舞
+gem	daresso's passion	德瑞索的熱情
+gem	dark effigy	黑暗雕像
+gem	dark pact	暗夜血契
+gem	dark torture	咒言
+gem	dart traps	飛鏢陷阱
+gem	dauntless	無畏
+gem	daze	目眩
+gem	dazing cry	目眩戰吼
+gem	dazzle	目眩
+gem	deadly herald	致命先驅
+gem	deadly poison i	致命毒藥 I
+gem	deadly poison ii	致命毒藥 II
+gem	deadly resolve	致死決意
+gem	deatheater	噬亡者
+gem	deathmarch	死亡行進
+gem	decay	衰敗
+gem	decaying hex	腐朽咒術
+gem	decompose	分解
+gem	deep cuts i	深度切割 I
+gem	deep cuts ii	深度切割 II
+gem	deep freeze	深度冰凍
+gem	defensive stance	防禦姿態
+gem	defiance banner	反抗之旗
+gem	defy i	違抗 I
+gem	defy ii	違抗 II
+gem	delayed gratification	延遲滿足感
+gem	delayed reaction	延遲反應
+gem	deliberation	審慎
+gem	demon form	惡魔變身
+gem	demon magus	惡魔瑪格思
+gem	derange	精神錯亂
+gem	despair	絕望
+gem	desperation	絕望
+gem	detonate	引爆
+gem	detonate dead	屍體爆破
+gem	detonate living	活體引爆
+gem	detonating arrow	爆破箭矢
+gem	devastate	蹂躪
+gem	devour	吞噬
+gem	dialla's desire	達拉的渴望
+gem	direstrike i	極惡打擊 I
+gem	direstrike ii	極惡打擊 II
+gem	discipline	紀律
+gem	disengage	脫離戰鬥
+gem	dismember i	肢解 I
+gem	dismember ii	肢解 II
+gem	doedre's undoing	德瑞的毀滅
+gem	dominate	支配
+gem	dominus' grasp	神主的掌握
+gem	double barrel i	雙管 I
+gem	double barrel ii	雙管 II
+gem	double barrel iii	雙管 III
+gem	drain ailments	汲取異常狀態
+gem	dread banner	恐懼之旗
+gem	dreamer's path	幻夢者之徑
+gem	durability i	耐久 I
+gem	durability ii	耐久 II
+gem	earthquake	震地
+gem	earthrend	裂地斬
+gem	earthshatter	碎地重擊
+gem	echoing cry	迴響戰吼
+gem	echoing strikes	迴響打擊
+gem	eclipse	日蝕
+gem	efficiency i	效率 I
+gem	efficiency ii	效率 II
+gem	einhar's beastrite	埃哈的野獸儀式
+gem	electrocute	電刑
+gem	electrocuting arrow	電極箭矢
+gem	electrocution trap	觸電陷阱
+gem	electromagnetism	磁化電極
+gem	elemental armament i	元素武裝 I
+gem	elemental armament ii	元素武裝 II
+gem	elemental army	元素軍隊
+gem	elemental confluence	元素匯流
+gem	elemental conflux	元素匯流
+gem	elemental discharge	元素解放
+gem	elemental expression	元素表現
+gem	elemental focus	元素專注
+gem	elemental invocation	元素祈願
+gem	elemental penetration	元素穿透
+gem	elemental storm	元素風暴
+gem	elemental sundering	元素崩裂
+gem	elemental surge	元素波動
+gem	elemental weakness	元素要害
+gem	ember fusillade	餘燼齊射
+gem	embitter	激怒
+gem	emergency reload	緊急裝填
+gem	empower medallion	強化聖徽
+gem	encase in jade	包覆於翠玉中
+gem	encroaching ground	進逼地面
+gem	enduring impact i	堅忍衝擊 I
+gem	enduring impact ii	堅忍衝擊 II
+gem	enduring legacy	傳承堅決
+gem	energy barrier	能量屏障
+gem	energy capacitor	儲能
+gem	energy retention	能量保留
+gem	enervating nova	超能新星
+gem	enfeeble	衰弱
+gem	engage	無畏突刺
+gem	enraged warcry i	激怒戰吼 I
+gem	enraged warcry ii	激怒戰吼 II
+gem	entangle	纏繞
+gem	eonyr's thunder	伊歐涅的雷霆
+gem	eroding sands	腐蝕沙塵
+gem	escalating poison	遞增之毒
+gem	escalating totems	劇化圖騰
+gem	escape shot	逃脫之矢
+gem	esh's prowess	艾許的威能
+gem	esh's radiance	艾許的光芒
+gem	essence drain	靈魂吸取
+gem	essence harvest	精髓收割
+gem	eternal flame i	永恆烈焰 I
+gem	eternal flame ii	永恆烈焰 II
+gem	eternal march	永恆行軍
+gem	eternal mark	永恆印記
+gem	eternal rage	無盡怒火
+gem	eternal screams	永恆尖嘯
+gem	ethereal knives	虛空匕首
+gem	eviscerate	剔骨
+gem	excise	切除
+gem	excision	割除
+gem	excoriate	痛斥
+gem	execrate	咒怨
+gem	execute i	處刑 I
+gem	execute ii	處刑 II
+gem	execute iii	處刑 III
+gem	expand	擴展
+gem	expanse	廣闊區域
+gem	exploit weakness	攻其之弱
+gem	explosive concoction	爆裂物
+gem	explosive grenade	爆炸擲彈
+gem	explosive retreat	炸裂撤離
+gem	explosive shot	爆炸箭矢
+gem	explosive spear	爆炸長矛
+gem	explosive transmutation	爆炸轉化
+gem	exposing cry	暴露戰吼
+gem	exsanguinate	抽血
+gem	extraction	提取
+gem	eye of winter	凜冬之眼
+gem	falling thunder	崩雷鳴
+gem	fan the flames i	灼炎扇舞 I
+gem	fan the flames ii	灼炎扇舞II
+gem	fangs of agnar	艾格納之牙
+gem	fangs of frost	刺骨寒冰
+gem	feast of flesh	血肉盛宴
+gem	feasting blade	狂宴之刃
+gem	feeding frenzy i	豢養狂熱 I
+gem	feeding frenzy ii	豢養狂熱 II
+gem	feral invocation	野性祈求
+gem	ferocious roar	兇猛怒吼
+gem	ferocity	狂暴
+gem	fiery death	火熱死寂
+gem	find weakness	弱點感知
+gem	fire attunement	火焰同調
+gem	fire exposure	火焰曝曬
+gem	fire inhibitor	火焰抑制
+gem	fire mastery	火焰專精
+gem	fire penetration ii	火焰穿透 II
+gem	fire spell on hit	擊中時火焰法術
+gem	fire trap	火焰陷阱
+gem	fireball	火球
+gem	firebolt	火彈
+gem	firestorm	烈炎風暴
+gem	first blood	浴血鬥士
+gem	fist of kalguur	卡爾葛之拳
+gem	fist of war i	拳霸 I
+gem	fist of war ii	拳霸 II
+gem	fist of war iii	拳霸 III
+gem	flail strike	鏈錘打擊
+gem	flame breath	火焰吐息
+gem	flame pillar	火炎之柱
+gem	flame wall	烈焰之牆
+gem	flameblast	烈焰爆破
+gem	flamewalker	火焰行者
+gem	flash grenade	閃光擲彈
+gem	flicker strike	閃現打擊
+gem	flow	流動
+gem	fluke	僥倖
+gem	focused curse	專注詛咒
+gem	font of anger	憤怒之泉
+gem	font of blood	鮮血器皿
+gem	font of mana	魔力器皿
+gem	font of rage	盛怒器皿
+gem	forge hammer	鍛造之錘
+gem	fork	分裂
+gem	fortifying cry	堅韌之吼
+gem	fortress i	堡壘 I
+gem	fortress ii	堡壘 II
+gem	fragments of the past	往昔碎片
+gem	frantic rapid attacks	驟雨狂襲
+gem	freeze	冰凍
+gem	freezing mark	冰凍印記
+gem	freezing salvo	凍結齊射
+gem	freezing shards	冰凍裂片
+gem	freezing trap	急凍陷阱
+gem	frenzied riposte	狂亂反擊
+gem	frenzied slicing	狂怒切割
+gem	fresh clip	全新彈匣
+gem	from the icy brink	死凍邊緣
+gem	frost bomb	寒霜爆
+gem	frost nexus	冰霜匯聚
+gem	frost wall	冰牆
+gem	frostbolt	寒冰彈
+gem	frostfire	霜火
+gem	frostflame	冰炎
+gem	frostflame nova	霜火新星
+gem	frozen locus	寒冰軌跡
+gem	frozen spite	凍結怨恨
+gem	frozen vortex	凍結漩渦
+gem	fulminating concoction	烈性混合物
+gem	fulmination	劇烈爆發
+gem	fungal terrain	真菌領域
+gem	furious slam	狂暴重擊
+gem	fury of the mountain	山嶺之怒
+gem	future-past	未來昔日
+gem	galvanic field	電光領域
+gem	galvanising blades i	雷導利刃 I
+gem	galvanising blades ii	雷導利刃 II
+gem	gambleshot	博弈射擊
+gem	garukhan's resolve	卡洛翰的決心
+gem	gas arrow	毒氣箭矢
+gem	gas grenade	毒氣擲彈
+gem	gathering storm	風暴凝聚
+gem	gemini surge	雙靈波動
+gem	geyser	寒澈噴泉
+gem	ghost dance	鬼魂之舞
+gem	glacial bolt	冰川弩箭
+gem	glacial cascade	冰川之刺
+gem	glacial lance	冰川之槍
+gem	glacier	冰河
+gem	gladiator's prowess	角鬥士之威
+gem	glorious carnage	榮耀屠戮
+gem	gorge	峽谷
+gem	gouge	挖鑿
+gem	greatwolf's bane	巨狼之災
+gem	grim bargain	幽冥血契
+gem	grim feast	冷酷之宴
+gem	grim pillars	恐怖之柱
+gem	grounding rod	接地棒
+gem	growing storm	成長風暴
+gem	guatelitzi's ablation	瓜特利斯的消融
+gem	guillotine	斷頭台
+gem	haemocrystals	血晶
+gem	haemorrhage	弒血連斬
+gem	hailstorm rounds	冰雹彈藥
+gem	hammer of the gods	眾神之錘
+gem	hand of chayula	夏烏拉之手
+gem	harbinger of madness	神諭之狂
+gem	hardy totems i	堅韌圖騰 I
+gem	hardy totems ii	堅韌圖騰 II
+gem	harmonic remnants i	和諧痕跡 I
+gem	harmonic remnants ii	和諧痕跡 II
+gem	hayoxi's fulmination	荷霖蔡的轟鳴
+gem	healing runes	治癒符文
+gem	heart of ice	冰雪之心
+gem	heavy projectiles i	沉重投射物 I
+gem	heavy projectiles ii	沉重投射物 II
+gem	heavy swing	沉重揮擊
+gem	heft	分量
+gem	heightened accuracy i	強化命中 I
+gem	heightened accuracy ii	強化命中 II
+gem	heightened charges	能量球增強
+gem	heightened curse	增強詛咒
+gem	helbrym's hide	海爾賓姆的躲藏
+gem	her declaration	她的宣告
+gem	herald of ash	灰燼之捷
+gem	herald of blood	鮮血之捷
+gem	herald of chayula	夏烏拉之捷
+gem	herald of ice	冰霜之捷
+gem	herald of plague	瘟疫之捷
+gem	herald of the royal queen	女皇之捷
+gem	herald of thunder	閃電之捷
+gem	herbalism i	藥草學 I
+gem	herbalism ii	藥草學 II
+gem	hex bloom	咒術綻放
+gem	hexblast	咒術枯萎
+gem	high velocity rounds	高速彈藥
+gem	hinder	阻礙
+gem	hit and run	打帶跑
+gem	hoarfrost	白霜
+gem	hobble	跛行
+gem	hollow focus	空無專注
+gem	hollow form	空無型態
+gem	hollow resonance	空無共鳴
+gem	hollow shell	空無披甲
+gem	holy descent	神聖降臨
+gem	holyflame link	連結：聖焰
+gem	honourbound blade	榮耀之劍
+gem	hourglass	沙漏
+gem	hulking minions	巨大召喚物
+gem	hyrri's draw	西里的牽引
+gem	ice bite i	霜咬 I
+gem	ice bite ii	霜咬 II
+gem	ice nova	冰霜新星
+gem	ice shot	冰霜射擊
+gem	ice strike	霜星連擊
+gem	ice-tipped arrows	冰鏃箭矢
+gem	icestorm	冰風暴
+gem	icicle	冰柱
+gem	idle hands	兩手空空
+gem	ignite i	點燃 I
+gem	ignite ii	點燃 II
+gem	ignite iii	點燃 III
+gem	imminent doom	緊迫厄運
+gem	immolate	犧牲
+gem	impact shockwave	衝擊震波
+gem	impale	穿刺
+gem	impaling blade i	穿刺利刃 I
+gem	impaling blade ii	穿刺利刃 II
+gem	impaling blade iii	穿刺利刃 III
+gem	impending doom	末日厄運
+gem	impurity	不淨
+gem	incinerate	燒毀
+gem	incision	切割
+gem	inevitable agony	命定苦痛
+gem	inexorable critical	無情暴擊
+gem	infernal cry	煉獄戰吼
+gem	infernal empowerment	煉獄強化
+gem	infernal legion i	煉獄軍團 I
+gem	infernal legion ii	煉獄軍團 II
+gem	infernal legion iii	煉獄軍團 III
+gem	infernal step	煉獄步伐
+gem	inferno	煉獄
+gem	infusion	注入
+gem	infusion inhibitor	灌注抑制
+gem	inner rage	壓抑怒火
+gem	innervate	亢奮
+gem	innocence's ambition	善的雄心
+gem	intense agony	劇烈苦痛
+gem	intimidate	威嚇
+gem	into the breach	遁入裂痕
+gem	into the shadows	步入陰影
+gem	invocation	祈願
+gem	iron ward	鋼鐵守護
+gem	ixchel's torment	薩雷許的折磨
+gem	jagged edge	裂碎刺刃
+gem	jagged ground	碎裂地面
+gem	kalisa's crescendo	卡莉莎的漸強
+gem	kaom's madness	岡姆的癲狂
+gem	keeper of the flame	黯焰看守者
+gem	kelari's deception	克拉里的欺瞞
+gem	kelari's judgement	克拉里的審判
+gem	kelari's malediction	克拉里的惡言
+gem	kelari, the tainted sands	黯染飛砂．克拉里
+gem	khatal's rejuvenation	卡塔爾的恢復
+gem	killing palm	摧命之掌
+gem	knockback	擊退
+gem	kulemak's dominion	骷髏馬克的支配
+gem	kurgal's leash	柯戈的繩索
+gem	last gasp	臨終恐息
+gem	lasting ground	持續性地面
+gem	lasting shock	持續感電
+gem	leap slam	躍擊
+gem	leverage	槓桿
+gem	leylines	地脈
+gem	liberator's chariot	解放者戰車
+gem	life bounty	生命恩惠
+gem	life drain	生命吸取
+gem	life leech i	生命偷取 I
+gem	life leech ii	生命偷取 II
+gem	life leech iii	生命偷取 III
+gem	life remnants	生命痕跡
+gem	lifetap	活栓
+gem	lightning arrow	閃電箭矢
+gem	lightning attunement	閃電同調
+gem	lightning bolt	雷彈
+gem	lightning conduit	導雷
+gem	lightning exposure	閃電曝曬
+gem	lightning inhibitor	閃電抑制
+gem	lightning mastery	閃電專精
+gem	lightning rod	雷霆之杖
+gem	lightning spear	閃電長矛
+gem	lightning warp	閃電傳送
+gem	lingering illusion	殘留幻象
+gem	living bomb	活體炸彈
+gem	living lightning i	活體閃電 I
+gem	living lightning ii	活體閃電 II
+gem	lockdown	封鎖
+gem	long fuse i	長引線 I
+gem	long fuse ii	長引線 II
+gem	longshot i	遠程射擊 I
+gem	longshot ii	遠程射擊 II
+gem	loyalty	忠誠
+gem	lunar assault	月光突襲
+gem	lunar blessing	月光賜福
+gem	lunar bombardment	月影轟擊
+gem	lundara's gale	倫達之風
+gem	mace strike	錘之打擊
+gem	magma barrier	熔岩屏障
+gem	magnetic remnants	磁性痕跡
+gem	magnetic salvo	電磁齊射
+gem	magnified area i	增幅光環 I
+gem	magnified area ii	增幅光環 II
+gem	maim	癱瘓
+gem	malady	疾病
+gem	malice	絕滅恨惡
+gem	maligaro's extraction	馬雷葛蘿的抽取
+gem	malignant growth	惡性生長
+gem	mana bounty	魔力恩惠
+gem	mana burst	魔力迸發
+gem	mana drain	魔力吸取
+gem	mana flare	魔力閃焰
+gem	mana leech	魔力偷取
+gem	mana remnants	魔力痕跡
+gem	mana tempest	魔力暴風
+gem	manifest weapon	幻化武器
+gem	mantra of destruction	毀滅神咒
+gem	mark for death i	死亡標記 I
+gem	mark for death ii	死亡標記 II
+gem	mark of siphoning i	汲取印記 I
+gem	mark of siphoning ii	汲取印記 II
+gem	master's will	主人之令
+gem	maul	爪擊
+gem	measured ammo conservation	記量彈藥保存
+gem	meat shield i	肉盾 I
+gem	meat shield ii	肉盾 II
+gem	meditate	冥想
+gem	medved's felling	梅德偉的殞落
+gem	meginord's pride	梅吉諾德的驕傲
+gem	midnight zenith	午夜天頂
+gem	minion instability	復仇之靈
+gem	minion mastery	召喚物專精
+gem	minion pact i	召喚物契約 I
+gem	minion pact ii	召喚物契約 II
+gem	minion splash i	召喚物擴散I
+gem	minion splash ii	召喚物擴散II
+gem	mirage deadeye	幻影銳眼
+gem	mirror of refraction	鏡面折射
+gem	mist raven	迷霧渡鴉
+gem	mobility	機動性
+gem	molten blast	熔火爆破
+gem	molten crash	熔岩破滅
+gem	molten forge	炎火熔爐
+gem	molten shower	熔火噴濺
+gem	moment of vulnerability	可趁之刻
+gem	momentum	氣勢
+gem	morgana's tempest	魔甘娜的風暴
+gem	mortar cannon	迫擊砲
+gem	multishot i	多重射擊 I
+gem	multishot ii	多重射擊 II
+gem	multitrap	多重陷阱
+gem	murderous intent	殺人意圖
+gem	muster	召集
+gem	mysticism i	秘術 I
+gem	mysticism ii	秘術 II
+gem	mórrigan's insight	莫里根的洞察
+gem	navira's fracturing	納維拉的封凍
+gem	navira's oasis	納維拉的綠洲
+gem	navira's well	納維拉的水井
+gem	navira, the last mirage	最終幻象．納維拉
+gem	neural overload	神經超載
+gem	ngamahu's fire	拿瑪乎之火
+gem	nightmare	夢魘
+gem	nimble reload	靈活裝填
+gem	nova projectiles	新星投射物
+gem	null trap	空無陷阱
+gem	oaksworn flame	橡木炎道
+gem	oil barrage	黏油轟擊
+gem	oil grenade	燃油擲彈
+gem	oisín's oath	歐辛的誓言
+gem	olroth's conviction	奧爾羅斯的信念
+gem	olroth's hubris	奧爾羅斯的傲慢
+gem	open wound	開放性傷口
+gem	open wound ii	開放性傷口 II
+gem	opening move	先聲奪人
+gem	orb of storms	風暴漩渦
+gem	outmaneuver	出奇制勝
+gem	overabundance i	過剩 I
+gem	overabundance ii	過剩 II
+gem	overabundance iii	過剩 III
+gem	overamplification	超載增幅
+gem	overchannel	過度引導
+gem	overextend	過分擴張
+gem	overpowering fury	壓倒性狂怒
+gem	overreach	無遠弗屆
+gem	overwhelming presence	壓倒性的存在
+gem	pain offering	劇痛獻祭
+gem	paquate's pact	帕科特的協議
+gem	parry	招架
+gem	payload	承載
+gem	perfect draw	完美拔刀
+gem	perfect squall	完美颮風
+gem	perfect strike	完美打擊
+gem	perfected endurance	絕對堅毅
+gem	perfection	完美
+gem	perforate	裂地刺穿
+gem	perpetual charge	永恆充能
+gem	persistent ground i	持續地面 I
+gem	persistent ground ii	持續地面 II
+gem	persistent ground iii	持續地面 III
+gem	pervasive profanity	全境瀆神
+gem	pestilent volley	染疫齊射
+gem	phantasmal arrow	幻影箭矢
+gem	phasing	相位
+gem	physical mastery	物理專精
+gem	pierce i	穿透 I
+gem	pierce ii	穿透 II
+gem	pierce iii	穿透 III
+gem	pin	釘身
+gem	pin ii	釘身 II
+gem	pin iii	釘身 III
+gem	pinnacle of power	力量巔峰
+gem	pinned	釘身
+gem	pinpoint critical	精確暴擊
+gem	plague bearer	病疫之難
+gem	planned fuse	計妥引線
+gem	plasma blast	電漿強擊矢
+gem	poison i	中毒 I
+gem	poison ii	中毒 II
+gem	poison iii	中毒 III
+gem	poison spores	劇毒孢子
+gem	poison trap	劇毒陷阱
+gem	poisonburst arrow	毒爆箭矢
+gem	potent exposure	強力曝曬
+gem	potential	潛力
+gem	pounce	猛撲
+gem	power leylines	注能靈脈
+gem	power siphon	力量抽取
+gem	powered by verisium	維里西姆強化
+gem	practical magic	實用魔法
+gem	practical magic ii	實用魔法 II
+gem	practiced combo	熟練連擊
+gem	precision i	精準 I
+gem	precision ii	精準 II
+gem	premeditation	預謀
+gem	primal bounty	原始賞金
+gem	primal strikes	原始打擊
+gem	profane ritual	瀆神祭祀
+gem	profanity	瀆神
+gem	projected mirage	幻影投射
+gem	projectile acceleration	投射物加速
+gem	prolonged duration i	延長持續時間 I
+gem	prolonged duration ii	延長持續時間 II
+gem	prolonged duration iii	延長持續時間 III
+gem	prolonged electrocution	觸電延長
+gem	prototype seventeen	十七號原型機
+gem	punch	正拳
+gem	punch through	貫穿打擊
+gem	puppet master i	魁儡大師 I
+gem	puppet master ii	魁儡大師 II
+gem	pure brutality	純粹殘暴
+gem	purity of fire	火焰淨化
+gem	purity of ice	冰霜淨化
+gem	purity of lightning	閃電淨化
+gem	pursuit i	追擊 I
+gem	pursuit ii	追擊 II
+gem	pursuit iii	追擊 III
+gem	pyromantic pact	火占誓約
+gem	quarterstaff strike	細杖打擊
+gem	queen's procession	女王進軍
+gem	quench	淬火
+gem	quill burst	驟羽爆發
+gem	radiance	輝耀
+gem	rage i	盛怒 I
+gem	rage ii	盛怒 II
+gem	rage iii	盛怒 III
+gem	rageforged i	盛怒鍛造 I
+gem	rageforged ii	盛怒鍛造 II
+gem	raging cry	憤怒戰吼
+gem	raging spirits	憤怒狂靈
+gem	rain of arrows	箭雨
+gem	rain of blades	刀刃之雨
+gem	rain of steel	鋼鐵暴雨
+gem	raise husk	喚醒軀殼
+gem	raise shield	舉盾
+gem	raise zombie	殭屍復甦
+gem	rake	陰爪
+gem	rakiata's flow	萊基亞塔的流動
+gem	rally	集結
+gem	rampage	暴怒
+gem	rapid assault	極速進攻
+gem	rapid attacks i	疾速攻擊 I
+gem	rapid attacks ii	疾速攻擊 II
+gem	rapid casting i	疾速施法 I
+gem	rapid casting ii	疾速施法 II
+gem	rapid clip	迅敏彈匣
+gem	rapid shot	疾射
+gem	ratha's assault	菈妲的強襲
+gem	ravenous swarm	貪婪蟲群
+gem	reap	收割
+gem	reaper's invocation	收割者的祈願
+gem	rearm i	重新佈署 I
+gem	rearm ii	重新佈署 II
+gem	reflection	倒影
+gem	refraction i	折射 I
+gem	refraction ii	折射 II
+gem	refutation	駁斥
+gem	reinforced totems i	強化圖騰 I
+gem	reinforced totems ii	強化圖騰 II
+gem	release toxins	毒素釋放
+gem	relentless rage	無盡怒火
+gem	relentless stun	無情暈眩
+gem	remnant potency	痕跡強度
+gem	remnant potency iii	痕跡強度 II
+gem	remnant resonance	痕跡迴響
+gem	remnants of kalguur	卡爾葛之痕
+gem	rend	撕扯
+gem	rending apex	撕裂頂點
+gem	rending dash	風切突刺
+gem	reprieve	緩行
+gem	repulsion	排斥
+gem	requiem	安魂曲
+gem	resilient shades i	頑強幽影 I
+gem	resonating shield	共鳴之盾
+gem	retaliate i	報復 I
+gem	retaliate ii	報復 II
+gem	retreat i	撤退 I
+gem	retreat ii	撤退 II
+gem	retreat iii	撤退 III
+gem	reverberate	回響
+gem	rhoa mount	恐喙鳥坐騎
+gem	ricochet i	彈射 I
+gem	ricochet ii	彈射 II
+gem	ricochet iii	彈射 III
+gem	righteous descent	神翼懲降
+gem	rigwald's ferocity	瑞佛的狂暴
+gem	rime	霧淞
+gem	rip	撕毀
+gem	rising tempest	崛起風暴
+gem	rite of restoration	新生之儀
+gem	ritual sacrifice	儀式獻祭
+gem	ritualistic curse	儀式詛咒
+gem	rolling magma	熔岩翻騰
+gem	rolling slam	翻騰重擊
+gem	runeforged blades	符煉刀刃
+gem	runic extraction	符文提取
+gem	runic infusion	符文灌注
+gem	runic reprieve	符文喘息
+gem	runic tempering	符文冶鍊
+gem	rusted spikes	銹蝕尖刺
+gem	ruthless	殘暴
+gem	ruzhan's fury	魯兹安的怒火
+gem	ruzhan's gambit	魯兹安的豪賭
+gem	ruzhan's reckoning	魯兹安的清算
+gem	ruzhan, the blazing sword	赤炎利劍．魯兹安
+gem	sacrifice	獻祭
+gem	sacrificial lamb i	獻祭羔羊 I
+gem	sacrificial lamb ii	獻祭羔羊 II
+gem	sacrificial offering	犧牲奉獻
+gem	salvo	齊射
+gem	sand and death	沙與死
+gem	sand blink	沙影之瞬
+gem	sand scour	沙塵斬
+gem	sandblast	沙暴衝擊
+gem	sandstorm	沙塵暴
+gem	sanguine revelry	腥紅狂歡
+gem	savage fury	殘猛狂怒
+gem	scapegoat	替死鬼
+gem	scavenged plating	拾荒者護板
+gem	scouring flame	淨化烈焰
+gem	searing flame i	燒灼烈焰 I
+gem	searing flame ii	燒灼烈焰 II
+gem	searing flame iii	燒灼烈焰 III
+gem	second wind i	恢復 I
+gem	second wind ii	恢復 II
+gem	second wind iii	恢復 III
+gem	see red	赤紅目光
+gem	seismic cry	裂地戰吼
+gem	seismic upheaval	地層動盪
+gem	self sacrifice	自我獻祭
+gem	selfless remnants	無私痕跡
+gem	seraph's heart	神使之心
+gem	sevira's devotion	瑟薇拉的虔誠
+gem	sevira's malice	瑟薇拉的怨恨
+gem	shadow assault	潛影突襲
+gem	shadow extraction	潛影撤離
+gem	shadow illusion	暗影幻象
+gem	shadowstep	潛影步伐
+gem	shard of winter	凜冬裂片
+gem	shard scavenger	碎片清除者
+gem	sharpened blades	利刃打磨
+gem	shattering concoction	粉碎混合物
+gem	shattering palm	粉碎之掌
+gem	shattering parry	碎裂招架
+gem	shattering spite	憎惡碎綻
+gem	shield charge	重盾衝鋒
+gem	shield wall	盾牆
+gem	shifting rapid casting	變形疾速施法
+gem	shock	感電
+gem	shock and awe	雷霆震懾
+gem	shock conduction i	感電傳導 I
+gem	shock conduction ii	感電傳導II
+gem	shock siphon	電擊虹吸
+gem	shockchain arrow	電鍊箭矢
+gem	shocking leap	震擊之躍
+gem	shockwave totem	震波圖騰
+gem	short fuse i	易怒 I
+gem	short fuse ii	易怒 II
+gem	shrapnel trap	破片陷阱
+gem	shred	裂碎
+gem	shroud	暗影斗篷
+gem	siege ballista	攻城炮台
+gem	siege cascade	圍城爆發
+gem	siege of sands	群沙狂襲
+gem	sigil of power	咒符之力
+gem	silas' hunger	賽拉斯的饑渴
+gem	sin's lament	罪的哀嘆
+gem	sione's temper	西奧妮的鍛鍊
+gem	siphon elements	虹吸元素
+gem	siphoning strike	虹吸打擊
+gem	siren's scales	海妖之鱗
+gem	sitting duck	活靶
+gem	skeletal arsonist	骷髏縱火者
+gem	skeletal brute	骷髏巨獸
+gem	skeletal cleric	骷髏牧師
+gem	skeletal frost mage	骷髏霜寒法師
+gem	skeletal reaver	骷髏掠奪者
+gem	skeletal sniper	骷髏狙擊手
+gem	skeletal storm mage	骷髏風暴法師
+gem	skeletal warrior	骷髏戰士
+gem	skewer	無情刺穿
+gem	skitterbots	探測機獸
+gem	skittering stone i	飛掠之石 I
+gem	skittering stone ii	飛掠之石 II
+gem	skyfall	天墜
+gem	slicing winds	風切居合
+gem	slow potency	緩速強度
+gem	snap	迸裂
+gem	snipe	狙擊
+gem	sniper's mark	狙擊者印記
+gem	soaring midnight	午夜飛掠
+gem	solar orb	日耀球
+gem	solerai's spite	索拉萊的憎恨
+gem	sorcery ward	巫術護盾
+gem	soul drain	魂魄吸取
+gem	soul extraction	靈魂抽取
+gem	soul offering	靈魂獻祭
+gem	soulbreaker	破魂者
+gem	soulrend	靈體撕裂
+gem	spar	打擊練習
+gem	spark	電球
+gem	spear of solaris	日耀長矛
+gem	spear stab	長矛刺擊
+gem	spear throw	長矛投擲
+gem	spearfield	長矛之錐
+gem	spectral staggershot	靈體錯射
+gem	spectral twinshot	靈體雙射
+gem	spectral volley	靈體齊射
+gem	spell cascade	秘能爆發
+gem	spell echo	法術迴響
+gem	spell totem	法術圖騰
+gem	spellslinger	法術回音
+gem	spiral volley	螺旋之弦
+gem	spiralling conspiracy	邪鴉旋纏
+gem	spirit of ngamahu	拿馬乎之魂
+gem	spirit vessel	靈魂容器
+gem	spirits of solerai	索拉萊之魂
+gem	splinter totem i	殘片圖騰 I
+gem	splinter totem ii	殘片圖騰 II
+gem	splintering ice	散碎冰晶
+gem	spreading frost	擴散寒冰
+gem	staggering palm	撼敵之掌
+gem	stampede	踐踏
+gem	starborn onslaught	星裔猛襲
+gem	static shocks	靜電震盪
+gem	steadfast i	穩若泰山 I
+gem	steadfast ii	穩若泰山 II
+gem	stoicism i	堅忍 I
+gem	stoicism ii	堅忍 II
+gem	stomping ground	重踏地面
+gem	stone ward	堅石守護
+gem	storm caster	風暴施法
+gem	storm lance	風暴之槍
+gem	storm wave	風暴浪湧
+gem	stormblast bolts	雷暴彈藥
+gem	stormcaller arrow	風暴呼喚箭矢
+gem	stormchain	風暴之鏈
+gem	stormfire	烈風暴
+gem	streamlined rounds	子彈如流
+gem	strong hearted	不屈之心
+gem	stun i	暈眩 I
+gem	stun ii	暈眩 II
+gem	stunforged	暈眩斷造
+gem	styrn's ferocity	斯塔恩的暴行
+gem	styrn's mountain	斯塔恩的山巔
+gem	subjugation	征服
+gem	summon infernal hound	召喚獄炎獵犬
+gem	summon squire	召喚侍從
+gem	sunder	大地震擊
+gem	supercharged slam	超載重擊
+gem	supercritical	超暴擊
+gem	supporting fire	支援火力
+gem	surprise attack	奇襲
+gem	suspend in time	時禁凝滯
+gem	swift affliction i	極速苦痛 I
+gem	swift affliction ii	極速苦痛 II
+gem	sword slash	劍刃斬
+gem	syzygy	朔望
+gem	tacati's ire	特卡蒂的憤怒
+gem	tame beast	馴獸
+gem	tangmazu's thurible	湯馬祖的提爐
+gem	tasalio's charge	塔薩里奧的衝鋒
+gem	tawhoa's tending	塔赫亞的照顧
+gem	tear	撕裂
+gem	tear through reality	撕裂現實
+gem	tecrod's revenge	特克羅德的復仇
+gem	tectonic ground	震構地面
+gem	tectonic slams	震波猛擊
+gem	temper weapon	鍛鍊武器
+gem	tempest bell	風暴之鐘
+gem	tempest flurry	暴風亂舞
+gem	temporal chains	時空鎖鏈
+gem	temporal rift	時空裂隙
+gem	the stars answer	群星回應
+gem	thornskin i	荊棘之皮 I
+gem	thornskin ii	荊棘之皮 II
+gem	thrashing vines	藤蔓痛打
+gem	thrill of the kill i	殺戮渴望 I
+gem	thrill of the kill ii	殺戮渴望II
+gem	thundergod's wrath	雷神之怒
+gem	thunderous impact	雷霆衝擊
+gem	thunderous leap	雷霆跳躍
+gem	thunderstorm	閃電風暴
+gem	time freeze	時間凍結
+gem	time of need	緊急時刻
+gem	time snap	時間短縮
+gem	tireless	孜孜不倦
+gem	tornado	龍捲風
+gem	tornado shot	龍捲射擊
+gem	toxic domain	毒素領域
+gem	toxic growth	毒素植栽
+gem	trail of caltrops	蒺藜之徑
+gem	transience	瞬息
+gem	tremors	威震
+gem	trickster's shard	欺詐者的碎片
+gem	trinity	三相
+gem	triskelion cascade	三曲爆發
+gem	tul's avalanche	托沃的雪崩
+gem	tul's stillness	托沃的寧靜
+gem	tumult	紛亂
+gem	twister	旋風
+gem	uhtred's augury	烏特雷的占卜術
+gem	uhtred's constellation	烏特雷的星座
+gem	uhtred's exodus	烏特雷的出走
+gem	uhtred's omen	烏特雷的徵兆
+gem	uhtred's rite	烏特雷的儀式
+gem	unabating	勢頭不減
+gem	unbending	永不屈服
+gem	unbound avatar	無縛化身
+gem	unbreakable	堅不可破
+gem	undermine	破壞
+gem	unearth	屍術矢
+gem	unerring power	精準力量
+gem	unleash	釋放
+gem	unstable ground	不穩定地面
+gem	unsteady tempo	不穩節奏
+gem	untether	解脫
+gem	untouchable	無法觸碰
+gem	unyielding	屹立不搖
+gem	upheaval	動盪
+gem	upwelling i	湧升流 I
+gem	upwelling ii	湧升流 II
+gem	urgent totems i	應急圖騰 I
+gem	urgent totems ii	應急圖騰 II
+gem	urgent totems iii	應急圖騰 III
+gem	uruk's smelting	厄羅克的鍛鍊
+gem	uul-netol's embrace	烏爾尼多的擁抱
+gem	valako's charge	瓦拉庫的衝鋒
+gem	vampirism	吸血主義
+gem	vanguard i	無懼先鋒 I
+gem	vanguard ii	無懼先鋒 II
+gem	varashta's blessing	瓦拉什塔的祝福
+gem	vaulting impact	跳躍衝擊
+gem	verglas	冰淞
+gem	verisium manifestations	維里西姆顯化
+gem	vilenta's propulsion	范尼達的奮進
+gem	vine arrow	藤蔓箭矢
+gem	viper strike	毒蛇打擊
+gem	viper's bite	毒蛇噬咬
+gem	viridi's lead	維里迪的指引
+gem	virtuous barrier	高尚禦盾
+gem	vitality i	活力 I
+gem	vitality ii	活力 II
+gem	vivid stampede	靈現奔竄
+gem	void illusion	虛空幻象
+gem	volatile dead	致命之息
+gem	volatile power	不穩定的力量
+gem	volatile shades	幽影爆炸
+gem	volatility	易爆
+gem	volcanic eruption	火山迸發
+gem	volcanic fissure	炎火脈動
+gem	volcano	火山
+gem	volt	電壓
+gem	voltaic barrier	伏打電盾
+gem	voltaic grenade	電流擲彈
+gem	voltaic mark	電流印記
+gem	vorana's siege	沃拉娜的圍攻
+gem	vruun's aftermath	弗倫的餘波
+gem	vruun's inevitability	弗倫的必然
+gem	vulnerability	脆弱
+gem	walking calamity	行走災厄
+gem	war banner	戰爭之旗
+gem	wardbound minions	戰縛召喚物
+gem	warm blooded	滿腔熱血
+gem	warmth	溫暖
+gem	wasting hex	敗亡咒術
+gem	wave of frost	寒冰波
+gem	weaver's trap	編織者陷阱
+gem	werewolf pack	狼人群
+gem	whirling assault	迴旋擊
+gem	whirling blades	迴旋之刃
+gem	whirling slash	迴旋斬
+gem	whirlwind lance	旋風之槍
+gem	whispers of the damned	詛亡低語
+gem	wild protector	荒野守護
+gem	wildfire	燐火
+gem	wildshards i	野性碎片 I
+gem	wildshards ii	野性碎片 II
+gem	wildwood's gifts	荒林禮贈
+gem	wind blades	疾風刀刃
+gem	wind blast	破風爆裂
+gem	wind dancer	風魔舞者
+gem	wind serpent's fury	勁風蝮蛇之怒
+gem	wind wave	疾風之波
+gem	window of opportunity i	機會之窗 I
+gem	window of opportunity ii	機會之窗 II
+gem	wing blast	翅翼猛襲
+gem	wither	死亡凋零
+gem	withering presence	凋零光環
+gem	withering touch	凋零之觸
+gem	wolf pack	召喚惡狼
+gem	worldcutter	滅世天切
+gem	xibaqua's rending	賽巴昆的撕裂
+gem	xoph's pyre	索伏的燃焰
+gem	zarokh's refrain	澤洛克的克制
+gem	zarokh's revolt	澤洛克的反叛
+gem	zenith i	極盛 I
+gem	zenith ii	極盛 II
+gem	zerphi's infamy	澤佛伊的惡名
+tag	ammunition	彈藥
+tag	aoe	範圍效果
+tag	attack	攻擊
+tag	aura	光環
+tag	banner	鬥旗
+tag	bear	熊
+tag	blocking	格擋
+tag	bone	骨
+tag	bow	弓
+tag	buff	增益效果
+tag	chaining	連鎖
+tag	channelling	引導
+tag	chaos	混沌
+tag	cold	冰冷
+tag	command	號令
+tag	companion	盟友
+tag	conditional	條件
+tag	curse	詛咒
+tag	detonator	引爆器
+tag	duration	持續時間
+tag	fire	火焰
+tag	fragment	碎片
+tag	grenade	擲彈
+tag	hazard	危險
+tag	herald	捷光環
+tag	invocation	祈願
+tag	lightning	閃電
+tag	lineage	族裔
+tag	mark	印記
+tag	melee	近戰
+tag	merging	融合
+tag	meta	主要
+tag	minion	召喚物
+tag	nova	新星
+tag	orb	球體
+tag	pack	巢群
+tag	payoff	遣散
+tag	persistent	持續
+tag	physical	物理
+tag	plant	植物
+tag	projectile	投射物
+tag	remnant	痕跡
+tag	repeatable	可重複
+tag	shapeshift	變形
+tag	slam	重擊
+tag	spell	法術
+tag	staged	獲得疊層
+tag	storm	風暴
+tag	strike	打擊
+tag	support	輔助
+tag	sustained	持續性
+tag	sword	劍
+tag	totem	圖騰
+tag	trap	陷阱
+tag	travel	快行
+tag	trigger	觸發
+tag	undead	不死族
+tag	warcry	戰吼
+tag	werewolf	狼人
+tag	wind	疾風
+tag	wyvern	龍

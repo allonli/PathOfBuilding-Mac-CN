@@ -1,0 +1,143 @@
+# maximum Stage	层数上限 {1}
+# maximum stages	层数上限为 {1}
+# metre to explosion radius	爆炸半径 {1} 米
+# metre to Melee Strike Range	近战打击范围 {1} 米
+# metre to wave radius	波动半径 {1} 米
+# metres to Chilling radius	冰缓半径 {1} 米
+# metres to dash width	冲刺宽度 {1} 米
+# metres to eruption radius	喷发半径 {1} 米
+# metres to explosion radius	爆炸半径 {1} 米
+# metres to explosion radius when lodged in a Poisoned target	插入中毒目标时，爆炸半径 {1} 米
+# metres to gouge width	爪痕宽度 {1} 米
+# metres to impact radius	冲击半径 {1} 米
+# metres to maximum Projectile Block distance	投射物格挡距离上限 {1} 米
+# metres to maximum non-Projectile Block distance	非投射物格挡距离上限 {1} 米
+# metres to Minion Aura radius	召唤生物光环半径 {1} 米
+# metres to Pulse radius	脉冲半径 {1} 米
+# metres to swarm Attack radius	虫群攻击半径 {1} 米
+# metres to Toxic Bloom radius	剧毒花群半径 {1} 米
+# metres to vine length	藤蔓长度 {1} 米
+# second to Debuff duration	减益持续时间 {1} 秒
+# second to Disk Duration	沙盘持续时间 {1} 秒
+# second to Spike duration	尖刺持续时间 {1} 秒
+# seconds to Buff duration	增益持续时间 {1} 秒
+# seconds to delay on gaining a Frenzy Charge	获得狂怒球的间隔时间 {1} 秒
+# seconds to Disk Duration	沙盘持续时间 {1} 秒
+# seconds to Engulfed in Darkness duration	被黑暗吞噬的持续时间 {1} 秒
+# seconds to Guard duration	防卫持续时间 {1} 秒
+# seconds to link duration	连接持续时间 {1} 秒
+# seconds to Scavenged Plating duration	装甲回收持续时间 {1} 秒
+# seconds to Tornado duration	龙卷风持续时间 {1} 秒
+# seconds to Wisp duration	鬼灵持续时间 {1} 秒
+#% chance to gain an additional Charge	有 {1}% 的几率额外获得一个能量球
+#% chance to not remove Charges on use	使用时有 {1}% 的几率不移除能量球
+#% increased Damage if you've consumed a Frenzy Charge Recently	若近期消耗过狂怒球，伤害提高 {1}%
+#% increased Energy gained	获得的能量提高 {1}%
+#% Increased Recovery from Life Flasks while a Supported Skill is active	被辅助技能生效期间，生命药剂的回复量提高 {1}%
+#% increased Warcry duration per Endurance Charge consumed	每消耗一个耐力球，战吼持续时间提高 {1}%
+#% more area of effect per stage lost	每失去一层，效果范围总增 {1}%
+#% more Damage per Power Charge Consumed	每消耗一个暴击球，伤害总增 {1}%
+#% more damage per stage lost	每失去一层，伤害总增 {1}%
+#% more Evasion Rating per stage	每层使闪避值总增 {1}%
+#% more Knockback Distance	击退距离总增 {1}%
+#% more Knockback distance per stage lost	每失去一层，击退距离总增 {1}%
+#% of Blood Loss Consumed is Leeched as Life	将消耗的失血量的 {1}% 偷取为生命
+#% of Blood Loss on enemies Leeched as Life on Killing Blow	造成致命一击时，将敌人失血量的 {1}% 偷取为生命
+#% of maximum Life recovered on kill while a Supported Skill is active	被辅助技能生效期间，击败敌人时回复生命上限的 {1}%
+Benefits from consuming Charges have #% chance to be doubled	消耗能量球获得的效果有 {1}% 的几率翻倍
+Blood Harvest duration is # second	鲜血收割持续 {1} 秒
+Blood Harvest duration is # seconds	鲜血收割持续 {1} 秒
+Blood Wave	鲜血浪涌
+Buff duration # seconds	增益持续时间 {1} 秒
+Buff duration is # second	增益持续 {1} 秒
+Buff grants # metres to Dodge Roll distance	增益使翻滚躲避距离 {1} 米
+Buff grants # to maximum Rage	增益使怒火上限 {1}
+Buff grants #% increased damage per Charge	增益使每个能量球提供 {1}% 的伤害提高
+Can only use Melee Attacks, Warcries and Marks	只能使用近战攻击、战吼和印记
+Can only use Non-Talisman Melee Martial Weapons	只能使用魔符以外的近战战斗武器
+Cannot Break Armour	无法粉碎护甲
+Cannot use Skills granted by Equipment	无法使用装备赋予的技能
+Causes a Shockwave when Attacking from Ready Stance	从就绪姿态发动攻击时产生震波
+Consumes one of each Charge every # seconds	每 {1} 秒消耗每种能量球各一个
+Consumes Parried on Hit to grant # Frenzy Charges	击中时消耗被招架状态，获得 {1} 个狂怒球
+Converts #% of Physical damage to Lightning damage	将 {1}% 的物理伤害转化为闪电伤害
+Deal #% increased Attack Damage while on Low Life while a Supported Skill is active	被辅助技能生效期间，低生命时攻击伤害提高 {1}%
+Deal #% increased Thorns Damage while a Supported Skill is active	被辅助技能生效期间，荆棘伤害提高 {1}%
+Disk duration is # seconds	沙盘持续 {1} 秒
+Disk gains #% more duration per # metre radius of Sand Disks created during effect, up to #% more	生效期间创造的沙盘半径每累计 {2} 米，该沙盘的持续时间总增 {1}%，最多总增 {3}%
+Disk Hits every # seconds	沙盘每 {1} 秒击中一次
+Disk radius is # metre	沙盘半径为 {1} 米
+Disk radius is # metres	沙盘半径为 {1} 米
+Disks gain up to #% more area of effect over their base duration	沙盘的效果范围在基础持续时间内逐渐扩大，最多总增 {1}%
+Disks Hit every # seconds	沙盘每 {1} 秒击中一次
+Explosion	爆炸
+Explosion and Shocked Ground radius are # metres	爆炸和感电地面的半径均为 {1} 米
+Explosion radius is # metres	爆炸半径为 {1} 米
+Fiery Explosion	火焰爆炸
+Fully Breaking Armour with Supported Skills causes affected targets to permanently take #% increased Physical Damage, up to #%	被辅助技能完全粉碎目标护甲时，使目标受到的物理伤害永久提高 {1}%，最多提高 {2}%
+Gain #% of Damage as Lightning Damage for # seconds on Shocking or Electrocuting targets with Supported Skills	被辅助技能使目标感电或触电时，获得等同于伤害 {1}% 的额外闪电伤害，持续 {2} 秒
+Gain a stage every # seconds	每 {1} 秒获得一层
+Gain Blood Tithe instead of recovering life from Leech	生命偷取改为积累鲜血供奉，不再回复生命
+Gains # Energy when you Block	你格挡时获得 {1} 点能量
+Gale Force	飓风之力
+Grants #% increased Rage effect	使怒火效果提高 {1}%
+Has # maximum Energy per # seconds of base cast time of Socketed Spells	已镶嵌法术的基础施法时间每有 {2} 秒，能量上限增加 {1} 点
+Hits from Sand Disks created by Supported Skills Break # Armour	被辅助技能产生的沙盘击中时粉碎 {1} 点护甲
+Increases and Reductions to Squire's maximum Life instead apply to Toughness	侍从生命上限的提高和降低改为作用于韧性
+Inflicts Bleeding	造成流血
+Leech #% of Physical Attack Damage from Supported Skills as Life	将被辅助技能物理攻击伤害的 {1}% 偷取为生命
+Life Leeched by Supported Skills is not removed at full Life	生命全满时，被辅助技能的生命偷取效果不会移除
+Lose # Blood Tithe when able to gain Blood Harvest	可以获得鲜血收割时，失去 {1} 点鲜血供奉
+Lose #% of maximum Life per Rage per second while not losing Rage	怒火未流失时，每点怒火使你每秒失去生命上限的 {1}%
+Lose all stages when Hit by an Enemy to Trigger Gale Force	被敌人击中时失去所有层数，触发飓风之力
+Pinned inflicted by Supported Skills also causes Hits against enemies to Break # Armour	击中被辅助技能定身的敌人时，还会粉碎 {1} 点护甲
+Regenerate #% of maximum Life per second while a Supported Skill is active	被辅助技能生效期间，每秒再生生命上限的 {1}%
+Requires # Glory to use	使用需要 {1} 点荣耀
+Sand Disk	沙盘
+Shield Bash always Light Stuns	盾牌猛击必定造成轻度晕眩
+Shield Bash can't be Evaded	盾牌猛击无法被闪避
+Shield Bash causes #% more Heavy Stun buildup	盾牌猛击造成的重度晕眩积蓄总增 {1}%
+Shield Bash Dazes if holding a Tower Shield	持塔盾时，盾牌猛击使敌人恍惚
+Shield Bash deals # to # Physical Damage per # Armour on Shield	盾牌每有 {3} 点护甲，盾牌猛击造成 {1} 至 {2} 点物理伤害
+Shocked Ground duration is # seconds	感电地面持续 {1} 秒
+Shockwave	震波
+Shockwave radius is # metres	震波半径为 {1} 米
+Skills have #% chance to not remove Frenzy Charges but still count as consuming them	技能有 {1}% 的几率不移除狂怒球，但仍视为已消耗
+Squire deals #% more Damage for each different Skill they have used in the past # seconds	侍从在过去 {2} 秒内每使用过一种不同的技能，造成的伤害总增 {1}%
+Squire has # to all Attributes	侍从的所有属性均为 {1}
+Squire has # to each Attribute per Socketed Gem which requires that Attribute, doubled for Single-Attribute Gems	每颗已镶嵌的宝石使侍从所需的对应属性 {1}，单属性宝石的效果翻倍
+Squire has #% to all Elemental Resistances	侍从的所有元素抗性 {1}%
+Squire is one level lower than you	侍从的等级比你低一级
+Squire takes #% less Damage	侍从受到的伤害总降 {1}%
+Strikes # time per Frenzy Charge Consumed	每消耗一个狂怒球，打击次数 {1}
+Strikes # times per Frenzy Charge Consumed	每消耗一个狂怒球，打击次数 {1}
+Supported Skills are Ancestrally Boosted once every # seconds	被辅助技能每 {1} 秒获得一次先祖加持
+Supported Skills Break #% more Armour	被辅助技能粉碎的护甲总增 {1}%
+Supported Skills cannot apply Parried	被辅助技能无法施加被招架状态
+Supported Skills Cast at the targeted location instead of around you	被辅助技能改为在目标位置施放，不再环绕自身施放
+Supported Skills Consume Parried Debuff on Hit to grant a Frenzy Charge	被辅助技能击中时消耗被招架减益，获得一个狂怒球
+Supported Skills deal #% less Elemental Damage	被辅助技能的元素伤害总降 {1}%
+Supported Skills deal #% more Attack Damage to enemies within # metre of you, scaling down to no bonus at # metres or further	被辅助技能对 {2} 米内敌人造成的攻击伤害总增 {1}%，该加成随距离递减，达到 {3} 米后不再生效
+Supported Skills deal #% more Damage with Hits against Enemies that are on Low Life	被辅助技能对低生命敌人的击中伤害总增 {1}%
+Supported Skills deal #% more Damage with Hits while you are on Low Life	你处于低生命时，被辅助技能的击中伤害总增 {1}%
+Supported Skills deal #% more Maximum Physical Hit Damage	被辅助技能的击中物理伤害上限总增 {1}%
+Supported Skills deal #% more Physical Damage	被辅助技能的物理伤害总增 {1}%
+Supported Skills deal no Chaos Damage	被辅助技能不造成混沌伤害
+Supported Skills deal no Elemental Damage	被辅助技能不造成元素伤害
+Supported Skills Gain #% of Damage as Extra Physical Damage	被辅助技能获得等同于伤害 {1}% 的额外物理伤害
+Supported Skills gain Glory equal to #% of Life spent on other Skills	被辅助技能获得等同于其他技能生命消耗 {1}% 的荣耀
+Supported Skills grant # Rage on Melee Hit	被辅助技能近战击中时，使你获得 {1} 点怒火
+Supported Skills have #% increased Area of Effect	被辅助技能的效果范围提高 {1}%
+Supported Skills have #% increased Attack Speed	被辅助技能的攻击速度提高 {1}%
+Supported Skills have #% increased Attack speed while you are not at maximum Rage	怒火未满时，被辅助技能的攻击速度提高 {1}%
+Supported Skills have #% less chance to Shock	被辅助技能的感电几率总降 {1}%
+Supported Skills have #% less Cost	被辅助技能的消耗总降 {1}%
+Supported Skills have Mana Costs Converted to Life Costs	被辅助技能的魔力消耗转化为生命消耗
+Supported Skills inflict Exposure for # seconds on Shocking a target	被辅助技能使目标感电时，施加持续 {1} 秒的曝露
+Supported Skills require # Glory to use	使用被辅助技能需要 {1} 点荣耀
+Supported Skills trigger an Explosion when they Fully Break an enemy's Armour	被辅助技能完全粉碎敌人的护甲时触发爆炸
+This skill generates #% less Glory from Unique Monsters	该技能从传奇怪物获得的荣耀总降 {1}%
+This skill generates #% of Monster Power as Glory when you Hit with an Attack	你的攻击击中时，该技能获得等同于怪物威力值 {1}% 的荣耀
+Triggers all Socketed Spells and loses all Energy on reaching maximum Energy	能量达到上限时，触发所有已镶嵌的法术并失去全部能量
+Wave radius is # metres	波浪半径为 {1} 米
+While Dual Wielding, both weapons Hit separately with #% less damage	双持时，两把武器分别击中，伤害总降 {1}%

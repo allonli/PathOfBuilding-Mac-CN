@@ -1,0 +1,34 @@
+Oisin's Oath	奥辛之誓
+Shock Chance	感电几率
+Accuracy Rating	命中值
+Attack Speed	攻击速度
+Attack and Cast Speed	攻击和施法速度
+Movement Speed	移动速度
+Critical Hit Chance	暴击几率
+Physical Damage	物理伤害
+Melee Damage	近战伤害
+Maximum Life	最大生命
+Maximum Mana	最大魔力
+#% increased chance to Shock	感电几率提高 #%
+#% increased Accuracy Rating	命中值提高 #%
+#% increased Attack and Cast Speed	攻击和施法速度提高 #%
+#% increased Physical Damage	物理伤害提高 #%
+#% increased Melee Damage	近战伤害提高 #%
+#% increased Critical Hit Chance	暴击几率提高 #%
+# to maximum Mana	最大魔力 #
+# to maximum Energy Shield	最大能量护盾 #
+#% to Fire Resistance	火焰抗性 #%
+#% to Lightning Resistance	闪电抗性 #%
+#% to Chaos Resistance	混沌抗性 #%
+#% to all Elemental Resistances	所有元素抗性 #%
+# to Strength	力量 #
+# to Dexterity	敏捷 #
+# to Intelligence	智慧 #
+Adds # to # Physical Damage	附加 # 至 # 点物理伤害
+Morrigan's Insight	莫丽根的洞察
+Adds # to # Fire Damage	附加 # 至 # 点火焰伤害
+Adds # to # Cold Damage	附加 # 至 # 点冰霜伤害
+Adds # to # Lightning Damage	附加 # 至 # 点闪电伤害
+Adds # to # Chaos Damage	附加 # 至 # 点混沌伤害
+#% increased Elemental Damage with Attacks	攻击的元素伤害提高 #%
+#% to Critical Hit Chance	暴击几率 #%

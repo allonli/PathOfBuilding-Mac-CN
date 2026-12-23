@@ -1,0 +1,26 @@
+PoB2 Bilingual — 本地化数据与翻译组件
+
+PoE2DB 英文、简中与国际服繁中天赋树（按节点标识配对，校对名称和属性模板）
+https://poe2db.tw/us/passive-skill-tree/
+https://poe2db.tw/cn/passive-skill-tree/
+https://poe2db.tw/tw/passive-skill-tree/
+
+国际服技能、辅助说明、标签、装备和名称补充。按页面标识和英文词条配对。
+https://poe2db.tw/tw/Skill_Gems
+https://poe2db.tw/tw/Support_Gems
+https://poe2db.tw/tw/Unique_item
+https://cdn.poe2db.tw/json/autocompletecb_tw.fece5093f2acfd69.json
+https://cdn.poe2db.tw/json/autocompletecb_us.febd0307652ff0ae.json
+
+WebPoB d61efd75ecb3b41b5232ebec3437aa1a2cd29b54
+https://github.com/zhnpeng/WebPoB
+Modified data: English, Simplified and Traditional Chinese terms extracted and normalized
+to display templates, merged with the local glossary. See WebPoB-NOTICE
+and Apache-2.0.txt. Game data and artwork belong to Grinding Gear Games.
+
+OPUS-MT eng-zho (Apache-2.0), Helsinki-NLP
+https://huggingface.co/Helsinki-NLP/opus-mt-en-zh
+Quantized ONNX weights by Xenova, vocabulary converted to TSV.
+https://huggingface.co/Xenova/opus-mt-en-zh
+ONNX Runtime 1.22.1 (MIT), Microsoft. The arm64 library is extracted from
+the macOS distribution. See ../model/LICENSE and ../model/ThirdPartyNotices.txt.

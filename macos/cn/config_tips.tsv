@@ -1,0 +1,412 @@
+Sets the maximum life of the target corpse for Detonate Dead and similar skills.	设置爆灵术等技能所选目标尸体的最大生命。
+Percentage of unreserved Life you have when the skill consumes Life.	技能消耗生命时，你当前拥有的生命占未保留生命上限的百分比。
+Applies mods that use `while stationary` and `per / every second while stationary`	使“静止时”和“静止期间每秒”生效的词缀参与计算。
+You will automatically be considered to be on Low Mana if you have at least 50% mana reserved,	若保留了至少50%的魔力，会自动视为处于低魔力状态，
+but you can use this option to force it if necessary.	必要时也可用此选项强制启用该状态。
+You will automatically be considered to be on Low Energy Shield if you have at least 50% ES reserved,	若保留了至少50%的能量护盾，会自动视为处于低能量护盾状态，
+Used in calculations for Silks of Veneration and The Mutable Star.	用于计算敬奉之绸和易变星辰的效果。
+Overflowed Energy Shield is allowed, up to 150%.	允许能量护盾溢出，最高可达150%。
+You are on Low Runic Ward if you have 35% of your maximum Runic Ward or less.	当前符文守护不超过上限的35%时，视为处于低符文守护状态。
+Controls how the base damage for applying Ailments is calculated:	设置施加异常状态时的基础伤害计算方式：
+Average: damage is based on the average application, including both crits and non-crits	平均值：按所有施加异常状态的击中计算平均伤害，包括暴击和非暴击。
+Crits Only: damage is based solely on Ailments inflicted with crits	仅暴击：仅计入暴击所施加的异常状态伤害。
+Controls how the cooldown for skills is calculated:	设置技能冷却时间的计算方式：
+Base: The cooldown is calculated with normal behavior.	基础：按常规机制计算冷却时间。
+Average: The cooldown is adjusted to reflect the average time between uses, factoring in effects such as a chance to not consume a cooldown.	平均值：将有几率不消耗冷却次数等效果计入，按两次使用之间的平均间隔计算。
+Controls how modifiers which choose a random element will function.	设置随机选择元素的词缀如何生效。
+Average: Modifiers will grant one third of their value to Fire, Cold, and Lightning simultaneously	平均值：火焰、冰霜和闪电同时各获得词缀数值的三分之一。
+Fire / Cold / Lightning: Modifiers will grant their full value as the specified element	火焰／冰霜／闪电：指定元素获得词缀的全部数值。
+If a modifier chooses between just two elements, the full value can only be given as those two elements.	若词缀只在两种元素中随机选择，则只有这两种元素能获得全部数值。
+Controls how Life regeneration is calculated:	设置生命再生的计算方式：
+Minimum: does not include burst regen	最低值：不计入爆发性生命再生。
+Average: includes burst regen, averaged based on uptime	平均值：按生效时间占比折算爆发性生命再生。
+Burst: includes full burst regen	爆发：计入全部爆发性生命再生。
+Controls how resource on hit/kill is calculated:	设置击中或击杀时获得资源的计算方式：
+Minimum: does not include chances	最低值：不计入有几率触发的效果。
+Average: includes chance gains, averaged based on uptime	平均值：计入有几率获得的资源，并按生效时间占比取平均。
+Maximum: treats all chances as certain	最高值：所有概率效果均视为必定触发。
+Sets the EHP calc to pretend its unlucky and reduce the effects of random events such as	计算有效生命池时采用不幸判定，以降低以下随机效果的影响：
+Block/Spell Block Chance	攻击和法术格挡几率
+Dodge/Spell Dodge Chance	攻击和法术躲避几率
+Spell Suppression Chance	法术压制几率
+Avoidance Chance	避免伤害几率
+Sets the EHP calc to not apply gain on block and suppress effects	计算有效生命池时，忽略格挡和压制法术时获得资源的效果。
+Controls how Defending with Double Armour is calculated:	设置以双倍护甲防御时的计算方式：
+Minimum: never Defend with Double Armour	最低值：从不以双倍护甲防御。
+Average: Damage Reduction from Defending with Double Armour is proportional to chance	平均值：按以双倍护甲防御的几率折算减伤效果。
+Maximum: always Defend with Double Armour	最高值：始终以双倍护甲防御。
+This setting has no effect if you have 100% chance to Defend with Double Armour.	若你有100%几率以双倍护甲防御，此设置无效。
+Controls how ancestrally boosted attacks are calculated:	设置受先祖增幅的攻击如何计算：
+Average: Averages out Boost usage with cast time, attack speed and cooldown.	平均值：根据施放时间、攻击速度和冷却时间，计算先祖增幅的平均使用频率。
+Max Hit: Shows maximum hit for lining up all sources of ancestral boost.	最大击中：显示所有先祖增幅同时生效时，单次击中能造成的最高伤害。
+Ignore the effects of things which disable items, like Bringer of Rain	忽略禁用其他装备的效果，如祭礼之雨的效果。
+Ignore the limits on jewels	忽略珠宝的数量限制。
+The number of seconds grenades have been stationary, which is used to determine the damage bonus from Adhesive Grenades.	榴弹保持静止的秒数，用于计算胶粘榴弹的伤害加成。
+When enabled, the mana spent by Arcane Cloak used at full mana	启用后，在满魔力时使用奥术披风消耗的魔力
+will be added to the value provided in # of Mana spent Recently.	会加到“近期消耗的魔力”中。
+Sacrifice 5% Energy Shield when you cast a Spell to give that Spell 30% more Damage.	施放法术时献祭5%能量护盾，使该法术的伤害额外提高30%。
+Offerings created by culling enemies gain 1% increased effect per Power.	通过终结敌人生成的奉献，每点敌人威力使其效果提高1%。
+Unique enemies always have 20 Power.	传奇敌人的威力始终为20。
+The amount of valour consumed for the placed banner	插下旗帜时消耗的英勇值。
+Use this option to disable the skill reservation factoring into eHP calculations	启用后，计算有效生命池时忽略技能的保留消耗。
+Does the Enemy have a higher percentage of Life remaining than the player	敌人的剩余生命百分比是否高于玩家？
+Cruelty is a buff provided by Cruelty Support which grants	残酷辅助提供的残酷增益
+up to 40% more damage over time to the skills it supports.	可使被辅助技能的持续伤害额外提高最多40%。
+Cyclone has overlapped an Elemental Ground Surface and taken on its Element.	旋风斩与元素地面重叠，获得了对应的元素属性。
+Sets the maximum Life of the Skeleton that is being targeted.	设置目标骷髅的最大生命。
+Players need a minimum of 2 Life to enter Demon Form, so you cannot use it with Chaos Inoculation	玩家至少需要2点生命才能进入走火入魔形态，因此点出异灵之体后便无法进入该形态。
+Eye of Winter has passed over Cold Ground Effect or Orb.	凛冬之眼已穿过冰霜地面效果或冰霜法球。
+Eye of Winter has passed over Fire Ground Effect or Orb.	凛冬之眼已穿过火焰地面效果或火焰法球。
+Eye of Winter has passed over Lightning Ground Effect or Orb.	凛冬之眼已穿过闪电地面效果或闪电法球。
+Glorious Madness Stacks grants:	荣耀疯狂的层数提供以下效果：
+Eroding Touch: 6% inc Damage Taken per stack	侵蚀之触：每层使受到的伤害提高6%。
+Paralysing Touch: 6% reduced Action Speed per stack	麻痹之触：每层使行动速度降低6%。
+Diluting Touch: 9% reduced Flask charges gained and 9% reduced Flask Effect per stack	稀释之触：每层使获得的药剂充能降低9%，药剂效果降低9%。
+Wasting Touch: 9% reduced Life and Energy Shield recovery rate per stack	衰败之触：每层使生命和能量护盾恢复速度降低9%。
+Greater Harbinger of Time Slipstream buff grants:	高阶时间先驱的时空涌动增益提供以下效果：
+10% increased Action Speed	行动速度提高10%。
+Buff affects the player and allies	增益影响玩家和友军。
+Buff has a base duration of 8s with a 10s Cooldown	增益的基础持续时间为8秒，冷却时间为10秒。
+Harbinger of Time Slipstream buff grants:	时间先驱的时空涌动增益提供以下效果：
+Buff affects the player, allies and enemies in a small radius	此增益影响小范围内的玩家、友军和敌人。
+Buff has a base duration of 8s with a 20s Cooldown	增益的基础持续时间为8秒，冷却时间为20秒。
+Herald of Ash's base Burning damage is equal to 25% of Overkill damage.	灰烬之捷的基础燃烧伤害等于过量击杀伤害的25%。
+Also implies you've crit recently if the value is 3s or below	若该数值不超过3秒，也会视为你近期造成过暴击。
+Number of Purple Flames of Chayula collected (max 10).	已收集的夏乌拉紫焰数量（最多10个）。
+Each Shard grants added Physical Damage with Melee Attacks, up to the skill's maximum number of Shards.	每片碎片为近战攻击附加物理伤害，最多计入该技能的碎片数上限。
+Ignores values outside the 0-100 range, defaults to 100% if not specified.	忽略0至100范围外的数值，留空时默认为100%。
+A more realistic value would be to match your Arcane Cloak spend %.	建议填入奥术披风消耗的魔力百分比，以贴近实战。
+Seconds since last reset. Stoicism I: 1%/s (full 20s). Stoicism II: 2%/s (full 10s).	自上次重置后经过的秒数。坚忍一阶每秒累积1%（20秒满），二阶每秒累积2%（10秒满）。
+The Parry debuff grants:	招架减益提供以下效果：
+Enemies take 50% more Attack Damage	敌人受到的攻击伤害额外提高50%。
+Affects the DPS of Perforate in Blood Stance.	影响血姿态下连环突刺的秒伤。
+Maximum is limited by the number of Spikes of Perforate.	上限为连环突刺的尖刺数量。
+Enable any buff skills that your spectres have.	启用灵体拥有的所有增益技能。
+Enable any curse skills that your spectres have.	启用灵体拥有的所有诅咒技能。
+Sets the blade count for Blade Vortex skills used by spectres.	设置灵体使用飞刃风暴时的刀刃数量。
+Default is 1; maximum is 5.	默认为1，最多为5。
+Enables additional damage given to Lingering Blades	启用残留刀刃的附加伤害。
+The exact weapon is unknown but should be similar to Glass Shank	具体武器未知，预计与玻璃利片相近。
+Maximum is limited by the number of Projectiles., default of 1, if Arrow nova then default of maximum projectiles	上限为投射物数量。默认为1，使用箭矢新星时默认为投射物数量上限。
+Sets the number of enemies affected by Siphoning Trap.	设置受虹吸陷阱影响的敌人数量。
+Sets the number of active Spectral Wolves.	设置当前生效的幽魂狼数量。
+The maximum number of Spectral Wolves is 10.	幽魂狼最多为10只。
+Sets the number of active Spiraling Conspiracy.	设置当前生效的螺旋阴谋数量。
+The maximum number of Spiraling Conspiracy is 30.	螺旋阴谋最多为30个。
+Steel Wards are gained from using Shattering Steel of Ammunition with at least 2 Steel Shards.	拥有至少2枚钢铁碎片时，使用弹药之钢之碎击可获得钢铁防护。
+You can have up to 6 Steel Wards, and each grants +8% chance to Block Projectile Attack Damage.	最多可有6层钢铁防护，每层使格挡投射物攻击伤害的几率+8%。
+Enable any buff skills that your Companions have.	启用同伴拥有的所有增益技能。
+Enable any curse skills that your Companions have.	启用同伴拥有的所有诅咒技能。
+Override to the percent chance for the secondary projectiles to hit, default of 60% or 80% with helm enchant. (20% per secondary projectile)	指定次级投射物的击中几率。默认为60%，有头盔附魔时为80%（每个次级投射物提供20%）。
+Enter the percentage of the Poison damage done to each pustule to scale the explosion bonuses.	输入每个脓疱已承受的中毒伤害百分比，用于计算爆炸加成。
+Maximum bonuses at 100%. Leave blank or enter 0 for no bonus.	达到100%时加成最高，留空或填0则无加成。
+Maximum is limited by the number of Projectiles.	上限为投射物数量。
+Sets the total Resonance Count.	设置共鸣总数。
+Twister has passed over Cold Ground or consumed a Cold Whirlwind.	旋龙已穿过冰霜地面或消耗了冰霜旋风。
+Twister has passed over Fire Ground or consumed a Fire Whirlwind.	旋龙已穿过火焰地面或消耗了火焰旋风。
+Twister has passed over Lightning Ground or consumed a Lightning Whirlwind.	旋龙已穿过闪电地面或消耗了闪电旋风。
+While affected by Unravelling, your Chaos Damage randomly either also contributes to Freeze buildup,	受瓦解影响时，你的混沌伤害还会随机影响以下一项：冻结累积、
+Ignite chance and magnitude, or Shock chance - changing which it contributes to every two seconds.	点燃几率和强度，或感电几率。每两秒切换一次。
+Some Skills scale with the Power of the enemies involved.	部分技能的效果取决于相关敌人的威力。
+Power is assumed to be 20, the Power of a Unique enemy, but you can override it here.	威力默认为20，相当于传奇敌人的威力。可在此指定其他数值。
+Each enemy's Power is its base Power multiplied by a rarity coefficient	每个敌人的威力等于其基础威力乘以稀有度系数。
+Base Power is usually between 0.5 and 3, depending on how strong the monster is	基础威力通常在0.5至3之间，取决于怪物的强度。
+The rarity coefficient is 1, 2 or 5 for Normal, Magic or Rare enemies	普通、魔法、稀有敌人的稀有度系数分别为1、2、5。
+Unique enemies always have 20 Power	传奇敌人的威力恒为20。
+The total Power of a full pack is usually also around 15 to 20, but only if you hit every monster in it.	整群怪物的总威力通常也在15至20左右，但需要击中其中每个怪物才能全部计入。
+Power determines how strong your Warcry buffs will be, and is based on the total strength of nearby enemies.	战吼增益的强度取决于威力，威力由附近所有敌人的总强度决定。
+Power is assumed to be 20 if your target is a Boss, but you can override it here if necessary.	若目标为首领，威力默认为20。可在此指定其他数值。
+Each Normal enemy grants 1 Power	每个普通敌人提供1点威力。
+Each Magic enemy grants 2 Power	每个魔法敌人提供2点威力。
+Each Rare enemy grants 10 Power	每个稀有敌人提供10点威力。
+Each Unique enemy grants 20 Power	每个传奇敌人提供20点威力。
+Whirlwind has passed over Cold Ground.	旋风已穿过冰霜地面。
+Whirlwind has passed over Fire Ground.	旋风已穿过火焰地面。
+Whirlwind has passed over Lightning Ground.	旋风已穿过闪电地面。
+Skills can be temporarily Empowered by certain buff skills.	部分增益技能可暂时强化其他技能。
+Your Absolution Skill Damage will not be scaled with Count setting.	赦罪的技能伤害将不再乘以“数量”设置值。
+By default it multiplies both minion count and skill hit count which leads to incorrect	默认情况下会同时乘以召唤物数量和技能击中次数。
+Total DPS calculation since Absolution cannot inherently shotgun.	由于赦罪本身无法让同一次施放多次击中单个敌人，这样会高估总秒伤。
+Do not enable if you use Spell Totem support, Spell Cascade support or similar supports	若使用法术图腾、多重范围施法或其他类似辅助，请勿启用。
+Molten Shell reflects damage to the enemy,	熔岩护盾会向敌人反射伤害，
+based on the amount of damage it has mitigated.	反射量取决于护盾吸收的伤害。
+Vaal Molten Shell reflects damage to the enemy,	瓦尔熔岩护盾会向敌人反射伤害，
+based on the amount of damage it has mitigated in the last second.	反射量取决于护盾在上一秒吸收的伤害。
+Configure the radius of an enemy hitbox which is used in calculating some area multi-hitting (shotgunning) effects.	设置敌人的碰撞体积半径，用于计算部分范围技能多次击中同一目标的效果。
+Small sets the radius to 2.	小型将半径设为2。
+Most monsters and the players' character are this size.	大多数怪物和玩家角色均为此大小。
+Medium sets the radius to 3.	中型将半径设为3。
+This is the size of most humanoid bosses (i.e. The Maven; The Shaper; Izaro)	大部分人形首领均为此大小，如贤主、塑界者和伊泽洛。
+Large sets the radius to 5.	大型将半径设为5。
+This is the size of some larger bosses (i.e. King Kaom; Vaal Oversoul)	部分体型较大的首领为此大小，如冈姆王和瓦尔超灵。
+Huge sets the radius to 11.	巨型将半径设为11。
+This is the size of some of the largest bosses (i.e. Nucleus of the Maven; Tsoagoth, The Brine King)	体型最大的部分首领为此大小，如贤主之核和海洋王索亚格斯。
+Configure the radius of an enemy hitbox to calculate some area overlapping (shotgunning) effects.	设置敌人的碰撞体积半径，用于计算部分技能的范围重叠对同一目标造成多次击中的效果。
+Overrides the automatically calculated total Life of your damageable Spectres that can be taken before yours	手动指定可受伤灵体能优先替你承受伤害的总生命，覆盖自动计算的数值。
+The total life of your Totems (excluding Vaal Rejuvenation Totem) that can be taken before yours (used by totem mastery)	图腾能优先替你承受伤害的总生命（不含瓦尔回春图腾，用于图腾专精）。
+The total life of your Vaal Rejuvenation Totems that can be taken before yours	瓦尔回春图腾能优先替你承受伤害的总生命。
+Overrides the automatically calculated total Life of your damageable Companions	手动指定可受伤同伴的总生命，覆盖自动计算的数值。
+that can be taken before yours (e.g. Starkonja's Head, Loyalty)	这部分生命可优先替你承受伤害，如斯塔空加之首和忠诚的效果。
+Infernal Step grants a Sacrificial Flame each time it is used.	每次使用地狱阔步可获得一团祭祀之火。
+Each Leviathan Scale grants:	每片利维坦鳞片提供以下效果：
+4% more Armour	护甲额外提高4%。
++25% of Armour also applies to Lightning Damage	可用于抵御闪电伤害的护甲比例+25%。
+Scales never expire, but one is lost each time you are Stunned. Maximum 10.	鳞片不会自然消失，但每次被晕眩时失去一片。上限为10片。
+Curses you inflict have 4% increased Magnitudes for each Dark Whisper you have. Maximum 10.	每层黑暗低语使你施加的诅咒强度提高4%。最多10层。
+Dark Whispers last for 8 seconds, and are refreshed whenever you gain more.	黑暗低语持续8秒，获得新层数时刷新持续时间。
+Boss's Face Broken refers to unique bosses defeated in the campaign that have a skull marker on the World Screen. Rare monster encounters with the skull marker do not count.	击破首领面具指在剧情中击败世界地图上标有骷髅图标的传奇首领。标有骷髅图标的稀有怪物遭遇战不计入。
+Controls how the hit/ailment effect of Ruthless Support is calculated:	设置无情辅助对击中和异常状态效果的计算方式：
+Average: damage is based on the average application	平均值：按所有触发情况的平均效果计算伤害。
+Max Effect: damage is based on maximum effect	最大效果：按效果最大时计算伤害。
+Controls how the chance on hit to ignore enemy physical damage reduction is calculated:	设置击中时有几率无视敌人物理伤害减免的计算方式：
+Minimum: never ignores unless chance is at least 100%	最低值：几率达到100%才视为无视物理伤害减免。
+Max Effect: always ignores if you have any chance	最大效果：只要有几率无视物理伤害减免，就视为始终无视。
+Rampage grants the following, up to 1000 stacks:	横冲直撞提供以下效果，最多1000层：
+1% increased Movement Speed per 20 Rampage	每20层横冲直撞使移动速度提高1%。
+2% increased Damage per 20 Rampage	每20层横冲直撞使伤害提高2%。
+You lose Rampage if you do not get a Kill within 5 seconds.	若5秒内未击杀敌人，则失去横冲直撞。
+Soul Eater grants the following, up to a base of 45 stacks:	每层噬魂提供以下效果，基础上限为45层：
+5% increased Attack Speed	攻击速度提高5%。
+5% increased Cast Speed	施法速度提高5%。
+1% increased character size per stack.	每层使角色体型增大1%。
+In addition to allowing any 'while you have Onslaught' modifiers to apply,	启用后，所有“拥有猛攻时”生效的词缀均会生效，
+this will enable the Onslaught buff itself. (Grants 20% increased Attack, Cast, and Movement Speed)	同时获得猛攻增益，使攻击速度、施法速度和移动速度提高20%。
+In addition to allowing any 'while you have Arcane Surge' modifiers to apply,	启用后，所有“拥有秘术增强时”生效的词缀均会生效，
+this will enable the Arcane Surge buff itself. (Grants 15% increased Cast Speed and 20% more Mana Regeneration rate)	同时获得秘术增强增益，使施法速度提高15%，魔力再生速度额外提高20%。
+this will enable the Quicksand Hourglass buff itself.	启用迅时沙漏增益。
+In addition to allowing any 'while your minions have Onslaught' modifiers to apply,	启用后，所有“召唤物拥有猛攻时”生效的词缀均会生效，
+This will enable the Unholy Might buff.	启用不洁之力增益。
+(Grants 30% of All Damage as extra Chaos Damage)	（获得等同于所有伤害30%的额外混沌伤害）
+This will enable the Unholy Might buff on your minions.	为召唤物启用不洁之力增益。
+This will enable the Chaotic Might buff.	启用混沌之力增益。
+(Grants 30% of Physical Damage as Extra Chaos Damage)	（获得等同于物理伤害30%的额外混沌伤害）
+This will enable the Chaotic Might buff on your minions.	为召唤物启用混沌之力增益。
+Guard absorbs damage from Hits before your Energy Shield and Life.	防护会先于能量护盾和生命吸收击中伤害。
+Enter the amount of your current Guard buff.	输入当前防护增益的数值。
+You have 1% less damage taken from hits per stack of fortification:	每层护体使你受到的击中伤害额外降低1%。
+Has a default cap of 20 stacks.	默认上限为20层。
+Tailwind grants the following, up to a base of 10 stacks:	每层顺风提供以下效果，基础上限为10层：
+1% increased movement speed	移动速度提高1%。
+3% increased Skill Speed	技能速度提高3%。
+15% increased Evasion Rating	闪避值提高15%。
+This will enable the Adrenaline buff, which grants:	启用肾上腺素增益，提供以下效果：
+100% increased Damage	伤害提高100%。
+25% increased Attack, Cast and Movement Speed	攻击速度、施法速度和移动速度提高25%。
+10% additional Physical Damage Reduction	获得10%额外物理伤害减免。
+'Changing Stance' occurs by activating a Stance skill while it's toggled on	在姿态技能已开启时再次使用该技能，即视为“切换姿态”。
+This will enable the Alchemist's Genius buff:	启用炼金奇才增益，提供以下效果：
+20% increased Flask Charges gained	获得的药剂充能提高20%。
+10% increased effect of Flasks	药剂效果提高10%。
+Causes Damage with Arc Hits to be rolled twice, and the maximum roll used.	电弧的击中伤害会随机取值两次，并采用较高值。
+In addition to allowing any 'while Elusive' modifiers to apply,	启用后，所有“处于灵巧状态时”生效的词缀均会生效，
+this will enable the Elusive buff itself:	同时获得灵巧增益，提供以下效果：
+15% Chance to Avoid all Damage from Hits	有15%几率避免一次击中的全部伤害。
+30% increased Movement Speed	移动速度提高30%。
+The effect of Elusive decays over time.	灵巧的效果会随时间衰减。
+If you have a guaranteed source of Elusive, the strongest one will apply.	若有必定获得灵巧的来源，则采用其中效果最强的一个。
+You can change this to see various buff values	调整此数值可查看不同强度的增益效果。
+This will enable the Divinity buff, which grants:	启用神性增益，提供以下效果：
+50% more Elemental Damage	元素伤害额外提高50%。
+20% less Elemental Damage taken	受到的元素伤害额外降低20%。
+Base Maximum Rage is 30, and inherently grants 1% More Attack Damage per 1 Rage	怒火基础上限为30。每1点怒火使攻击伤害额外提高1%。
+You lose 5 Rage every second if you have not been Hit or gained Rage in the last 4 seconds.	若过去4秒内既未被击中也未获得怒火，则每秒失去5点怒火。
+Sets the Minion's current Rage.	设置召唤物当前的怒火值。
+Rage is capped at Minion's Maximum Rage.	召唤物的怒火不能超过自身的怒火上限。
+Some skills and effects require a certain Combo count to use.	部分技能和效果需要达到一定连击数才能使用。
+Combo is built by successfully Striking Enemies.	以打击命中敌人可累积连击数。
+You will automatically be considered to be Leeching if you have 'Life Leech effects are not removed at Full Life',	若拥有“满生命时不会移除生命偷取效果”，会自动视为正在偷取，
+This is automatically enabled if you have a flask active,	若有药剂正在生效，此选项会自动启用，
+This is automatically enabled if you have a Life flask active,	若有生命药剂正在生效，此选项会自动启用，
+This is automatically enabled if you have a Mana flask active,	若有魔力药剂正在生效，此选项会自动启用，
+Having a Life flask active also counts as having used one in the past 8 seconds.	生命药剂正在生效时，也视为过去8秒内使用过生命药剂。
+Having a Mana flask active also counts as having used one in the past 8 seconds.	魔力药剂正在生效时，也视为过去8秒内使用过魔力药剂。
+This is automatically enabled if you have a charm active,	若有护符正在生效，此选项会自动启用，
+You will automatically be considered to have a Totem if your main skill is a Totem,	若主技能为图腾技能，会自动视为拥有图腾，
+You will automatically be considered to have Summoned a Totem Recently if your main skill is a Totem,	若主技能为图腾技能，会自动视为近期召唤过图腾，
+This also implies that you have a Totem summoned.	同时视为你已有召唤出的图腾。
+This will affect all 'per Summoned Totem' modifiers, even for non-Totem skills.	这会影响所有“每召唤一个图腾”生效的词缀，包括非图腾技能的词缀。
+Use this to override the count if you do not have all your minions summoned	若未召唤全部召唤物，可在此指定实际数量。
+In addition to allowing any 'while on Consecrated Ground' modifiers to apply,	启用后，所有“位于奉献地面上时”生效的词缀均会生效，
+Consecrated Ground grants 5% Life Regeneration to players and allies.	奉献地面还会使玩家和友军每秒再生5%生命。
+Allies on your Fungal Ground gain +25% Chaos Resistance.	位于你的真菌地面上的友军获得+25%混沌抗性。
+This also implies that you are Burning.	同时视为你正在燃烧。
+This also implies that you are Ignited.	同时视为你已被点燃。
+This also implies that you are Chilled.	同时视为你处于冰缓状态。
+This also implies that you are Shocked.	同时视为你处于感电状态。
+This also implies that you are Poisoned.	同时视为你已中毒。
+Withered applies 5% increased Damage over Time taken per stack to you, up to 10 stacks.	每层凋零使你受到的持续伤害提高5%，最多10层。
+You are surrounded if there are at least 5 Enemies within 3 metres of you	你周围3米内有至少5个敌人时，视为被包围。
+You will automatically be considered to have Hit Recently if your main skill Hits and is self-cast,	若主技能能击中且由你自己施放，会自动视为近期击中过敌人，
+This also implies that you have Hit Recently.	同时视为你近期击中过敌人。
+Only Critical Hits with the supported skill grant this buff.	仅被辅助技能造成的暴击可以提供此增益。
+This also implies that your Skills have Crit Recently.	同时视为你的技能近期造成过暴击。
+You will automatically be considered to be Channeling if your main skill is a channelled skill,	若主技能为引导技能，会自动视为正在引导，
+This also implies that you are channelling	同时视为你正在引导。
+This also implies that you have Killed Recently.	同时视为你近期击杀过敌人。
+This also implies that you have killed and taunted recently.	同时视为你近期击杀并嘲讽过敌人。
+This also implies that you Totems have Hit Recently.	同时视为你的图腾近期击中过敌人。
+This also implies that your Totems have Killed Recently.	同时视为你的图腾近期击杀过敌人。
+This also implies that your Minions have Killed Recently.	同时视为你的召唤物近期击杀过敌人。
+This also implies that you have been Hit Recently.	同时视为你近期被击中过。
+This also implies that you have Blocked Recently.	同时视为你近期格挡过。
+Determines whether modifiers that depend on the highest damage type apply.	决定取决于最高伤害类型的词缀是否生效。
+This option is specific to Oni-Goroshi.	此选项仅适用于鬼弑。
+This also implies that you have used a Skill Recently.	同时视为你近期使用过技能。
+You will automatically be considered to have Attacked Recently if your main skill is an attack,	若主技能为攻击技能，会自动视为近期攻击过，
+You will automatically be considered to have Cast a Spell Recently if your main skill is a spell,	若主技能为法术，会自动视为近期施放过法术，
+Only the number of different spells you cast count	只计算你施放过的不同法术的数量。
+Number of recently applied ailments	近期施加的异常状态数量。
+Only non-instant spells you cast count	只计算你施放过的非瞬发法术。
+This also implies that you have Suppressed Recently.	同时视为你近期压制过法术。
+You will automatically be considered to have used a Minion skill Recently if your main skill is a Minion skill,	若主技能为召唤物技能，会自动视为近期使用过召唤物技能，
+This also implies that you have used a Skill Recently..	同时视为你近期使用过技能。
+You will automatically be considered to have used a Movement skill Recently if your main skill is a movement skill,	若主技能为移动技能，会自动视为近期使用过移动技能，
+You will automatically be considered to have used a Vaal skill Recently if your main skill is a Vaal skill,	若主技能为瓦尔技能，会自动视为近期使用过瓦尔技能，
+This will override the number of Mines per throw	指定每次投掷的地雷数量。
+This will override the number of Traps per throw	指定每次投掷的陷阱数量。
+This also implies you have 'Consumed a corpse Recently'	同时视为你近期消耗过尸体。
+Corpse must be the same type as the monster you're fighting.	尸体必须与你正在对抗的怪物属于同一类型。
+This option is specific to Arborix.	此选项仅适用于阿布里斯。
+This option is specific to Augyre.	此选项仅适用于奥伽。
+This option is specific to Vulconus.	此选项仅适用于火神锻台。
+This option enables Manastorm's Lightning Damage Buff.	启用魔暴的闪电伤害增益。
+(When you cast a Spell, Sacrifice all Mana to gain Added Maximum Lightning Damage	（施放法术时献祭全部魔力，获得附加最大闪电伤害，
+equal to 50% of Sacrificed Mana for 4 seconds)	数值等同于所献祭魔力的50%，持续4秒。）
+This option sets the Movement Speed from Gamblesprint boots.	设置博运步伐靴子提供的移动速度。
+This option enables the Everlasting Sacrifice buff that grants +5% to all maximum resists.	启用永恒献祭增益，所有抗性上限+5%。
+This will enable the Fanaticism buff itself. (Grants 75% more cast speed, reduced skill cost, and increased area of effect)	启用狂热增益，施法速度额外提高75%，同时降低技能消耗并提高效果区域。
+Tvalue in milliseconds. This overrides the Tvalue of a given skill, for instance any with fixed Tvalues, or modified Tvalues	以毫秒为单位指定玩家对战的时间值，覆盖技能原有的时间值，包括固定值或经修正的数值。
+This multiplies the damage of a given skill in pvp, for instance any with damage multiplier specific to pvp (from skill or support or item like sire of shards)	计算玩家对战伤害时，将技能伤害乘以此倍率。可用于设置技能、辅助或破碎传承者等装备提供的玩家对战专属倍率。
+10 units equals 1 metre	10个单位等于1米。
+Player and Minion Attacks incur an Accuracy penalty based on distance from the origin of the damage to the target,	玩家和召唤物的攻击会根据伤害起点与目标之间的距离受到命中值惩罚。
+with no penalty for targets within 2 metres and up to 90% less Accuracy for targets further than 12 metres away-	2米以内没有惩罚，超过12米时命中值最多额外降低90%。
+Override number of bolts reloaded in the past 4 seconds.	手动指定过去4秒内装填的弩箭数量。
+Used to calculate damage bonus from Rapid Clip support.	用于计算快速箭匣辅助的伤害加成。
+Assumes calculated average if no value is specified.	留空时使用计算出的平均值。
+Override number of bolts reloaded in the past 8 seconds.	手动指定过去8秒内装填的弩箭数量。
+Used to calculate damage bonus from Fresh Clip support.	用于计算新装箭匣辅助的伤害加成。
+Number of different Ammunition types used in tha past 10s	过去10秒内使用过的不同弹药种类数。
+Number of different Grenade types used in tha past 10s	过去10秒内使用过的不同榴弹种类数。
+Number of seconds the enemy has been in your presence.	敌人处于你周围的秒数。
+Enemy has exited your Presence recently	敌人近期离开过你的周围。
+Enemy has entered your Presence recently	敌人近期进入过你的周围。
+Bleeding deals an extra 100% damage while the target is moving, or if the Bleeding is Aggravated	当目标移动或流血加剧时，流血造成100%额外伤害。
+Some Skills, Items, Support Gems and other effects can Break Armour, which lowers a target's Armour by a specified amount.	部分技能、物品、辅助宝石和其他效果可以破甲，使目标的护甲降低指定数值。
+If this brings the target's Armour value to 0, their Armour is Fully Broken for 12 seconds.	若目标的护甲因此降至0，则进入完全破甲状态，持续12秒。
+Use this field to set a custom Armour Break value.	在此输入自定义破甲量。
+If left empty or set to 0, Fully Broken Armour will be assumed.	留空或填0时，视为已完全破甲。
+Armour cannot be broken below 0 unless stated otherwise.	除非另有说明，否则破甲无法使护甲降至0以下。
+If so, Armour can be broken up to the inverse of its original value.	若允许破甲至负值，护甲最低可降至原始数值的相反数。
+The enemy will automatically be considered to be Cursed if you have at least one curse enabled,	若已启用至少一个诅咒，会自动视为敌人已被诅咒，
+Dazed enemies take 50% more stun buildup for 8 seconds.	目眩的敌人受到的晕眩累积量额外提高50%，持续8秒。
+This also implies that the enemy is stunned.	同时视为敌人已被晕眩。
+Rupture applies more bleed damage and faster bleeds for 3 seconds, up to 3 stacks	破裂使流血伤害额外提高，且流血生效速度加快，持续3秒，最多叠加3层。
+Incision applies 10% chance to Bleed the enemy, up to 10 stacks.	每层创口使击中敌人时造成流血的几率提高10%，最多叠加10层。
+Each Faerie Fire Debuff causes Hits against the affected target to Gain 2% of damage as Extra Damage of a random Element.	目标每有一层精灵之火减益，击中该目标时就会额外获得相当于伤害2%的随机元素伤害。
+The Debuff lasts 8 seconds, and up to 10 can be applied to each target.	该减益持续8秒，每个目标最多可叠加10层。
+Decay inflicted on the enemy per second by sources Path of Building does not calculate,	填写构筑工具未计入的来源每秒对敌人施加的朽坏量，
+such as Herald of Chayula or allies.	例如夏乌拉之捷或友军。
+This is added to the Decay inflicted by your skills when working out how long the enemy has Decay.	计算敌人处于朽坏状态的时长时，会将此数值与自身技能施加的朽坏量相加。
+Skills that remove Decay deal their extra damage all of the time, instead of only as long as	移除朽坏的技能将始终造成额外伤害，
+the Decay you inflict lasts.	不再仅限于你施加的朽坏持续期间。
+Use this for burst damage against an enemy that is already fully Decayed.	可用此选项计算对已达到最大朽坏程度的敌人造成的爆发伤害。
+Withered applies 5% increased Damage over Time taken per stack to the enemy, up to 10 stacks.	每层凋零使敌人承受的持续伤害提高5%，最多叠加10层。
+Each stack of Corrosion applies -5000 to total Armour and -1000 to total Evasion Rating to the enemy.	每层腐蚀使敌人的总护甲值-5000、总闪避值-1000。
+Corrosion lasts 4 seconds and refreshes the duration of existing Corrosion stacks	腐蚀持续4秒，再次施加会刷新已有腐蚀层数的持续时间。
+Corrosion has no stack limit	腐蚀没有层数上限。
+While ensnared, enemies take increased Projectile Damage from Attack Hits	被诱捕的敌人受到攻击击中时，承受的投射物伤害提高。
+Ensnared enemies always count as moving, and have less movement speed while trying to break the snare.	被诱捕的敌人始终视为正在移动，尝试挣脱诱捕时移动速度额外降低。
+In addition to allowing 'against Maimed Enemies' modifiers to apply,	除了让针对瘫痪敌人的词缀生效，
+Maim applies the following effects.	瘫痪还会施加以下效果。
+-30% Reduced Movement Speed	移动速度-30%（加算）
+-15% Reduced Evasion	闪避值-15%（加算）
+In addition to allowing 'against Blinded Enemies' modifiers to apply,	除了让针对致盲敌人的词缀生效，
+Blind applies the following effects.	致盲还会施加以下效果。
+-20% Less Accuracy	命中值-20%（乘算）
+-20% Less Evasion	闪避值-20%（乘算）
+If you have a guaranteed source of Blind, the strongest one will apply.	若有必定施加致盲的来源，则采用其中最强的效果。
+Pinned enemies cannot move and cannot evade 4 seconds.	被定身的敌人在4秒内无法移动，也无法闪避。
+They are also Light Stunned when they become pinned.	敌人被定身时还会受到轻度晕眩。
+Debilitated enemies deal 10% less damage.	虚弱的敌人造成的伤害额外降低10%。
+A target is immobilised if it cannot move, for example due to being Frozen, Pinned, Heavy Stunned, or Electrocuted.	目标因冻结、定身、重度晕眩或触电等原因无法移动时，即视为行动受限。
+Enemies are Pacified after 60% of Pacify's duration has expired	安抚持续时间经过60%后，敌人进入被安抚状态。
+This also implies that the enemy is Burning.	同时视为敌人正在燃烧。
+Scorched enemies have lowered elemental resistances, up to -30%.	灼烧使敌人的元素抗性最多-30%。
+This option will also allow you to input the effect of Scorched.	启用后还可输入灼烧效果。
+This effect will only be applied while you can inflict Scorched.	仅当你能够施加灼烧时，此效果才会生效。
+Amount of stacks of Scorch applied to the enemy.	对敌人施加的灼烧层数。
+This also implies that the enemy is Scorched.	同时视为敌人已被灼烧。
+Amount of stacks of Chill applied to the enemy.	对敌人施加的冰缓层数。
+Amount of stacks of Hoarfrost applied to the enemy.	对敌人施加的白霜层数。
+This also implies that the enemy is Chilled.	同时视为敌人已被冰缓。
+Hits against Brittle enemies have up to +6% Critical Strike Chance.	击中处于脆弱状态的敌人时，暴击率最多+6%。
+This option will also allow you to input the effect of Brittle.	启用后还可输入脆弱效果。
+This effect will only be applied while you can inflict Brittle.	仅当你能够施加脆弱时，此效果才会生效。
+This also implies that the enemy is Brittle.	同时视为敌人处于脆弱状态。
+In addition to allowing any 'against Shocked Enemies' modifiers to apply,	除了让针对感电敌人的词缀生效，
+this will allow you to input the effect of the Shock applied to the enemy.	还可输入对敌人施加的感电效果。
+If you have a guaranteed source of Shock,	若有必定施加感电的来源，
+the strongest one will apply instead unless this option would apply a stronger Shock.	则采用其中最强的感电效果，除非此处设置的效果更强。
+Amount of stacks of Shock applied to the enemy.	对敌人施加的感电层数。
+This also implies that the enemy is Shocked.	同时视为敌人已感电。
+Sapped enemies deal less damage, up to 20%.	衰弱的敌人造成的伤害最多额外降低20%。
+If you have a guaranteed source of Sap,	若有必定施加衰弱的来源，
+the strongest one will apply instead unless this option would apply a stronger Sap.	则采用其中最强的衰弱效果，除非此处设置的效果更强。
+This also implies that the enemy is Sapped.	同时视为敌人处于衰弱状态。
+This applies -20% Fire Resistance to the enemy.	使敌人的火焰抗性-20%。
+This applies -20% Cold Resistance to the enemy.	使敌人的冰霜抗性-20%。
+This applies -20% Lightning Resistance to the enemy.	使敌人的闪电抗性-20%。
+A target is Isolated if none of its allies are within 6m of it.	目标周围6米内没有友军时，视为孤立。
+Intimidate is a Debuff that inflicts 10% increased damage taken and 10% reduced damage dealt.	威吓是一种减益，使目标承受的伤害提高10%，造成的伤害降低10%。
+Crushed enemies have 15% reduced Physical Damage Reduction.	被碾压的敌人的物理减伤降低15%。
+Unnerved enemies take 10% increased Spell Damage.	受到恐惧的敌人承受的法术伤害提高10%。
+Hits against Critically Weak enemies gain up to +10% to Total Critical Hit Chance. Critical Weakness lasts 8 seconds by default.	击中具有暴击弱点的敌人时，总暴击率最多+10%。暴击弱点默认持续8秒。
+Each stack adds +1% to Total Critical Hit Chance against the enemy, up to 10 stacks.	每层使你对该敌人的总暴击率+1%，最多叠加10层。
+Covered in Ash applies the following to the enemy:	灰烬覆盖会对敌人施加以下效果。
+20% increased Fire Damage taken	承受的火焰伤害提高20%
+20% less Movement Speed	移动速度额外降低20%
+Covered in Frost applies the following to the enemy:	寒霜覆盖会对敌人施加以下效果。
+20% increased Cold Damage taken	承受的冰霜伤害提高20%
+50% less Critical Strike Chance	暴击率额外降低50%
+Enemies on Profane Ground receive the following modifiers:	亵渎地面上的敌人受到以下影响。
+10% increased Effect of Curses	受到的诅咒效果提高10%
+100% increased chance to be Critically Hit	受到暴击的几率提高100%
+Enemies on your Fungal Ground have -10% to all Resistances.	站在你的真菌地面上的敌人所有抗性-10%。
+This option prevents EE from being reset by the hit damage of your main skill.	防止主技能的击中伤害重置元素之相。
+This option sets whether an enemy is between you and your linked target.	设置敌人是否位于你与连接目标之间。
+This option sets whether or not the enemy has hit you with Fire Damage in the last 4 seconds.	设置敌人是否在过去4秒内以火焰伤害击中过你。
+This option sets whether or not the enemy has hit you with Cold Damage in the last 4 seconds.	设置敌人是否在过去4秒内以冰霜伤害击中过你。
+This option sets whether or not the enemy has hit you with Lightning Damage in the last 4 seconds.	设置敌人是否在过去4秒内以闪电伤害击中过你。
+This overrides the default enemy level used to estimate your hit, evade chance, and damage reduction.	指定用于估算命中率、闪避率和减伤的敌人等级，覆盖默认值。
+The maximum level for normal enemies and all bosses is 85.	普通敌人和所有首领的等级上限为85级。
+The default level of normal enemies and bosses scales with player level unless manually set.	未手动设置时，普通敌人和首领的默认等级随玩家等级变化。
+The default and minimum level for pinnacle bosses and uber pinnacle bosses is 82.	巅峰首领和终极巅峰首领的默认等级和最低等级均为82级。
+The enemy will automatically be considered to be Unique if they are a Boss.	若敌人为首领，则自动视为传奇敌人。
+Used to set base Culling Strike Threshold.	用于确定终结的基础阈值。
+Delirium scales enemy 'less Damage Taken' as well as enemy 'increased Damage dealt'	亢奋效果会让敌人受到的伤害额外降低，并使其造成的伤害提高。
+At 100% effect:	亢奋效果达到100%时，
+Enemies Deal 30% Increased Damage	敌人造成的伤害提高30%
+Enemies take 80% Less Damage	敌人承受的伤害额外降低80%
+Enemy Maximum resistance is increased by the resistance configurations	设置敌人抗性时，其抗性上限也会随之提高。
+This locks it at the default value	启用此项会将抗性上限锁定为默认值。
+The percentage of the roll range the enemy hits for	设置敌人击中伤害在伤害浮动范围内所处的百分比。
+eg at 100% the enemy deals its maximum damage	例如，设为100%时，敌人造成最大伤害。
+Controls which types of damage the EHP calculation uses:	选择计算有效生命池时采用的伤害类型。
+Average: uses the Average of all typed damage types (except Damage Over Time and Untyped)	选择平均值时，取各类伤害的平均值，持续伤害和无类型伤害除外。
+If a specific damage type is selected, that will be the only type used.	选择特定伤害类型时，仅使用该类型计算。
+This overrides the default damage amount used to estimate your damage reduction from armour.	指定用于估算护甲减伤的伤害量，覆盖默认值。
+The default is 1.5 times the enemy's base damage, which is the same value	默认值为敌人基础伤害的1.5倍，
+used in-game to calculate the estimate shown on the character sheet.	游戏内角色面板显示的减伤估算值也按此数值计算。
+Used to fill in defaults for specific boss skills if the boss config is not set	未设置首领配置时，用于填入特定首领技能的默认值。
+Bosses' damage is modified by roll range configuration, defaulted at a 70% roll, at the normal monster level for your character level (capped at 85)	首领伤害按角色等级对应的普通怪物等级计算，最高85级，并受伤害浮动设置影响，默认取浮动范围的70%。
+Fill in the exact damage numbers if more precision is needed	如需更精确的计算，请填入确切的伤害数值。
+Bosses' damage is monster damage scaled to an average damage of their attacks	首领伤害以怪物伤害为基础，按首领攻击的平均伤害进行调整。
+This is divided by 4.40 to represent 4 damage types + some (40% as much) chaos	将此数值除以4.40，表示4种伤害类型加上相当于单种伤害40%的混沌伤害。
+Bosses' armour and evasion multiplier are calculated using the average of the boss type	首领的护甲和闪避倍率按该类首领的平均值计算。
+Standard Boss adds the following modifiers:	普通首领会获得以下修正：
++30% to enemy Elemental Resistances	敌人元素抗性+30%
+You will automatically be considered to be on Full Life if you have Chaos Inoculation,	若你拥有异灵之体，会自动视为处于满生命状态，
+Guardian / Pinnacle Boss adds the following modifiers:	守护者或巅峰首领会获得以下修正：
++50% to enemy Elemental Resistances	敌人元素抗性+50%
+Uber Pinnacle Boss adds the following modifiers:	终极巅峰首领会获得以下修正：
+70% less to enemy Damage taken	敌人受到的伤害额外降低70%

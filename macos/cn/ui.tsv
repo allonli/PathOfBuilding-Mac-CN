@@ -1,0 +1,205 @@
+PoB Community Fork	社区版
+PoB2 Bilingual	流放之路２构筑助手
+Unnamed build	未命名构筑
+Current build:	当前构筑：
+Default	默认
+Auto	自动
+Manual	手动
+Level	等级
+None	无
+Both	两组
+Any	任意
+Name	名称
+Author	作者
+General	常规
+Normal Maximum	常规最高等级
+All	全部
+Full DPS	总秒伤
+DPS	秒伤
+Effective DPS	实际秒伤
+No comparison build loaded.	尚未载入对比构筑。
+Click Import... above to import a build to compare against.	点击上方的「导入」载入对比构筑。
+Usage Tips:	操作说明
+- You can copy/paste socket groups using Ctrl+C and Ctrl+V.	- 按 ⌃C 复制技能组，按 ⌃V 粘贴。
+- Ctrl + Click to enable/disable socket groups.	- 按住 ⌃ 并点击，可启用或禁用技能组。
+- Ctrl + Right click to include/exclude in FullDPS calculations.	- 按住 ⌃ 并右击，可切换是否计入总秒伤。
+- Right click to set as the Main skill group.	- 右击可设为主技能组。
+You can use Ctrl +/- (or Ctrl+Scroll) to zoom in and out and Ctrl+0 to reset.	按住 ⌃ 并按加减号或滚动滚轮可缩放，按 ⌃0 恢复。
+This field also supports different colors. Using the caret symbol (^) followed by a Hex code or a number (0-9) will set the color.	输入脱字符（^）再接十六进制色值或数字（0 至 9）可设置文字颜色。
+Below are some common color codes PoB uses:	常用颜色如下
+To import a build it must be exported with "Export support" enabled in the import/export tab	导入队友构筑前，对方须在「导入／导出构筑」页启用「导出辅助」。
+Auras with the highest effect will take priority, your curses will take priority over a support's	光环取效果最强者，你的诅咒优先于队友的诅咒。
+All of these effects can be found in the Calcs tab	可在「计算」页查看这些效果。
+Shared items:	共享物品：
+This is a list of items that will be shared between all of	这里的物品会在所有构筑
+your builds.	之间共享。
+You can add items to this list by dragging them from	可以直接将物品从
+one of the other lists.	其他列表拖到这里。
+This is the list of items that have been added to this build.	这里显示已加入当前构筑的物品。
+one of the other lists, or by clicking 'Add to build' when	其他列表拖到这里，也可以查看物品时
+viewing an item.	点击「加入构筑」。
+Any Loadout	任意方案
+Any slot	任意栏位
+Any type	任意类型
+Any league	任意赛季
+Any requirements	不限需求
+Anywhere	全部字段
+Names	名称
+Modifiers	词缀
+Sort by Name	按名称排序
+No league	无赛季
+Obtainable	可获取
+Any source	任意来源
+Unobtainable	无法获取
+Vendor Recipe	商店配方
+Boss Item	首领掉落
+Upgraded	升级物品
+Current level	当前等级
+Current attributes	当前属性
+Current useable	当前可用
+I	一
+II	二
+III	三
+Arm	手臂
+Leg	腿部
+Builds	构筑列表
+(e.g. class:invoker myfilename)	按职业、构筑名搜索
+PoB	构筑代码
+Maxroll	攻略站
+.build	游戏构筑文件
+HTTP	网页代理
+HTTPS	加密网页代理
+SOCKS4	套接字代理（第4版）
+SOCKS5	套接字代理（第5版）
+X	×
+OK	确定
+Yes	是
+No	否
+Language	语言
+Local build	本地版
+About	关于
+Options	设置
+Search:	搜索：
+Search	搜索
+Default Level	默认等级
+Disabled	已禁用
+Enabled	已启用
+Disabled skills	已禁用的技能
+Use system default	使用系统默认值
+Remove	移除
+Delete	删除
+Update	更新
+Cancel	取消
+Yes to All	全部确认
+No to All	全部拒绝
+Continue	继续
+Minion	召唤物
+Minions	召唤物
+Player	玩家
+Skill	技能
+Quality	品质
+Cost	消耗
+Reservation	保留
+Attack	攻击
+Cast	施法
+Spell	法术
+Duration	持续时间
+Radius	半径
+Cooldown	冷却时间
+Damage	伤害
+Custom Modifiers	自定义词缀
+When In Combat	战斗中
+Enemy Stats	敌人属性
+For Effective DPS	实际伤害计算
+Boss Skill Preset	首领技能预设
+Boss	首领
+Guardian/Pinnacle Boss	守护者／巅峰首领
+Enemy Max Resistance is always 75%	敌人最大抗性恒为 75%
+Ignore Jewel Limits	忽略珠宝数量上限
+Average	平均值
+Base	基础
+Show All Configurations	显示全部配置
+Hide Ineligible Configurations	隐藏不适用的配置
+No items found that match those filters.	没有符合筛选条件的物品。
+Unknown	未知
+Unnamed	未命名
+New build	新构筑
+Imported Build	导入的构筑
+Imported comparison	导入的对比构筑
+Compare	对比
+Comparison	对比
+Import...	导入…
+Export...	导出…
+Import	导入
+Export	导出
+Copy	复制
+Paste	粘贴
+Character name	角色名称
+Account name	账号名
+Sign in	登录
+Not authenticated	未授权
+Authenticated	已授权
+Refresh	刷新
+Path of Exile 2	流放之路２
+Open Folder	打开文件夹
+Show Full Path	显示完整路径
+New Version	新版本
+Help	帮助
+Changelog	更新日志
+Credits	鸣谢
+Controls	操作
+Basic Controls	基本操作
+Keyboard shortcuts	快捷键
+Left click	左键点击
+Right click	右键点击
+Left Click to Allocate	左击分配
+Right Click to Unallocate	右击退还
+Allocated	已分配
+Unallocated	未分配
+Notable	核心天赋
+Keystone	基石天赋
+Ascendancy	升华
+Passive Skill Tree	天赋树
+Default quality	默认品质
+Full Life	满生命
+Low Life	低生命
+No matches	没有匹配项
+<No matches>	没有匹配项
+<No skills added yet>	尚未添加技能
+Skill Gems	技能宝石
+Support Gems	辅助宝石
+Bloodline	血脉
+Normal	普通
+Magic	魔法
+Rare	稀有
+Unique	传奇
+Requirements	需求
+Support	辅助
+Max	最大
+Min	最小
+but you can use this option to force it if necessary.	也可以勾选此项强制按该状态计算。
+You will automatically be considered to be on Full Life if you have Chaos Inoculation,	拥有「异灵之体」时会自动视为满生命，
+Physical Max Hit	物理最大承伤
+Bleed Chance	流血几率
+Freeze Chance	冻结几率
+Ignite Chance	点燃几率
+Light Radius	照亮范围
+Minion Physical Max Hit	召唤物物理最大承伤
+Minion Freeze Chance	召唤物冻结几率
+Active	已启用
+Forced Active	强制启用
+FullDPS	计入总秒伤
+Your unreserved Spirit is negative	未保留的精魂为负数
+You have too many passive points allocated	已分配的天赋点超出上限
+You have too many ascendancy points allocated	已分配的升华天赋点超出上限
+You have too many secondary ascendancy points allocated	已分配的第二升华天赋点超出上限
+Hit Dmg	击中伤害
+Crit Dmg	暴击伤害
+Str	力量
+Dex	敏捷
+Int	智慧
+Mult	倍率
+Crit	暴击
+Final	最终值
+Boosted Strike	强化打击
+Zerphi's Legacy	泽佛伊的遗产

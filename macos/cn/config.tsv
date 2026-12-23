@@ -1,0 +1,723 @@
+# Carrion Golem = # Chaos Golem:	腐肉魔像数等于混沌魔像数
+# Chaos Golem = # Stone Golem:	混沌魔像数等于巨石魔像数
+# Stone Golem = # Carrion Golem:	巨石魔像数等于腐肉魔像数
+# bolts reloaded past 4 seconds	过去4秒装填弩箭数
+# bolts reloaded past 8 seconds	过去8秒装填弩箭数
+# different Ammo Types Shot past 10s	过去10秒发射的弹药种类数
+# different Grenade Types Shot past 10s	过去10秒发射的榴弹种类数
+# of Active Arrows:	生效箭矢数
+# of Active Mist Ravens:	生效雾鸦数
+# of Active Spectral Wolves:	生效幽魂狼数
+# of Bleeds on enemy (if not average):	敌人流血层数（非平均）
+# of Blitz Charges (if not maximum):	闪电战充能数（未满）
+# of Blood Charges (if not maximum):	鲜血充能数（未满）
+# of Boss's Faces Broken:	已击破的首领面具数
+# of Brands attached to the enemy:	附着于敌人的烙印数
+# of Broken Armour (if not maximum):	破甲量（未满）
+# of Buried Blades in your Presence:	周围埋藏的刀刃数
+# of Casts currently waiting:	当前待施放次数
+# of Challenger Charges (if not maximum):	挑战者充能数（未满）
+# of Corpses Consumed Recently:	近期消耗的尸体数
+# of Corrosion Stacks:	腐蚀层数
+# of Crab Barriers (if not maximum):	蟹之屏障层数（未满）
+# of Dark Whispers:	黑暗低语数
+# of Endurance Charges (if not maximum):	耐力球数（未满）
+# of Endurance Charges lost Recently:	近期失去的耐力球数
+# of Enemies Killed Recently:	近期击杀敌人数
+# of Enemies Killed by Minions Recently:	召唤物近期击杀数
+# of Enemies Killed by Totems Recently:	图腾近期击杀数
+# of Enemies affected:	受影响的敌人数
+# of Ensnare Stacks:	诱捕层数
+# of Faerie Fire Stacks:	精灵之火层数
+# of Fortification Stacks (if not maximum):	护体层数（未满）
+# of Fragile Regrowth Stacks:	脆弱再生层数
+# of Freeze / Shock / Ignite on enemy:	敌人冻结、感电、点燃数量
+# of Frenzy Charges (if not maximum):	狂怒球数（未满）
+# of Ghost Shrouds (if not maximum):	幽灵护罩层数（未满）
+# of Grasping Vines affecting enemy:	缠绕敌人的藤蔓数
+# of Hazards triggered in past 8s:	过去8秒触发危害数
+# of Hazards triggered recently:	近期触发危害数
+# of Hits Suppressed Recently:	近期压制的击中次数
+# of Ignites applied Recently:	近期施加点燃次数
+# of Ignites on enemy (if not average):	敌人点燃层数（非平均）
+# of Impales on enemy (if not maximum):	敌人穿刺层数（未满）
+# of Incision Stacks:	创口层数
+# of Incisions consumed recently:	近期消耗的创口层数
+# of Inspiration Charges (if not maximum):	启迪充能数（未满）
+# of Intensity:	凝聚层数
+# of Jagged Edge Shards:	锯齿锋刃碎片数
+# of Leviathan Scales:	利维坦鳞片数
+# of Life spent Recently:	近期消耗的生命
+# of Life spent in past 8s:	过去8秒消耗的生命
+# of Mana spent Recently:	近期消耗的魔力
+# of Mines Detonated Recently:	近期引爆地雷数
+# of Mines per throw:	每次投掷地雷数
+# of Minions in your Presence:	周围召唤物数
+# of Nearby Allies:	附近友军数
+# of Nearby Bleeding Enemies:	附近流血敌人数
+# of Nearby Corpses:	附近尸体数
+# of Nearby Non-Golem Minions:	附近非魔像召唤物数
+# of Non-Instant Spells Cast Recently:	近期施放非瞬发法术次数
+# of Non-Shocked Enemies Shocked  Recently:	近期首次感电敌人数
+# of Overlapping Beams:	重叠光束数
+# of Overlapping Pods:	重叠孢囊数
+# of Overlapping Spikes:	重叠尖刺数
+# of Poison on You:	自身中毒层数
+# of Poisons applied Recently:	近期施加中毒次数
+# of Poisons on enemy (if not average):	敌人中毒层数（非平均）
+# of Power Charges (if not maximum):	暴击球数（未满）
+# of Rampage Kills:	横冲直撞击杀数
+# of Recently Applied Ailments:	近期施加的异常状态数
+# of Rupture stacks?	破裂层数
+# of Sacrificial Flames:	祭祀之火数
+# of Scavenged Plating Stacks:	装甲回收层数
+# of Shocked Enemies Killed Recently:	近期击杀感电敌人数
+# of Shotgunning Projectiles:	同时命中同一目标的投射物数
+# of Siphoning Charges (if not maximum):	汲取充能数（未满）
+# of Skills Used Recently:	近期使用技能数
+# of Soul Eater Stacks:	噬魂层数
+# of Spider's Web Stacks:	蛛网层数
+# of Spiders:	蜘蛛数
+# of Spirit Charges:	精魂充能数
+# of Summoned Minions (if not maximum):	召唤物数（未满）
+# of Summoned Totems (if not maximum):	召唤图腾数（未满）
+# of Tailwind Stacks:	顺风层数
+# of Traps Triggered Recently:	近期触发陷阱数
+# of Traps per throw:	每次投掷陷阱数
+# of Trauma Stacks:	创伤层数
+# of Virulence Stacks:	毒力层数
+# of Warcries Used Recently:	近期战吼次数
+# of Whirlwind Stages:	旋风阶段数
+# of Wind Dancer Stacks:	风舞者层数
+# of Withered Stacks on you:	自身凋零层数
+# of Withered Stacks:	凋零层数
+# of active Brands:	生效烙印数
+# of linked Targets:	连接目标数
+# of nearby Enemies:	附近敌人数
+# of nearby Rare or Unique Enemies:	附近稀有或传奇敌人数
+# of seconds Affected by a Warcry Buff:	战吼增益生效秒数
+# of seconds since Inevitable Crit:	距上次必定暴击的秒数
+# of seconds stationary:	静止秒数
+# of times Skill has Chained:	技能已连锁次数
+# of times Skill has Forked:	技能已分叉次数
+# of times Skill has Pierced:	技能已穿透次数
+# of times Stunned Recently:	近期被晕眩次数
+# of times you have been Hit Recently:	近期被击中次数
+#% of Curse Expired on enemy:	敌人诅咒已过时间比例
+% Wave of Conviction duration expired:	定罪波已过时间比例
+% chance for second proj to hit:	第二个投射物击中率
+0%	0%
+10%	10%
+100% Delirious	100%亢奋
+20%	20%
+20% Delirious	20%亢奋
+30%	30%
+40%	40%
+40% Delirious	40%亢奋
+60% Delirious	60%亢奋
+80% Delirious	80%亢奋
+Absolution: Count skill damage once	赦罪：技能伤害仅计一次
+Acolyte's Unravelling:	侍僧的瓦解
+Act 1 (0%)	第1幕（0%）
+Act 2 (-10%)	第2幕（-10%）
+Act 3 (-20%)	第3幕（-20%）
+Act 4 (-30%)	第4幕（-30%）
+Act 5 (-40%)	第5幕（-40%）
+Act 6 (-50%)	第6幕（-50%）
+Additional Decay inflicted per second:	每秒额外施加的朽坏
+Adhesive Grenades:	黏性手雷
+Ailment calculation mode:	异常状态计算模式
+Amount of Rage Sacrificed (if not maximum):	献祭怒火量（未满）
+Arc:	电弧
+Arcane Cloak:	奥术披风
+Are you Bleeding?	自身流血
+Are you Blinded?	自身致盲
+Are you Brittle?	自身脆弱
+Are you Burning?	自身燃烧
+Are you Channelling?	正在引导
+Are you Chilled?	自身冰缓
+Are you Elusive?	自身处于灵巧状态
+Are you Focused?	正在专注
+Are you Frozen?	自身冻结
+Are you Ignited?	自身点燃
+Are you Immune to Curses?	免疫诅咒
+Are you Insane?	自身陷入疯狂
+Are you Leeching Energy Shield?	正在偷取能量护盾
+Are you Leeching Life?	正在偷取生命
+Are you Leeching Mana?	正在偷取魔力
+Are you Leeching?	正在偷取
+Are you Poisoned?	自身中毒
+Are you Readied?	自身就绪
+Are you Sacrificing?	正在献祭
+Are you Sapped?	自身衰弱
+Are you Scorched?	自身灼烧
+Are you Shocked?	自身感电
+Are you Sprinting?	正在疾跑
+Are you Unbound?	处于解放状态
+Are you always moving?	始终移动
+Are you always on Full Energy Shield?	始终满能量护盾
+Are you always on Full Life?	始终满生命
+Are you always on Full Mana?	始终满魔力
+Are you always on High Mana?	始终高魔力
+Are you always on Low Energy Shield?	始终低能量护盾
+Are you always on Low Life?	始终低生命
+Are you always on Low Mana?	始终低魔力
+Are you animating Lingering Blades?	正在幻化残留刀刃
+Are you in Demon Form?	处于走火入魔形态
+Are you in Her Embrace?	处于她的拥抱中
+Are you in Stealth?	处于潜行状态
+Are you in a Bloodstorm?	处于血暴中
+Are you in a Sandstorm?	处于沙暴中
+Are you in dodge roll?	正在翻滚闪避
+Are you missing Runic Ward?	缺少符文守护
+Are you on Burning Ground?	站在燃烧地面
+Are you on Caustic Ground?	站在腐蚀地面
+Are you on Chilled Ground?	站在冰缓地面
+Are you on Consecrated Ground?	站在奉献地面
+Are you on Fungal Ground?	站在真菌地面
+Are you on Ignited Ground?	站在点燃地面
+Are you on Shocked Ground?	站在感电地面
+Are you on a Leyline?	位于地脉上
+Are you on low Runic Ward?	符文守护较低
+Are you out of Life Flask uses?	生命药剂已无可用次数
+Are you surrounded?	处于被包围状态
+Are your Minions always on Full Life?	召唤物始终满生命
+Area of Effect	范围效果
+Armour calculation mode:	护甲计算模式
+Aspect of the Avian:	飞羽祝福
+Aspect of the Cat:	猫之祝福
+Aspect of the Crab:	蟹之祝福
+Aspect of the Spider:	蛛之祝福
+Augyre rotating buff:	奥伽的轮转增益
+Average	平均值
+Banner Skills:	旗帜技能
+Banner Valour:	旗帜英勇值
+Base	基础
+Blade Vortex blade count:	飞刃风暴刀刃数
+Bladestorm:	剑刃风暴
+Blocked a Hit from a Unique enemy in the past 10s?	过去10秒格挡过传奇敌人的击中
+Blood Sacrament:	鲜血圣礼
+Blood Stance	血姿态
+Boosted calc mode:	增幅计算模式
+Boss Skill Preset	首领技能预设
+Brand Skills:	烙印技能
+Burst	爆发
+Bypass CD?	跳过冷却时间
+Carrion Golem:	腐肉魔像
+Cast on Frostbolt?	对寒冰弹施放
+Chance To Ignore PDR Mode:	无视物理减伤几率模式
+Changed Stance in the last 1s?	过去1秒切换过姿态
+Changed Stance recently?	近期切换过姿态
+Channeling for # seconds:	引导秒数
+Chaos	混沌
+Charm Charges used per second:	每秒消耗的护符充能
+Chill + Shock + Ignite	冰缓、感电和点燃
+Chill Stacks	冰缓层数
+Chilling	冰缓
+Clash Support:	形势逆转辅助
+Cold	冰霜
+Cold Skill used Recently:	近期使用的冰霜技能
+Cold Snap:	霜暴
+Combo:	连击
+Conflux Buff:	汇流增益
+Consecrated Path of Endurance:	耐力之奉献之路
+Consumed 12 Steel Shards Recently?	近期消耗过12枚钢铁碎片
+Consumed Freeze	消耗冻结
+Consumed Ignite	消耗点燃
+Consumed Shock	消耗感电
+Consumed a corpse Recently?	近期消耗过尸体
+Consumed a corpse in the past 2s?	过去2秒消耗过尸体
+Consumed an Ailment?	消耗过异常状态
+Cooldown calculation mode:	冷却计算模式
+Count Skill Reservation towards eHP?	技能保留计入有效生命池
+Critical Weakness stacks:	暴击弱点层数
+Crits Only	仅暴击
+Cruelty:	残酷
+Current Energy Shield percentage:	当前能量护盾百分比
+Current Life %:	当前生命百分比
+Current Mana %:	当前魔力百分比
+Currently Shapeshifted?	当前处于变形状态
+Curse Duration Expired on enemy:	敌人诅咒已过时间
+Curse Expiration	诅咒到期
+Curse Replacement	替换诅咒
+Curse overlaps:	诅咒重叠数
+Custom Modifiers	自定义词缀
+Custom PvP Damage multiplier percent:	自定玩家对战伤害倍率百分比
+Cyclone Elemental Ground:	旋风斩元素地面
+Cyclone:	旋风斩
+Damage % (if not maximum):	伤害百分比（未达上限）
+Damage Over Time	持续伤害
+Damage mitigated:	已减免伤害
+Damage over Time	持续伤害
+Dark Pact:	暗夜契约
+Default	默认
+Defiance:	抗争
+Delirious Effect:	亢奋效果
+Demon Form:	走火入魔
+Demonflame Stacks	魔焰层数
+Did you Chill yourself?	曾对自己施加冰缓
+Disable EHP gain on block/suppress:	格挡或压制不增加有效生命池
+Disable Emperor's Vigilance Bypass	禁用帝王的警戒绕过护盾效果
+Disable Slashing Horror's Enrage:	禁用斩击恐兽的激怒
+Distance to enemy:	与敌人的距离
+Do you always have Energy Shield?	始终拥有能量护盾
+Do you have Adrenaline?	拥有肾上腺素
+Do you have Alchemist's Genius?	拥有炼金奇才
+Do you have Arcane Surge?	拥有秘术增强
+Do you have Avatar Of Fire?	拥有火之化身
+Do you have Chaotic Might?	拥有混沌之力
+Do you have Convergence?	拥有汇聚
+Do you have Divinity?	拥有神性
+Do you have Everlasting Sacrifice?	拥有永恒献祭
+Do you have Fanaticism?	拥有狂热
+Do you have Iron Reflexes?	拥有霸体
+Do you have Lifetap?	拥有赤炼
+Do you have Manastorm's Buff?	拥有魔暴增益
+Do you have Onslaught?	拥有猛攻
+Do you have Phasing?	拥有迷踪
+Do you have Quicksand Hourglass?	拥有迅时沙漏
+Do you have Soul Gain Prevention?	无法获取灵魂
+Do you have Unholy Might?	拥有不洁之力
+Do you have Vaal Arc's Lucky Buff?	拥有瓦尔电弧的幸运增益
+Do you have a Charm active?	有护符生效
+Do you have a Flask active?	有药剂生效
+Do you have a Life Flask active?	有生命药剂生效
+Do you have a Mana Flask active?	有魔力药剂生效
+Do you have a Totem summoned?	已召唤图腾
+Do you have no Runic Ward?	没有符文守护
+Do you use Blitz Charges?	使用闪电战充能
+Do you use Challenger Charges?	使用挑战者充能
+Do you use Endurance Charges?	使用耐力球
+Do you use Frenzy Charges?	使用狂怒球
+Do you use Ghost Shrouds?	使用幽灵护罩
+Do you use Power Charges?	使用暴击球
+Do you use Siphoning Charges?	使用汲取充能
+Do you wait for Max Seals?	等待封印叠满
+Do your Minions use Endur. Charges?	召唤物使用耐力球
+Do your Minions use Frenzy Charges?	召唤物使用狂怒球
+Do your Minions use Power Charges?	召唤物使用暴击球
+Do your hits always Heavy Stun?	击中必定造成重度晕眩
+Do your hits always Stun?	击中必定造成晕眩
+Do your minions have Chaotic Might?	召唤物拥有混沌之力
+Do your minions have Onslaught?	召唤物拥有猛攻
+Do your minions have Unholy Might?	召唤物拥有不洁之力
+Does enemy have Open Weakness?	敌人已暴露弱点
+Does the enemy always have Decay?	敌人始终处于朽坏状态
+Does the enemy have Energy Shield?	敌人拥有能量护盾
+Don't disable items	保留所有物品启用状态
+Doom Blast Trigger Source:	末日爆炸触发来源
+Doom on Hex:	咒术的厄运值
+Drain Ailments:	异常状态吸收
+EHP calc unlucky:	有效生命池计算采用不幸判定
+ES Recharge started past 2 seconds?	过去2秒开始护盾充能
+Effect of Blind (if not maximum):	致盲效果（未达上限）
+Effect of Brittle:	脆弱效果
+Effect of Chill:	冰缓效果
+Effect of Elusive (if not average):	灵巧效果（非平均）
+Effect of Sap:	衰弱效果
+Effect of Scorched:	灼烧效果
+Effect of Shock (if not maximum):	感电效果（未达上限）
+Eldritch Empowerment:	古神赋力
+Elemental Conflux Element:	元素汇流的元素类型
+Elemental Damage	元素伤害
+Elemental Discharge:	元素解放
+Elemental Overload	元素超载
+Elemental Resistance penalty:	元素抗性惩罚
+Embrace Madness:	拥抱疯狂
+Enable Anger Aura:	启用愤怒光环
+Enable Hatred Aura:	启用憎恨光环
+Enable Holy Relic's Boon Aura:	启用圣物的恩赐光环
+Enable Summoned Ursa's Rallying Cry:	启用召唤巨熊的激励战吼
+Enable Wrath Aura:	启用雷霆光环
+Enable buffs:	启用增益
+Enable curses:	启用诅咒
+Endgame (-60%)	终局（-60%）
+Enemy Base Armour:	敌人基础护甲
+Enemy Base Evasion:	敌人基础闪避
+Enemy Block Chance:	敌人格挡率
+Enemy Chaos Resistance:	敌人混沌抗性
+Enemy Cold Resistance:	敌人冰霜抗性
+Enemy Corpse Life:	敌人尸体生命
+Enemy Damage Type:	敌人伤害类型
+Enemy Fire Resistance:	敌人火焰抗性
+Enemy Level:	敌人等级
+Enemy Life % higher than Player?	敌人生命百分比高于玩家
+Enemy Lightning Resistance:	敌人闪电抗性
+Enemy Max Resistance is always 75%	敌人抗性上限始终为75%
+Enemy Open Weakness Presence?	周围敌人已暴露弱点
+Enemy Phys. Damage Reduction:	敌人物理伤害减免
+Enemy Skill Chaos Damage:	敌人技能混沌伤害
+Enemy Skill Cold Damage:	敌人技能冰霜伤害
+Enemy Skill Cold Pen:	敌人技能冰霜穿透
+Enemy Skill Fire Damage:	敌人技能火焰伤害
+Enemy Skill Fire Pen:	敌人技能火焰穿透
+Enemy Skill Lightning Damage:	敌人技能闪电伤害
+Enemy Skill Lightning Pen:	敌人技能闪电穿透
+Enemy Skill Physical Damage:	敌人技能物理伤害
+Enemy Skill Physical Overwhelm:	敌人技能镇压物理减伤
+Enemy Skill Roll Range %:	敌人技能数值范围百分比
+Enemy Stats	敌人属性
+Enemy affected by Hazard recently?	敌人近期受危害影响
+Enemy attack / cast time in ms:	敌人攻击或施法耗时（毫秒）
+Enemy critical strike chance:	敌人暴击率
+Enemy critical strike multiplier:	敌人暴击伤害倍率
+Enemy entered Presence Recently?	敌人近期进入周围范围
+Enemy exited Presence Recently?	敌人近期离开周围范围
+Enemy has Parry Debuff	敌人受到招架减益
+Enemy hit you with Cold Damage?	敌人用冰霜伤害击中你
+Enemy hit you with Fire Damage?	敌人用火焰伤害击中你
+Enemy hit you with Light. Damage?	敌人用闪电伤害击中你
+Enemy in Your Presence Duration	敌人处于你周围的时长
+Enemy radius:	敌人半径
+Enemy size preset:	敌人体型预设
+Enemy was Hit by Cold Damage?	敌人受到冰霜伤害击中
+Enemy was Hit by Fire Damage?	敌人受到火焰伤害击中
+Enemy was Hit by Light. Damage?	敌人受到闪电伤害击中
+Energy Shield Recharge started Recently?	近期开始能量护盾充能
+Eye of Winter gained Cold Damage:	凛冬之眼获得的冰霜伤害
+Eye of Winter gained Fire Damage:	凛冬之眼获得的火焰伤害
+Eye of Winter gained Lightning Damage:	凛冬之眼获得的闪电伤害
+Eye of Winter:	凛冬之眼
+Final (all hits use final)	终击（所有击中按终击计算）
+Final only	仅终击
+Fire	火焰
+Fire Skill used Recently:	近期使用的火焰技能
+Flame Wall:	烈焰之墙
+Flicker Strike:	闪现打击
+For Effective DPS	实际秒伤计算
+Fresh Meat:	鲜肉
+Frost Shield:	寒霜护盾
+Gained a Frenzy Charge Recently?	近期获得过狂怒球
+Gained a Power Charge Recently?	近期获得过暴击球
+Gamblesprint Movement Speed	博运步伐移动速度
+General	通用
+Glorious Madness Stacks	荣耀疯狂层数
+Greater Harbinger of Time:	高阶时间先驱
+Guard:	防护
+Guardian/Pinnacle Boss	守护者或巅峰首领
+Harbinger of Time:	时间先驱
+Has Ravenous consumed a corpse?	饥渴已消耗尸体
+Has Stealth broken Recently?	近期潜行被打破
+Has a Minion Died Recently?	近期有召唤物死亡
+Have you Active Blocked Recently?	近期主动格挡过
+Have you Attacked Recently?	近期攻击过
+Have you Blocked Recently?	近期格挡过
+Have you Blocked a Spell Recently?	近期格挡过法术
+Have you Blocked an Attack Recently?	近期格挡过攻击
+Have you Cast a Spell Recently?	近期施放过法术
+Have you Cast a Spell in the last second?	过去1秒施放过法术
+Have you Chilled an enemy Recently?	近期冰缓过敌人
+Have you Crit Recently?	近期造成过暴击
+Have you Crit in the past 8s?	过去8秒造成过暴击
+Have you Cursed an enemy Recently?	近期诅咒过敌人
+Have you Detonated a Mine Recently	近期引爆过地雷
+Have you Dodge Rolled Recently?	近期翻滚闪避过
+Have you Frozen an enemy Recently?	近期冻结过敌人
+Have you Hit Recently with Your Weapon?	近期用武器击中过
+Have you Hit Recently?	近期击中过
+Have you Hit with a Proj. Att. Recently?	近期用投射物攻击击中过
+Have you Hit with a Spell Recently?	近期用法术击中过
+Have you Ignited an enemy Recently?	近期点燃过敌人
+Have you Killed Recently?	近期有击杀
+Have you Killed in the last 3 Seconds?	过去3秒有击杀
+Have you Linked recently?	近期建立过连接
+Have you Melee Hit Recently?	近期近战击中过
+Have you Parried Recently?	近期招架过
+Have you Pinned an enemy Recently?	近期定身过敌人
+Have you Reloaded Recently?	近期装填过
+Have you Shattered an enemy Recently?	近期粉碎过敌人
+Have you Shocked an enemy Recently?	近期使敌人感电
+Have you Stunned an enemy Recently?	近期晕眩过敌人
+Have you Summoned a Totem Recently?	近期召唤过图腾
+Have you Suppressed Recently?	近期压制过法术
+Have you Triggered a Trap Recently?	近期触发过陷阱
+Have you Triggered a skill Recently?	近期触发过技能
+Have you been Crit Recently?	近期被暴击
+Have you been Hit Recently?	近期被击中
+Have you been Hit by an Attack Recently?	近期被攻击击中
+Have you been Stunned Recently?	近期被晕眩
+Have you been hit by Cold Recently?	近期受到冰霜击中
+Have you been hit by Fire Recently?	近期受到火焰击中
+Have you been hit by Light. Recently?	近期受到闪电击中
+Have you cast Dash Recently?	近期施放过冲刺
+Have you dealt a Non-Crit Recently?	近期有非暴击击中
+Have you stopped taking DoT recently?	近期停止承受持续伤害
+Have you taken Spell Damage Recently?	近期受到法术伤害
+Have you taken a Savage Hit Recently?	近期受到残暴打击
+Have you thrown a Trap or Mine Recently?	近期投掷过陷阱或地雷
+Have you used a Brand Skill recently?	近期使用过烙印技能
+Have you used a Cold Skill Recently?	近期使用过冰霜技能
+Have you used a Fire Skill Recently?	近期使用过火焰技能
+Have you used a Mark Recently?	近期使用过印记
+Have you used a Minion Skill Recently?	近期使用过召唤物技能
+Have you used a Movement Skill Recently?	近期使用过移动技能
+Have you used a Skill Recently?	近期使用过技能
+Have you used a Travel Skill Recently?	近期使用过位移技能
+Have you used a Vaal Skill Recently?	近期使用过瓦尔技能
+Have you used a Warcry Recently?	近期使用过战吼
+Have your Herald Skills Crit Recently?	捷技能近期造成过暴击
+Have your Minions Killed Recently?	召唤物近期有击杀
+Have your Minions been created Recently?	近期生成过召唤物
+Have your Skills Crit Recently?	技能近期造成过暴击
+Have your Totems Hit Recently?	图腾近期击中过
+Have your Totems Hit with a Spell Recently?	图腾近期用法术击中过
+Have your Totems Killed Recently?	图腾近期有击杀
+Heartstopper Mode:	凝心者模式
+Herald of Agony:	苦痛之捷
+Herald of Ash:	灰烬之捷
+Hex:	咒术
+Hexblast Replacement	魔蛊爆炸替换
+Highest damage type Override:	指定最高伤害类型
+Hit	击中
+Hoarfrost Stacks	白霜层数
+How many spells cast in the last 8 seconds?	过去8秒施放法术次数
+Huge	巨型
+Ice Nova:	冰霜新星
+Igniting	点燃
+Ignore Jewel Limits	忽略珠宝数量限制
+Ignore Skill Hit Damage?	忽略技能击中伤害
+Imminent Doom:	末日将至
+Impaled an enemy recently?	近期穿刺过敌人
+Incision Support:	创口辅助
+Include in Mana spent Recently?	计入近期魔力消耗
+Inexorable Critical Support:	无情暴击辅助
+Infusion consumed recently?	近期消耗过灌注
+Infusion:	灌注
+Initial effect	初始效果
+Intensify:	强化
+Into the Breach:	投身裂隙
+Is Avian's Flight active?	飞羽之翔生效
+Is Avian's Might active?	飞羽之力生效
+Is Banner Planted?	已插下旗帜
+Is Bastion of Hope active?	希望壁垒生效
+Is Blazing Critical active?	炽烈绝杀生效
+Is Cat's Agility active?	猫之敏捷生效
+Is Cat's Stealth active?	猫之隐匿生效
+Is Champion's Intimidate active?	冠军的威吓生效
+Is Embrace Madness active?	拥抱疯狂生效
+Is Fresh Meat active?	鲜肉生效
+Is Infusion active?	灌注生效
+Is Magmatic Strikes active?	熔岩打击生效
+Is Pendulum of Destruction active?	毁灭钟摆生效
+Is Physical Aegis depleted?	物理神盾耗尽
+Is Slipstream active?:	滑流生效
+Is a Companion in your Presence?	周围有同伴
+Is enemy Armour Broken?	敌人护甲已破坏
+Is the Bleed Aggravated?	流血已加剧
+Is the enemy Bleeding?	敌人流血
+Is the enemy Blinded?	敌人致盲
+Is the enemy Brittle?	敌人脆弱
+Is the enemy Burning?	敌人燃烧
+Is the enemy Chilled by your Hits?	敌人被你的击中冰缓
+Is the enemy Chilled?	敌人冰缓
+Is the enemy Critically Weak	敌人具有暴击弱点
+Is the enemy Crushed?	敌人被碾压
+Is the enemy Cursed?	敌人受到诅咒
+Is the enemy Dazed?	敌人目眩
+Is the enemy Debilitated?	敌人虚弱
+Is the enemy Electrocuted?	敌人触电
+Is the enemy Exposed to Cold?	敌人受到冰霜曝露
+Is the enemy Exposed to Fire?	敌人受到火焰曝露
+Is the enemy Exposed to Lightning?	敌人受到闪电曝露
+Is the enemy Frozen?	敌人冻结
+Is the enemy Heavy Stunned?	敌人重度晕眩
+Is the enemy Hindered?	敌人缓速
+Is the enemy Ignited?	敌人点燃
+Is the enemy Immobilised?	敌人无法移动
+Is the enemy Intimidated?	敌人受到威吓
+Is the enemy Isolated?	敌人孤立
+Is the enemy Maimed?	敌人瘫痪
+Is the enemy Moving?	敌人正在移动
+Is the enemy Pacified?	敌人被安抚
+Is the enemy Pinned?	敌人被定身
+Is the enemy Poisoned?	敌人中毒
+Is the enemy Rare?	敌人为稀有怪物
+Is the enemy Sapped?	敌人衰弱
+Is the enemy Scorched?	敌人灼烧
+Is the enemy Shocked?	敌人感电
+Is the enemy Stunned?	敌人晕眩
+Is the enemy Taunted?	敌人受到嘲讽
+Is the enemy Unnerved?	敌人受到恐惧
+Is the enemy a Boss?	敌人为首领
+Is the enemy at Close Range?	敌人在近距离内
+Is the enemy covered in Ash?	敌人被灰烬覆盖
+Is the enemy covered in Frost?	敌人被寒霜覆盖
+Is the enemy in RF or Scorching Ray:	敌人处于正义之火或灼热光线内
+Is the enemy in a Chilling area?	敌人处于冰缓区域
+Is the enemy in the Frost Shield area?	敌人位于寒霜护盾范围内
+Is the enemy in your Link beams?	敌人位于连接光束中
+Is the enemy marked with Signal Prey?	敌人已被猎物标记
+Is the enemy near you Linked target?	敌人靠近你的连接目标
+Is the enemy near you?	敌人在附近
+Is the enemy on Brittle Ground?	敌人站在脆弱地面
+Is the enemy on Chilled Ground?	敌人站在冰缓地面
+Is the enemy on Consecrated Ground?	敌人站在奉献地面
+Is the enemy on Full Life?	敌人满生命
+Is the enemy on Fungal Ground?	敌人站在真菌地面
+Is the enemy on Low Life?	敌人低生命
+Is the enemy on Profane Ground?	敌人站在亵渎地面
+Is the enemy on Sapped Ground?	敌人站在衰弱地面
+Is the enemy on Scorched Ground?	敌人站在灼烧地面
+Is the enemy on Shocked Ground?	敌人站在感电地面
+Is the hit an Opening Blow?	本次击中为开场一击
+Is the skill Empowered?	技能已强化
+Jagged Edge:	锯齿锋刃
+Killed a Rare or Unique enemy Recently?	近期击杀过稀有或传奇敌人
+Killed a Shocked enemy in the last 3 Seconds?	过去3秒击杀过感电敌人
+Killed a poisoned enemy in the last 2 Seconds?	过去2秒击杀过中毒敌人
+Killed a taunted enemy recently?	近期击杀过被嘲讽的敌人
+Killed enemy affected by your DoT Recently?	近期击杀过受你持续伤害的敌人
+Large	大型
+Last 25% of attached duration?	处于附着时长的最后25%
+Last 50% of attached duration?	处于附着时长的最后50%
+Leylines:	地脉
+Life regen calculation mode:	生命再生计算模式
+Lightning	闪电
+Lightning Infused?	已灌注闪电
+Lightning Skill used Recently:	近期使用的闪电技能
+Link Skills:	连接技能
+Linked To Minion?	已连接召唤物
+Lost a Non-Vaal Guard Skill buff recently?	近期失去过非瓦尔防护技能增益
+Lost an Endurance Charge in the past 8s?	过去8秒失去过耐力球
+Manabond:	魔力之绊
+Max Effect	最大效果
+Max Hit	最大击中
+Maximum	最大值
+Maximum effect	最大效果
+Meat Shield:	肉盾
+Medium	中型
+Melee	近战
+Minimum	最小值
+Minion Rage:	召唤物怒火
+Minion is Leeching Energy Shield?	召唤物正在偷取能量护盾
+Minion is always on Full Energy Shield?	召唤物始终满能量护盾
+Missing Unreserved Mana %:	未保留魔力缺失百分比
+Molten Shell:	熔岩护盾
+Momentum:	动量
+Monster Power:	怪物威力
+Moved 2m during Skill use?	使用技能时移动了2米
+Multi-part area skills:	多阶段范围技能
+No	否
+No summoned Totems in the past 2 seconds?	过去2秒没有召唤图腾
+None	无
+Number of times you've Blocked in the past 10s	过去10秒格挡次数
+Overkill damage:	溢出伤害
+Parry:	招架
+Perforate:	连环突刺
+Physical	物理
+Physical Aegis:	物理神盾
+Power of Culled Enemy?	被终结敌人的威力
+Predator:	掠食者
+Pride Aura Effect:	骄傲光环效果
+Pride:	骄傲
+Projectile	投射物
+Projectile Spell	投射物法术
+Projectile Travelled through?	投射物穿过的目标
+Purple Flames collected:	收集的紫焰数
+Pustule Damage Taken %:	脓疱承伤百分比
+Pustules:	脓疱
+PvP Tvalue override (ms):	指定玩家对战时间值（毫秒）
+Rage Vortex:	怒气漩涡
+Rage:	怒火
+Raise Spectre:	召唤灵体
+Raise Spiders:	召唤蜘蛛
+Raise Zombie:	魔卫复苏
+Random element mode:	随机元素模式
+Reaper Consumed recently?	收割者近期吞噬过
+Repeat Mode:	重复模式
+Reserved Nightguard:	已保留夜卫
+Resolute Technique	坚毅之心
+Resource gain calculation mode:	资源获取计算模式
+Rising Tempest:	风暴骤起
+Ruthless Support Mode:	无情辅助模式
+Sand Stance	沙姿态
+Sanguimancer Demon not on Low Life:	血术师恶魔未处于低生命
+Scavenged Plating:	装甲回收
+Scorch Stacks	灼烧层数
+Scorching Ray Totem stage count:	灼热光线图腾阶段数
+Seconds building Stoicism:	坚忍累积秒数
+Seconds of chill on enemy?	敌人冰缓秒数
+Seconds of freeze on enemy?	敌人冻结秒数
+Shapeshifted to animal recently?	近期变为兽形
+Shapeshifted to human recently?	近期变回人形
+Shock Stacks	感电层数
+Shocking	感电
+Shrapnel Ballista:	破片弩炮
+Sigil of Power:	威能法印
+Siphoning Trap:	虹吸陷阱
+Skeleton Life:	骷髅生命
+Skill Options	技能选项
+Skill is targeting the Branded enemy	技能以附着烙印的敌人为目标
+Small	小型
+Source rate for Intuitive Link	直觉连接的来源频率
+Spawned a corpse Recently?	近期生成过尸体
+Spear older than 0.5s?	长矛已存在超过0.5秒
+Spearfield:	枪林矛阵
+Spectral Wolf:	幽魂狼
+Spell	法术
+Spiraling Conspiracy:	螺旋阴谋
+Stages:	阶段数
+Stance Skills:	姿态技能
+Stance:	姿态
+Standard Boss	普通首领
+Steel Shards consumed:	消耗的钢铁碎片数
+Steel Skills:	钢铁技能
+Steel Wards:	钢铁防护层数
+Stoicism:	坚忍
+Storm Rain of the Conduit:	能量连接之风暴箭雨
+Storm Rain:	风暴箭雨
+Stunned while Casting Recently?	近期施法时被晕眩
+Summon Companion:	召唤同伴
+Summon Elemental Relic:	召唤元素圣物
+Summon Holy Relic:	召唤圣物
+Summon Lightning Golem:	召唤闪电魔像
+Summon Reaper:	召唤收割者
+Summoned Golem in past 10 Seconds?	过去10秒召唤过魔像
+Summoned Golem in past 8 Seconds?	过去8秒召唤过魔像
+Summoned Spectre in past 8 Seconds?	过去8秒召唤过灵体
+Summoned Zombie in past 8 Seconds?	过去8秒召唤过魔卫
+Taken Fire Damage from enemy Hit Recently?	近期被敌人击中并受到火焰伤害
+Taunted an enemy Recently?	近期嘲讽过敌人
+Thirst for Blood:	嗜血
+Time spent stationary	静止时长
+Tornado Shot:	龙卷射击
+Total Companion Life override:	指定同伴总生命
+Total Resonance Count:	共鸣总数
+Total Spectre Life override:	指定灵体总生命
+Total Totem Life:	图腾总生命
+Total Vaal Rejuvenation Totem Life:	瓦尔回春图腾总生命
+Total life pool of Sentinel of Radiance	辉光哨兵生命总量
+Toxic Rain:	腐蚀箭雨
+Trauma:	创伤
+Trinity:	三位一体
+Twister gained Cold Element:	旋龙获得冰霜元素
+Twister gained Fire Element:	旋龙获得火焰元素
+Twister gained Lightning Element:	旋龙获得闪电元素
+Twister:	旋龙
+Uber Pinnacle Boss	终极巅峰首领
+Unbound Avatar:	不羁化身
+Unhinge:	失控
+Unlucky	不幸
+Unravelling Bolt	瓦解电矢
+Unravelling Flame	瓦解火焰
+Unravelling Frost	瓦解寒霜
+Untyped	无类型
+Unwilling Offering:	不情愿的奉献
+Used a Life Flask in past 8 Seconds?	过去8秒使用过生命药剂
+Used a Mana Flask in past 8 Seconds?	过去8秒使用过魔力药剂
+Used a Skill from Ready Stance Recently?	近期在就绪姿态下使用过技能
+Used a Warcry in the past 8 seconds?	过去8秒使用过战吼
+Vaal Molten Shell:	瓦尔熔岩护盾
+Very Unlucky	极度不幸
+Vigilant Strike:	戒备打击
+Voltaxic Burst:	伏尔泰爆发
+Vortex:	旋涡
+Warcry Power:	战吼威力
+Warcry Skills:	战吼技能
+When In Combat	战斗中
+Whirlwind Buffs:	旋风增益
+Whirlwind Stages:	旋风阶段数
+Whirlwind gained Cold Element:	旋风获得冰霜元素
+Whirlwind gained Fire Element:	旋风获得火焰元素
+Whirlwind gained Lightning Element:	旋风获得闪电元素
+Wind Dancer:	风舞者

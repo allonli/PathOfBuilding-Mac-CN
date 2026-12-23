@@ -1,0 +1,597 @@
+# Accuracy Rating per # Intelligence	每 {2} 点智慧使命中值 {1}
+# Armour if you've Blocked Recently	若你近期格挡过，护甲 {1}
+# Chaos Damage taken per second	每秒承受 {1} 点混沌伤害
+# Life Regeneration per second per Socket filled	每填满一个插槽，每秒再生 {1} 点生命
+# Mana gained on Killing a Frozen Enemy	击败冻结敌人时获得的魔力 {1}
+# Mana per # Strength	每有 {2} 点力量，魔力 {1}
+# maximum Energy Shield per # Strength	每有 {2} 点力量，能量护盾上限 {1}
+# to # Added Attack Physical Damage per # Strength	每有 {3} 点力量，攻击附加 {1} 至 {2} 点物理伤害
+# to # Added Physical Damage with Attacks while holding a Shield	持盾时，攻击附加 {1} 至 {2} 点物理伤害
+# to # Fire Damage per Endurance Charge	每个耐力球提供 {1} 至 {2} 点火焰伤害
+# to # Fire Thorns damage per # maximum Life	每有 {3} 点生命上限，附加 {1} 至 {2} 点火焰荆棘伤害
+# to # Lightning Damage per Power Charge	每个暴击球提供 {1} 至 {2} 点闪电伤害
+# to Accuracy Rating while at Maximum Frenzy Charges	狂怒球达到上限时，命中值 {1}
+# to Armour per Endurance Charge	每个耐力球使护甲 {1}
+# to Evasion Rating while on Low Life	低生命时，闪避值 {1}
+# to Level of all Sword Skill Gems	所有剑类技能宝石等级 {1}
+# to Level of Despair Skills	绝望技能等级 {1}
+# to Level of Elemental Weakness Skills	元素要害技能等级 {1}
+# to Level of Enfeeble Skills	衰弱技能等级 {1}
+# to Level of Vulnerability Skills	脆弱技能等级 {1}
+# to Maximum Life per # Dexterity	每有 {2} 点敏捷，生命上限 {1}
+# to maximum number of Raised Zombies per # Strength	每有 {2} 点力量，复苏魔卫数量上限 {1}
+# to maximum number of Summoned Golems if you have # Primordial Items Socketed or Equipped	若已插入或装备 {2} 件起源物品，召唤的魔像数量上限 {1}
+# to Maximum Spirit Charges per Abyss Jewel affecting you	每有一颗影响你的深渊珠宝，精魂充能上限 {1}
+# to Spectre maximum Life	灵体生命上限 {1}
+# to Spirit while you have at least # Dexterity	敏捷至少为 {2} 点时，精魂 {1}
+# to Spirit while you have at least # Intelligence	智慧至少为 {2} 点时，精魂 {1}
+# to Spirit while you have at least # Strength	力量至少为 {2} 点时，精魂 {1}
+# to Stun Threshold per Socket filled	每填入一个插槽，晕眩阈值 {1}
+# Weapon Range per #% Quality	每有 {2}% 品质，武器范围 {1}
+#% additional Physical Damage Reduction during Effect	生效期间额外获得 {1}% 物理伤害减免
+#% additional Physical Damage Reduction per Frenzy Charge	每个狂怒球额外提供 {1}% 物理伤害减免
+#% additional Physical Damage Reduction per Power Charge	每个暴击球额外提供 {1}% 物理伤害减免
+#% chance for Enemies you Kill to Explode, dealing #% of their maximum Life as Physical Damage	你击杀的敌人有 {1}% 的几率爆炸，造成其最大生命 {2}% 的物理伤害
+#% chance to Avoid being Chilled during Onslaught	猛攻期间有 {1}% 的几率避免冰缓
+#% chance to Avoid being Ignited while on Low Life	低生命时有 {1}% 的几率避免被点燃
+#% chance to avoid being Stunned for each Herald Buff affecting you	每个影响你的捷增益使你有 {1}% 的几率避免晕眩
+#% chance to Avoid Elemental Ailments per Grand Spectrum	每颗聚光之石使你有 {1}% 的几率避免元素异常状态
+#% chance to Avoid Elemental Damage from Hits per Frenzy Charge	每个狂怒球使你有 {1}% 的几率避免击中造成的元素伤害
+#% chance to Avoid Projectiles while Phasing	迷踪期间有 {1}% 的几率避免投射物
+#% Chance to Block Attack Damage per Endurance Charge	每个耐力球使攻击伤害格挡率 {1}%
+#% Chance to Block Attack Damage per Frenzy Charge	每个狂怒球使攻击伤害格挡率 {1}%
+#% Chance to Block Attack Damage per Power Charge	每个暴击球使攻击伤害格挡率 {1}%
+#% Chance to Block Attack Damage when in Off Hand	装备在副手时，攻击伤害格挡率 {1}%
+#% Chance to Block Attack Damage while Dual Wielding Claws	双持爪时，攻击伤害格挡率 {1}%
+#% Chance to Block Attack Damage while not Cursed	未被诅咒时，攻击伤害格挡率 {1}%
+#% chance to Cause Poison on Critical Hit	暴击时有 {1}% 的几率使敌人中毒
+#% chance to deal Double Damage per # Strength	每 {2} 点力量使你有 {1}% 的几率造成双倍伤害
+#% chance to inflict Bleeding on Critical Hit	暴击时有 {1}% 的几率施加流血
+#% chance to inflict Withered with Hits against targets affected by Abyssal Wasting	击中受深渊耗散影响的目标时，有 {1}% 的几率施加死亡凋零
+#% chance to Shock Attackers for # seconds on Block	格挡时有 {1}% 的几率使攻击者感电 {2} 秒
+#% Critical Hit Chance per Power Charge	每个暴击球使暴击率 {1}%
+#% Global Critical Damage Bonus while you have no Frenzy Charges	没有狂怒球时，全局暴击伤害加成 {1}%
+#% increased Accuracy Rating per Frenzy Charge	每个狂怒球使命中值提高 {1}%
+#% increased Accuracy Rating when on Low Life	低生命时命中值提高 {1}%
+#% increased amount of Life Leeched if you've consumed a Frenzy Charge Recently	若你近期消耗过狂怒球，生命偷取量提高 {1}%
+#% increased amount of Mana Leeched if you've dealt a Critical Hit Recently	若你近期造成过暴击，魔力偷取量提高 {1}%
+#% increased Area Damage per # Devotion	每 {2} 点奉献使范围伤害提高 {1}%
+#% increased Area of Effect per # Intelligence	每 {2} 点智慧使效果范围提高 {1}%
+#% increased Area of Effect per # Rampage Kills	暴走期间每击杀 {2} 个敌人，效果范围提高 {1}%
+#% increased Area of Effect while Unarmed	徒手时效果范围提高 {1}%
+#% increased Area of Effect while you have no Frenzy Charges	没有狂怒球时，效果范围提高 {1}%
+#% increased Armour, Evasion and Energy Shield from Equipped Shield per # Devotion	每 {2} 点奉献使装备的盾牌提供的护甲、闪避值和能量护盾提高 {1}%
+#% increased Attack and Cast Speed if you've used a Movement Skill Recently	若你近期使用过移动技能，攻击和施法速度提高 {1}%
+#% increased Attack and Cast Speed per Endurance Charge	每个耐力球使攻击和施法速度提高 {1}%
+#% increased Attack and Cast Speed per Power Charge	每个暴击球使攻击和施法速度提高 {1}%
+#% increased Attack Critical Hit Chance while Dual Wielding	双持时攻击暴击率提高 {1}%
+#% increased Attack Damage per # Evasion Rating	每 {2} 点闪避值使攻击伤害提高 {1}%
+#% increased Attack Damage per # of the lowest of Armour and Evasion Rating	护甲和闪避值中较低的一项每有 {2} 点，攻击伤害提高 {1}%
+#% increased Attack Damage per Level	每级使攻击伤害提高 {1}%
+#% increased Attack Damage while not on Low Mana	非低魔力时攻击伤害提高 {1}%
+#% increased Attack Speed if you have Blocked Recently	若你近期格挡过，攻击速度提高 {1}%
+#% increased Attack Speed if you've dealt a Critical Hit Recently	若你近期造成过暴击，攻击速度提高 {1}%
+#% increased Attack Speed per # Spirit	每 {2} 点精魂使攻击速度提高 {1}%
+#% increased Attack Speed per #% Quality	每 {2}% 品质使攻击速度提高 {1}%
+#% increased Attack Speed when on Low Life	低生命时攻击速度提高 {1}%
+#% increased Attack Speed while on Full Mana	满魔力时攻击速度提高 {1}%
+#% increased Attack, Cast and Movement Speed during Effect	生效期间攻击、施法和移动速度提高 {1}%
+#% increased Attack, Cast and Movement Speed while you do not have Iron Reflexes	没有霸体时，攻击、施法和移动速度提高 {1}%
+#% increased Attributes per Socket filled	每使用一个插槽，属性提高 {1}%
+#% increased Bleeding Duration per # Intelligence	每 {2} 点智慧使流血持续时间延长 {1}%
+#% increased Brand Damage per # Devotion	每 {2} 点奉献使烙印伤害提高 {1}%
+#% increased Burning Damage if you've Ignited an Enemy Recently	若你近期点燃过敌人，燃烧伤害提高 {1}%
+#% increased Cast Speed per # Spirit	每 {2} 点精魂使施法速度提高 {1}%
+#% increased Cast Speed with Chaos Skills	混沌技能的施法速度提高 {1}%
+#% increased chance to inflict Ailments against Enemies affected by Abyssal Wasting	对受深渊耗散影响的敌人施加异常状态的几率提高 {1}%
+#% increased Chaos Damage for each Corrupted Item Equipped	每装备一件已腐化的物品，混沌伤害提高 {1}%
+#% increased Chaos Damage per # Intelligence from Allocated Passives in Radius	范围内已分配的天赋每提供 {2} 点智慧，混沌伤害提高 {1}%
+#% increased Chaos Damage per Level	每级使混沌伤害提高 {1}%
+#% increased Chill Duration on Enemies when in Off Hand	装备在副手时，对敌人施加的冰缓持续时间延长 {1}%
+#% increased Chill Duration on you	你受到的冰缓持续时间延长 {1}%
+#% increased Claw Physical Damage per # Dexterity Allocated in Radius	范围内每分配 {2} 点敏捷，爪的物理伤害提高 {1}%
+#% increased Claw Physical Damage when on Low Life	低生命时爪的物理伤害提高 {1}%
+#% increased Cold Damage if you have used a Fire Skill Recently	若你近期使用过火焰技能，冰霜伤害提高 {1}%
+#% increased Cold Damage per #% Chance to Block Attack Damage	每有 {2}% 的攻击伤害格挡几率，冰霜伤害提高 {1}%
+#% increased Cold Damage per #% Cold Resistance above #%	冰霜抗性超过 {3}% 的部分每有 {2}%，冰霜伤害提高 {1}%
+#% increased Cold Damage per Frenzy Charge	每个狂怒球使冰霜伤害提高 {1}%
+#% increased Cost Efficiency of Skills if you've consumed a Power Charge Recently	若你近期消耗过暴击球，技能消耗效能提高 {1}%
+#% increased Critical Damage Bonus if you've dealt a Non-Critical Hit Recently	若你近期造成过非暴击击中，暴击伤害加成提高 {1}%
+#% increased Critical Damage Bonus per Power Charge	每个暴击球使暴击伤害加成提高 {1}%
+#% increased Critical Hit Chance against Blinded Enemies	对致盲敌人的暴击率提高 {1}%
+#% increased Critical Hit Chance against Chilled Enemies	对冰缓敌人的暴击率提高 {1}%
+#% increased Critical Hit Chance against Enemies on Consecrated Ground during Effect	生效期间，对奉献地面上的敌人的暴击率提高 {1}%
+#% increased Critical Hit Chance against Enemies that are on Full Life	对满血敌人的暴击率提高 {1}%
+#% increased Critical Hit Chance if you haven't dealt a Critical Hit Recently	若你近期未造成暴击，暴击率提高 {1}%
+#% increased Critical Hit Chance per # Strength	每有 {2} 点力量，暴击率提高 {1}%
+#% increased Critical Hit Chance per #% Quality	每有 {2}% 的品质，暴击率提高 {1}%
+#% increased Critical Hit Chance per Endurance Charge	每个耐力球使暴击率提高 {1}%
+#% increased Critical Hit Chance per Frenzy Charge	每个狂怒球使暴击率提高 {1}%
+#% increased Critical Hit Chance per Grand Spectrum	每颗聚光之石使暴击率提高 {1}%
+#% increased Critical Hit Chance while holding a Shield	持盾时暴击率提高 {1}%
+#% increased Critical Hit Chance with arrows that Fork	分叉的箭矢暴击率提高 {1}%
+#% increased Critical Hit Chance with Axes	斧类武器的暴击率提高 {1}%
+#% increased Critical Hit Chance with Bows	弓的暴击率提高 {1}%
+#% increased Critical Hit Chance with Chaos Skills	混沌技能的暴击率提高 {1}%
+#% increased Critical Hit Chance with Claws	爪类武器的暴击率提高 {1}%
+#% increased Critical Hit Chance with Cold Skills	冰霜技能的暴击率提高 {1}%
+#% increased Critical Hit Chance with Elemental Skills	元素技能的暴击率提高 {1}%
+#% increased Critical Hit Chance with Fire Skills	火焰技能的暴击率提高 {1}%
+#% increased Critical Hit Chance with Lightning Skills	闪电技能的暴击率提高 {1}%
+#% increased Critical Hit Chance with Swords	剑类武器的暴击率提高 {1}%
+#% increased Critical Hit Chance with Traps	陷阱的暴击率提高 {1}%
+#% increased Critical Hit Chance with Two Handed Melee Weapons	双手近战武器的暴击率提高 {1}%
+#% increased Critical Hit Chance with Wands	法杖的暴击率提高 {1}%
+#% increased Damage for each Magic Item Equipped	每装备一件魔法物品，伤害提高 {1}%
+#% increased Damage if you Summoned a Golem in the past # seconds	若你在过去 {2} 秒内召唤过魔像，伤害提高 {1}%
+#% increased Damage if you've Frozen an Enemy Recently	若你近期冻结过敌人，伤害提高 {1}%
+#% increased Damage over Time per # maximum Life	每有 {2} 点生命上限，持续伤害提高 {1}%
+#% increased Damage per # Dexterity	每有 {2} 点敏捷，伤害提高 {1}%
+#% increased Damage per Frenzy Charge with Hits against Enemies on Low Life	每个狂怒球使你对低血敌人的击中伤害提高 {1}%
+#% increased Damage per Power Charge with Hits against Enemies on Low Life	每个暴击球使你对低血敌人的击中伤害提高 {1}%
+#% increased Damage per Power Charge with Hits against Enemies that are on Full Life	每个暴击球使你对满血敌人的击中伤害提高 {1}%
+#% increased Damage taken	受到的伤害提高 {1}%
+#% increased Damage taken if you've taken a Savage Hit Recently	若你近期受到过残暴打击，受到的伤害提高 {1}%
+#% increased Damage taken while on Full Energy Shield	能量护盾全满时，受到的伤害提高 {1}%
+#% increased Damage while Channelling	吟唱时伤害提高 {1}%
+#% increased Damage with Claws	爪类武器的伤害提高 {1}%
+#% increased Damage with Claws while on Low Life	低血时爪类武器的伤害提高 {1}%
+#% increased Damage with Unarmed Attacks against Bleeding Enemies	徒手攻击对流血敌人的伤害提高 {1}%
+#% increased Decay inflicted per # maximum Life	每有 {2} 点生命上限，施加的腐蚀提高 {1}%
+#% increased Effect of Jewel Socket Passive Skills containing Corrupted Magic Jewels	镶有已腐化魔法珠宝的珠宝插槽天赋效果提高 {1}%
+#% increased Effect of Jewel Socket Passive Skills containing Corrupted Rare Jewels	镶有已腐化稀有珠宝的珠宝插槽天赋效果提高 {1}%
+#% increased effect of Non-Curse Auras per # Devotion	每有 {2} 点奉献，非诅咒光环的效果提高 {1}%
+#% increased Elemental Damage if you've Killed a Cursed Enemy Recently	若你近期击败过受诅咒的敌人，元素伤害提高 {1}%
+#% increased Elemental Damage per # Devotion	每有 {2} 点奉献，元素伤害提高 {1}%
+#% increased Elemental Damage per Frenzy Charge	每个狂怒球使元素伤害提高 {1}%
+#% increased Elemental Damage per Level	每级使元素伤害提高 {1}%
+#% increased Energy Shield per # Strength	每有 {2} 点力量，能量护盾提高 {1}%
+#% increased Energy Shield Recharge Rate during any Flask Effect	任意药剂生效期间，能量护盾充能速率提高 {1}%
+#% increased Energy Shield Recharge Rate per # Strength	每有 {2} 点力量，能量护盾充能速率提高 {1}%
+#% increased Energy Shield Recovery rate	能量护盾回复速率提高 {1}%
+#% increased Evasion Rating during Onslaught	猛攻期间，闪避值提高 {1}%
+#% increased Evasion Rating per # Dexterity Allocated in Radius	范围内已分配的敏捷每有 {2} 点，闪避值提高 {1}%
+#% increased Evasion Rating while Phasing	迷踪期间，闪避值提高 {1}%
+#% increased Fire Damage if you have used a Cold Skill Recently	若你近期使用过冰霜技能，火焰伤害提高 {1}%
+#% increased Fire Damage per # Strength	每有 {2} 点力量，火焰伤害提高 {1}%
+#% increased Fire Damage taken	受到的火焰伤害提高 {1}%
+#% increased Global Critical Hit Chance per Level	每级使全局暴击率提高 {1}%
+#% increased Global Critical Hit Chance when in Main Hand	装备在主手时，全局暴击率提高 {1}%
+#% increased Global Damage	全局伤害提高 {1}%
+#% increased Global Physical Damage while Frozen	被冻结时，全局物理伤害提高 {1}%
+#% increased Golem Damage for each Type of Golem you have Summoned	你召唤的魔像每有一种，魔像伤害提高 {1}%
+#% increased Herald of Ice Damage	寒冰之捷的伤害提高 {1}%
+#% increased Immobilisation buildup against targets affected by Abyssal Wasting	对受深渊耗散影响的目标造成的不可移动积蓄提高 {1}%
+#% increased Intelligence for each Unique Item Equipped	每装备一件传奇物品，智慧提高 {1}%
+#% increased Intelligence Requirement	智慧需求提高 {1}%
+#% increased Life Regeneration rate while Surrounded	被包围时，生命再生速率提高 {1}%
+#% increased Light Radius during Effect	生效期间，照亮范围提高 {1}%
+#% increased Lightning Damage per # Intelligence	每有 {2} 点智慧，闪电伤害提高 {1}%
+#% increased Lightning Damage per #% Lightning Resistance above #%	闪电抗性超过 {3}% 的部分每有 {2}%，闪电伤害提高 {1}%
+#% increased Lightning Damage taken	受到的闪电伤害提高 {1}%
+#% increased Magnitude of Ignite against Frozen enemies	对冻结敌人造成的点燃强度提高 {1}%
+#% increased Magnitude of Non-Damaging Ailments you inflict per # Devotion	每有 {2} 点奉献，你施加的非伤害型异常状态强度提高 {1}%
+#% increased Magnitude of Poison you inflict while Poisoned	中毒时，你造成的中毒强度提高 {1}%
+#% increased Magnitude of Poison you inflict with Critical Hits	你通过暴击造成的中毒强度提高 {1}%
+#% increased Mana Cost Efficiency of Attacks if you've used a Mana Flask in the past # seconds	若你在过去 {2} 秒内使用过魔力药剂，攻击的魔力消耗效能提高 {1}%
+#% increased Mana Regeneration Rate while Surrounded	被包围时，魔力再生速率提高 {1}%
+#% increased Mana Reservation Efficiency of Skills per # total Attributes	总属性每有 {2} 点，技能的魔力保留效能提高 {1}%
+#% increased Maximum Life per Socket filled	每填满一个插槽，生命上限提高 {1}%
+#% increased Maximum Mana per Socket filled	每填满一个插槽，魔力上限提高 {1}%
+#% increased Melee Critical Hit Chance	近战暴击率提高 {1}%
+#% increased Melee Damage against Bleeding Enemies	对流血敌人的近战伤害提高 {1}%
+#% increased Melee Damage against Frozen Enemies	对冻结敌人的近战伤害提高 {1}%
+#% increased Melee Damage against Ignited Enemies	对点燃敌人的近战伤害提高 {1}%
+#% increased Melee Damage against Shocked Enemies	对感电敌人的近战伤害提高 {1}%
+#% increased Melee Damage per Endurance Charge	每个耐力球使近战伤害提高 {1}%
+#% increased Melee Physical Damage per # Dexterity	每有 {2} 点敏捷，近战物理伤害提高 {1}%
+#% increased Melee Physical Damage with Unarmed Attacks	徒手攻击的近战物理伤害提高 {1}%
+#% increased Minion Attack and Cast Speed per # Devotion	每有 {2} 点奉献，召唤生物的攻击和施法速度提高 {1}%
+#% increased Minion Attack Speed per # Dexterity	每有 {2} 点敏捷，召唤生物的攻击速度提高 {1}%
+#% increased Minion Movement Speed per # Dexterity	每有 {2} 点敏捷，召唤生物的移动速度提高 {1}%
+#% increased Movement Speed if you've used a Warcry Recently	若你近期使用过战吼，移动速度提高 {1}%
+#% increased Movement Speed per # Evasion Rating, up to #%	每有 {2} 点闪避值，移动速度提高 {1}%，最多提高 {3}%
+#% increased Movement Speed per Endurance Charge	每个耐力球使移动速度提高 {1}%
+#% increased Movement Speed per Power Charge	每个暴击球使移动速度提高 {1}%
+#% increased Movement Speed while affected by an Ailment	受到异常状态影响时，移动速度提高 {1}%
+#% increased Movement Speed while Bleeding	流血时，移动速度提高 {1}%
+#% increased Movement Speed while Cursed	受到诅咒时，移动速度提高 {1}%
+#% increased Movement Speed while Ignited	被点燃时，移动速度提高 {1}%
+#% increased Movement Speed while on Full Energy Shield	能量护盾全满时，移动速度提高 {1}%
+#% increased Physical Attack Damage while Dual Wielding	双持时，攻击物理伤害提高 {1}%
+#% increased Physical Damage Over Time per # Dexterity	每有 {2} 点敏捷，物理持续伤害提高 {1}%
+#% increased Physical Damage per Endurance Charge	每个耐力球使物理伤害提高 {1}%
+#% increased Physical Damage taken while moving	移动时受到的物理伤害提高 {1}%
+#% increased Physical Damage with Axes	斧类武器的物理伤害提高 {1}%
+#% increased Physical Damage with Ranged Weapons	远程武器的物理伤害提高 {1}%
+#% increased Poison Duration if you have at least # Intelligence	若你至少有 {2} 点智慧，中毒持续时间提高 {1}%
+#% increased Poison Duration per Power Charge	每个暴击球使中毒持续时间提高 {1}%
+#% increased Projectile Attack Damage per # Accuracy Rating	每有 {2} 点命中值，投射物攻击伤害提高 {1}%
+#% increased Quantity of Items Dropped by Slain Frozen Enemies	击败冻结敌人时，掉落的物品数量提高 {1}%
+#% increased Quantity of Items Dropped by Slain Normal Enemies	击败普通敌人时，掉落的物品数量提高 {1}%
+#% increased Quantity of Items found during Effect	生效期间，找到的物品数量提高 {1}%
+#% increased Quantity of Items found when on Low Life	低血时，找到的物品数量提高 {1}%
+#% increased Quantity of Items found with a Magic Item Equipped	装备魔法物品时，找到的物品数量提高 {1}%
+#% increased Rarity of Items Dropped by Frozen Enemies	冻结敌人掉落的物品稀有度提高 {1}%
+#% increased Rarity of Items Dropped by Slain Magic Enemies	击败魔法敌人时，掉落的物品稀有度提高 {1}%
+#% increased Rarity of Items Dropped by Slain Shocked Enemies	击败感电敌人时，掉落的物品稀有度提高 {1}%
+#% increased Rarity of Items found per # Rampage Kills	暴走期间每击败 {2} 名敌人，找到的物品稀有度提高 {1}%
+#% increased Rarity of Items found per Socket filled	每填满一个插槽，找到的物品稀有度提高 {1}%
+#% increased Rarity of Items found with a Normal Item Equipped	装备普通物品时，找到的物品稀有度提高 {1}%
+#% increased Skeleton Attack Speed	骷髅的攻击速度提高 {1}%
+#% increased Skeleton Cast Speed	骷髅的施法速度提高 {1}%
+#% increased Skeleton Duration	骷髅持续时间延长 {1}%
+#% increased Skeleton Movement Speed	骷髅的移动速度提高 {1}%
+#% increased Slowing Potency of Debuffs on You	身上减益的减速强度提高 {1}%
+#% increased Spell Damage if you've dealt a Critical Hit in the past # seconds	若你在过去 {2} 秒内造成过暴击，法术伤害提高 {1}%
+#% increased Spell Damage per # Maximum Life	每有 {2} 点生命上限，法术伤害提高 {1}%
+#% increased Spell Damage per #% Chance to Block Attack Damage	每有 {2}% 的攻击伤害格挡几率，法术伤害提高 {1}%
+#% increased Spell Damage per Level	每级使法术伤害提高 {1}%
+#% increased Spell Damage taken when on Low Mana	低魔时，受到的法术伤害提高 {1}%
+#% increased Spell Damage while no Mana is Reserved	未保留魔力时，法术伤害提高 {1}%
+#% increased Spell Damage while Shocked	感电时，法术伤害提高 {1}%
+#% increased Stun Duration on you	你受到的晕眩持续时间提高 {1}%
+#% increased Thorns damage if you've consumed an Endurance Charge Recently	若你近期消耗过耐力球，荆棘伤害提高 {1}%
+#% increased Totem Damage per # Devotion	每有 {2} 点奉献，图腾伤害提高 {1}%
+#% increased Totem Damage per Curse on you	你身上每有一个诅咒，图腾伤害提高 {1}%
+#% increased Totem Life per # Strength Allocated in Radius	范围内已分配的力量每有 {2} 点，图腾生命提高 {1}%
+#% increased Trap Trigger Area of Effect	陷阱的触发范围提高 {1}%
+#% increased Vaal Skill Critical Hit Chance	瓦尔技能的暴击率提高 {1}%
+#% increased Vaal Skill Effect Duration	瓦尔技能的效果持续时间提高 {1}%
+#% increased Weapon Damage per # Strength	每 {2} 点力量使武器伤害提高 {1}%
+#% Life Recovery from Flasks also applies to Runic Ward	药剂提供的生命回复有 {1}% 也作用于符文结界
+#% more damage taken while Cursed	受到诅咒时，受到的伤害总增 {1}%
+#% more damage taken while on Low Life	低生命时承受的伤害总增 {1}%
+#% more Damage with Arrow Hits at Close Range	近距离箭矢击中伤害总增 {1}%
+#% more Damage with Arrow Hits at Close Range while you have Iron Reflexes	拥有霸体时，近距离箭矢击中伤害总增 {1}%
+#% more Stun Buildup with Lightning Damage	闪电伤害造成的晕眩积蓄总增 {1}%
+#% of Cold Damage from Hits taken as Fire Damage	击中所受冰霜伤害的 {1}% 以火焰伤害承受
+#% of Damage is taken from Mana before Life if you've used a Mana Flask in the past # seconds	若过去 {2} 秒内使用过魔力药剂，受到的伤害有 {1}% 优先从魔力扣除，再扣除生命
+#% of Damage is taken from Mana before Life while not on Low Mana	未处于低魔状态时，受到的伤害有 {1}% 优先从魔力扣除，再扣除生命
+#% of Elemental damage from Hits taken as Physical damage	击中所受元素伤害的 {1}% 以物理伤害承受
+#% of Life Leeched from targets affected by Abyssal Wasting is Instant	从受深渊耗散影响的目标偷取的生命有 {1}% 立即回复
+#% of Lightning Damage from Hits taken as Fire Damage	击中所受闪电伤害的 {1}% 以火焰伤害承受
+#% of Mana Leeched from targets affected by Abyssal Wasting is Instant	从受深渊耗散影响的目标偷取的魔力有 {1}% 立即回复
+#% of Physical Damage Converted to Chaos Damage per Level	每级将 {1}% 的物理伤害转化为混沌伤害
+#% of your current Energy Shield is added to your Armour for determining your Physical Damage Reduction from Armour	计算护甲提供的物理伤害减免时，将当前能量护盾的 {1}% 加到护甲上
+#% reduced Area of Effect for Attacks	攻击的效果范围缩小 {1}%
+#% reduced Attack and Cast Speed per Frenzy Charge	每个狂怒球使攻击和施法速度降低 {1}%
+#% reduced Attack Damage while Surrounded	被包围时，攻击伤害降低 {1}%
+#% reduced Cast Speed if you've dealt a Critical Hit Recently	若近期造成过暴击，施法速度降低 {1}%
+#% reduced Cost Efficiency	消耗效率降低 {1}%
+#% reduced Critical Damage Bonus if you've consumed a Power Charge Recently	若近期消耗过暴击球，暴击伤害加成降低 {1}%
+#% reduced effect of Chill and Shock on you	你受到的冰缓和感电效果降低 {1}%
+#% reduced Elemental Ailment Duration on you per # Devotion	每有 {2} 点奉献，你身上的元素异常状态持续时间降低 {1}%
+#% reduced Elemental Damage taken from Hits per Endurance Charge	每个耐力球使你受到的击中元素伤害降低 {1}%
+#% reduced Endurance Charge Duration	耐力球持续时间降低 {1}%
+#% reduced Endurance, Frenzy and Power Charge Duration	耐力球、狂怒球和暴击球的持续时间降低 {1}%
+#% reduced Mana Cost of Minion Skills	召唤物技能的魔力消耗降低 {1}%
+#% reduced Mana Cost of Skills per # Devotion	每有 {2} 点奉献，技能的魔力消耗降低 {1}%
+#% reduced Mana Cost of Skills when on Low Life	低生命时，技能的魔力消耗降低 {1}%
+#% reduced maximum number of Raised Zombies	复苏魔卫的数量上限降低 {1}%
+#% reduced Movement Speed when on Low Life	低生命时移动速度降低 {1}%
+#% reduced Movement Speed while Cursed	被诅咒时移动速度降低 {1}%
+#% reduced Physical Damage taken over time	受到的持续物理伤害降低 {1}%
+#% reduced Power Charge Duration	暴击球持续时间缩短 {1}%
+#% reduced Skeleton Duration	骷髅持续时间降低 {1}%
+#% reduced Totem Duration	图腾持续时间降低 {1}%
+#% reduced Totem Life	图腾生命降低 {1}%
+#% reduced Trap Duration	陷阱持续时间降低 {1}%
+#% slower start of Energy Shield Recharge during any Flask Effect	任意药剂生效期间，能量护盾开始充能的速度减慢 {1}%
+#% to all Elemental Resistances per # Devotion	每有 {2} 点奉献，所有元素抗性 {1}%
+#% to all Elemental Resistances while on Low Life	低生命时，所有元素抗性 {1}%
+#% to all maximum Elemental Resistances during Effect	效果持续期间，所有元素抗性上限 {1}%
+#% to all Maximum Elemental Resistances if you have at least # Red, Green and Blue Support Gems Socketed	若插入的红色、绿色和蓝色辅助宝石各至少有 {2} 颗，所有元素抗性上限 {1}%
+#% to all maximum Resistances while you have no Endurance Charges	没有耐力球时，所有抗性上限 {1}%
+#% to all Resistances for each Corrupted Item Equipped	每装备一件已腐化的物品，所有抗性 {1}%
+#% to Block Chance while holding a Focus	手持法器时，格挡率 {1}%
+#% to Cold Resistance when Socketed with a Green Gem	插入绿色宝石时，冰霜抗性 {1}%
+#% to Cold Resistance while affected by Herald of Ice	受寒冰之捷影响时，冰霜抗性 {1}%
+#% to Critical Damage Bonus per #% Chance to Block Attack Damage	每有 {2}% 的攻击伤害格挡率，暴击伤害加成 {1}%
+#% to Critical Damage Bonus while Dual Wielding	双持时，暴击伤害加成 {1}%
+#% to Critical Damage Bonus with Axes	使用斧时，暴击伤害加成 {1}%
+#% to Critical Damage Bonus with Chaos Skills	混沌技能的暴击伤害加成 {1}%
+#% to Critical Damage Bonus with Claws	使用爪时，暴击伤害加成 {1}%
+#% to Critical Damage Bonus with Cold Skills	冰霜技能的暴击伤害加成 {1}%
+#% to Critical Damage Bonus with Elemental Skills	元素技能的暴击伤害加成 {1}%
+#% to Critical Damage Bonus with Fire Skills	火焰技能的暴击伤害加成 {1}%
+#% to Critical Damage Bonus with Lightning Skills	闪电技能的暴击伤害加成 {1}%
+#% to Critical Damage Bonus with Swords	使用剑时，暴击伤害加成 {1}%
+#% to Critical Damage Bonus with Traps	陷阱的暴击伤害加成 {1}%
+#% to Critical Damage Bonus with Wands	使用法杖时，暴击伤害加成 {1}%
+#% to Critical Hit Chance against Enemies on Consecrated Ground during Effect	效果持续期间，对奉献地面上的敌人的暴击率 {1}%
+#% to Elemental Resistances during Effect	效果持续期间，元素抗性 {1}%
+#% to Fire Resistance when Socketed with a Red Gem	插入红色宝石时，火焰抗性 {1}%
+#% to Lightning Resistance when Socketed with a Blue Gem	插入蓝色宝石时，闪电抗性 {1}%
+#% to Lightning Resistance while affected by Herald of Thunder	受闪电之捷影响时，闪电抗性 {1}%
+#% to Maximum Effect of Shock	感电效果上限 {1}%
+#% to maximum Fire Resistance while affected by Herald of Ash	受灰烬之捷影响时，火焰抗性上限 {1}%
+#% to maximum Lightning Resistance while affected by Herald of Thunder	受闪电之捷影响时，闪电抗性上限 {1}%
+#% to Melee Critical Damage Bonus	近战暴击伤害加成 {1}%
+#% to Melee Critical Damage Bonus while holding a Shield	持盾时，近战暴击伤害加成 {1}%
+#% to Spell Critical Hit Chance	法术暴击率 {1}%
+#% to Vaal Skill Critical Damage Bonus	瓦尔技能的暴击伤害加成 {1}%
+Abyssal Wasting also applies #% to Cold Resistance	深渊耗散还使冰霜抗性 {1}%
+Abyssal Wasting also applies #% to Fire Resistance	深渊耗散还使火焰抗性 {1}%
+Abyssal Wasting also applies #% to Lightning Resistance	深渊耗散还使闪电抗性 {1}%
+Abyssal Wasting you inflict also prevents targets from dealing Critical Hits	你施加的深渊耗散还会使目标无法造成暴击
+Abyssal Wasting you inflict also prevents targets from inflicting Elemental Ailments	你施加的深渊耗散还会使目标无法施加元素异常状态
+Adds # maximum Lightning Damage to Attacks per # Dexterity Allocated in Radius	范围内每分配 {2} 点敏捷，攻击的闪电伤害上限附加 {1} 点
+Adds # to # Chaos Damage in Off Hand	副手附加 {1} 至 {2} 点混沌伤害
+Adds # to # Chaos Damage to Attacks while you have a Bestial Minion	拥有野兽召唤物时，攻击附加 {1} 至 {2} 点混沌伤害
+Adds # to # Cold Damage in Off Hand	副手附加 {1} 至 {2} 点冰霜伤害
+Adds # to # Cold Damage to Attacks per # Dexterity	每 {3} 点敏捷使攻击附加 {1} 至 {2} 点冰霜伤害
+Adds # to # Cold Damage to Unarmed Melee Hits	徒手近战击中附加 {1} 至 {2} 点冰霜伤害
+Adds # to # Cold Damage while you have Avian's Might	拥有飞羽之力时，附加 {1} 至 {2} 点冰霜伤害
+Adds # to # Fire Attack Damage per Buff on you	身上每个增益使攻击附加 {1} 至 {2} 点火焰伤害
+Adds # to # Fire Damage in Main Hand	主手附加 {1} 至 {2} 点火焰伤害
+Adds # to # Fire Spell Damage per Buff on you	身上每个增益使法术附加 {1} 至 {2} 点火焰伤害
+Adds # to # Lightning Damage for each Shocked Enemy you've Killed Recently	近期每击杀一个感电的敌人，附加 {1} 至 {2} 点闪电伤害
+Adds # to # Lightning Damage to Attacks with this Weapon per # Intelligence	每 {3} 点智慧使此武器的攻击附加 {1} 至 {2} 点闪电伤害
+Adds # to # Lightning Damage while you have Avian's Might	拥有飞羽之力时，附加 {1} 至 {2} 点闪电伤害
+Adds # to # Physical Damage per Endurance Charge	每个耐力球附加 {1} 至 {2} 点物理伤害
+Adds # to # Physical Damage to Attacks per # Dexterity	每 {3} 点敏捷使攻击附加 {1} 至 {2} 点物理伤害
+Adds # to # Physical Damage to Attacks while you have a Bestial Minion	拥有野兽召唤物时，攻击附加 {1} 至 {2} 点物理伤害
+Adds # to Maximum Life per # Intelligence Allocated in Radius	范围内每分配 {2} 点智慧，最大生命增加 {1} 点
+All Damage from Hits Contributes to Freeze Buildup	击中的所有伤害均可积蓄冻结
+Allies in your Presence gain added Attack Damage equal to #% of your main hand Weapon's damage	你周围的友军获得相当于你主手武器伤害 {1}% 的附加攻击伤害
+Arctic Armour has no Reservation	极地装甲无需保留
+Arrows deal #% increased Damage with Hits to Targets they Pierce	箭矢对其穿透的目标造成的击中伤害提高 {1}%
+Arrows gain Critical Damage Bonus as they travel farther, up to #% increased Critical Damage Bonus after # metres	箭矢飞行距离越远，暴击伤害加成越高，飞行 {2} 米后最多提高 {1}%
+Arrows Pierce all Targets	箭矢穿透所有目标
+Attacks Chain an additional time when in Main Hand	装备在主手时，攻击额外连锁一次
+Attacks fire # additional Projectiles	攻击额外发射 {1} 个投射物
+Attacks fire an additional Projectile	攻击额外发射一个投射物
+Attacks Gain #% of damage as Extra damage of a random Element	攻击获得相当于伤害 {1}% 的额外随机元素伤害
+Attacks have #% chance to inflict Bleeding when Hitting Cursed Enemies	攻击击中被诅咒的敌人时，有 {1}% 的几率施加流血
+Attacks used by Totems have #% increased Attack Speed per Summoned Totem	每召唤一个图腾，图腾的攻击速度提高 {1}%
+Attacks using your Weapons have Added Physical Damage equal to #% of the Accuracy Rating on the Weapon	武器攻击附加相当于该武器命中值 {1}% 的物理伤害
+Attacks with this Weapon deal # to # added Chaos Damage against Enemies affected by at least # Poisons	使用此武器攻击身上至少有 {3} 层中毒的敌人时，附加 {1} 至 {2} 点混沌伤害
+Bolts fired by Crossbow Attacks have #% chance to not expend Ammunition	弩攻击发射的弩箭有 {1}% 的几率不消耗弹药
+Bolts fired by Crossbow Attacks have #% chance to not expend Ammunition if you've Reloaded Recently	若你近期装填过弹药，弩攻击发射的弩箭有 {1}% 的几率不消耗弹药
+Bow Knockback at Close Range	弓攻击在近距离击退敌人
+Burning Enemies you kill have a #% chance to Explode, dealing a tenth of their maximum Life as Fire Damage	你击杀的燃烧敌人有 {1}% 的几率爆炸，造成其最大生命十分之一的火焰伤害
+Can Attack as though using a Quarterstaff while both of your hand slots are empty Unarmed Attacks that would use an Equipped Quarterstaff's damage have: Base Unarmed Physical damage replaced with damage based on their Skill Level #% more Attack Speed per # Item Evasion on Equipped Armour Items #% to Critical Hit Chance per # Item Energy Shield on Equipped Armour Items	双手空置时可视同持长杖攻击。原本使用长杖伤害的徒手攻击改为按技能等级计算基础物理伤害。装备的防具每有 {2} 点闪避值，攻击速度总增 {1}%，每有 {4} 点能量护盾，暴击率 {3}%
+Can roll Ring Modifiers	可出现戒指词缀
+Cannot be Stunned during Effect	生效期间无法被晕眩
+Cannot be Stunned when on Low Life	低生命时无法被晕眩
+Cannot Knock Enemies Back	无法击退敌人
+Cannot Leech Life from Critical Hits	暴击无法偷取生命
+Cannot Leech or Regenerate Mana	无法偷取或再生魔力
+Cannot Leech when on Low Life	低生命时无法偷取
+Catalysts can be applied to this item	可对此物品使用催化剂
+Channelling Skills deal #% increased Damage per # Devotion	每 {2} 点奉献使吟唱技能的伤害提高 {1}%
+Charms gain # charge per Second	咒符每秒获得 {1} 次充能
+Cold Exposure you inflict lowers Total Cold Resistance by an extra #%	你施加的冰霜曝露使总冰霜抗性额外降低 {1}%
+Cold Skills have #% chance to Poison on Hit	冰霜技能击中时有 {1}% 的几率使敌人中毒
+Conductivity has no Reservation if Cast as an Aura	导电作为光环施放时无需保留
+Counts as Dual Wielding	视为双持
+Creates Chilled Ground on Use	使用时制造冰缓地面
+Critical Hit chance for Attacks is #%	攻击暴击率为 {1}%
+Critical Hit Chance is increased by Overcapped Lightning Resistance	暴击率提高，幅度等同于超出上限的闪电抗性
+Critical Hits deal no Damage	暴击不造成伤害
+Culling Strike against Burning Enemies	对燃烧的敌人具有终结效果
+Deal no Non-Elemental Damage	只造成元素伤害
+Deal no Non-Physical Damage	只造成物理伤害
+Elemental Weakness has no Reservation if Cast as an Aura	元素要害作为光环施放时无需保留
+Enemies Ignited or Chilled by you have #% to Elemental Resistances	被你点燃或冰缓的敌人元素抗性 {1}%
+Enemies Killed with Attack or Spell Hits Explode, dealing #% of their Life as Fire Damage	被攻击或法术击中击杀的敌人会爆炸，造成其生命 {1}% 的火焰伤害
+Enemies take #% increased Damage for each Elemental Ailment type among your Ailments on them	你对敌人施加的元素异常状态每有一种，该敌人承受的伤害提高 {1}%
+Enemies take #% increased Elemental Damage from your Hits for each Withered you have inflicted on them	你对敌人施加的每层死亡凋零使其承受的来自你击中的元素伤害提高 {1}%
+Enemies you Curse are Intimidated	被你诅咒的敌人受到威吓
+Enemies you Shock have #% reduced Cast Speed	被你感电的敌人施法速度降低 {1}%
+Enemies you Shock have #% reduced Movement Speed	被你感电的敌人移动速度降低 {1}%
+Every # seconds you gain Iron Reflexes for # seconds	每 {1} 秒获得一次霸体，持续 {2} 秒
+Fire Skills have #% chance to Poison on Hit	火焰技能击中时有 {1}% 的几率使敌人中毒
+Flammability has no Reservation if Cast as an Aura	易燃作为光环施放时无需保留
+Flasks do not apply to you	药剂对你不生效
+Flasks you Use apply to your Raised Zombies and Spectres	你使用的药剂对你召唤的魔卫和灵体生效
+Gain # Armour per Grand Spectrum	每颗聚光之石提供 {1} 点护甲
+Gain # Energy Shield on Kill per Level	击杀时每级获得 {1} 点能量护盾
+Gain # Life on Kill per Level	击杀时每级获得 {1} 点生命
+Gain # Life per Ignited Enemy Killed	每击杀一个被点燃的敌人获得 {1} 点生命
+Gain # Mana on Kill per Level	击杀时每级获得 {1} 点魔力
+Gain # Mana per Grand Spectrum	每颗聚光之石提供 {1} 点魔力
+Gain # Rage after Spending a total of # Mana	每累计消耗 {2} 点魔力，获得 {1} 点怒火
+Gain #% of Cold Damage as Extra Chaos Damage per Frenzy Charge	每个狂怒球使你获得相当于冰霜伤害 {1}% 的额外混沌伤害
+Gain #% of Damage as Extra Fire Damage for every different Grenade fired in the past # seconds	过去 {2} 秒内每发射一种不同的手雷，获得相当于伤害 {1}% 的额外火焰伤害
+Gain #% of Damage as Extra Lightning Damage against Frozen targets	对被冻结的目标，获得相当于伤害 {1}% 的额外闪电伤害
+Gain #% of Fire Damage as Extra Chaos Damage per Endurance Charge	每个耐力球使你获得相当于火焰伤害 {1}% 的额外混沌伤害
+Gain #% of Lightning Damage as Chaos Damage per Power Charge	每个暴击球使你获得相当于闪电伤害 {1}% 的混沌伤害
+Gain #% of Physical Damage as each Damage Types per Diamond Socketed	每镶嵌一颗宝钻，获得相当于物理伤害 {1}% 的各类型伤害
+Gain #% of Physical Damage as Extra Cold Damage per Sapphire Socketed	每镶嵌一颗蓝玉，获得相当于物理伤害 {1}% 的额外冰霜伤害
+Gain #% of Physical Damage as Extra Damage of a random Element	获得相当于物理伤害 {1}% 的额外随机元素伤害
+Gain #% of Physical Damage as Extra Damage of each Element per Spirit Charge	每个精魂充能使你获得相当于物理伤害 {1}% 的额外各类元素伤害
+Gain #% of Physical Damage as Extra Fire Damage per Ruby Socketed	每镶嵌一颗红玉，获得相当于物理伤害 {1}% 的额外火焰伤害
+Gain #% of Physical Damage as Extra Fire Damage with Attacks	攻击获得相当于物理伤害 {1}% 的额外火焰伤害
+Gain #% of Physical Damage as Extra Lightning Damage per Emerald Socketed	每镶嵌一颗翡翠，获得相当于物理伤害 {1}% 的额外闪电伤害
+Gain #% of Physical Damage as Extra Lightning Damage with Attacks	攻击获得相当于物理伤害 {1}% 的额外闪电伤害
+Gain #% of Unarmed Damage as extra Fire damage per # Intelligence	每 {2} 点智慧使你获得相当于徒手伤害 {1}% 的额外火焰伤害
+Gain a Flask Charge when you deal a Critical Hit	暴击时获得一次药剂充能
+Gain a Flask Charge when you deal a Critical Hit while at maximum Frenzy Charges	狂怒球达到上限时，暴击获得一次药剂充能
+Gain Arcane Surge on Hit with Spells while at maximum Power Charges	暴击球达到上限时，法术击中获得秘术增强
+Gain Cold Thorns Damage equal to #% of your maximum Mana	获得相当于最大魔力 {1}% 的冰霜荆棘伤害
+Gain Onslaught for # seconds on Hit while at maximum Frenzy Charges	狂怒球达到上限时，击中获得猛攻，持续 {1} 秒
+Gain Soul Eater during any Flask Effect	任意药剂生效期间获得噬魂者
+Glorifying the defilement of # souls in tribute to Amanamu Passives in radius are Conquered by the Abyssals Desecration makes this item unstable	亵渎 {1} 个灵魂以向埃曼纳姆献礼。范围内的天赋被深渊族征服。亵渎会使此物品变得不稳定
+Golem Skills have #% increased Cooldown Recovery Rate	魔像技能的冷却回复速度提高 {1}%
+Golems Summoned in the past # seconds deal #% increased Damage	过去 {1} 秒内召唤的魔像伤害提高 {2}%
+Grants #% increased Accuracy per #% Quality	每 {2}% 品质使命中值提高 {1}%
+Grants #% increased Area of Effect per #% Quality	每 {2}% 品质使效果范围提高 {1}%
+Grants #% increased Elemental Damage per #% Quality	每 {2}% 品质使元素伤害提高 {1}%
+Half of your Strength is added to your Minions	你的召唤物获得你一半的力量
+Has # to # Fire damage, # to # per Boss's Face Broken	具有 {1} 至 {2} 点火焰伤害，每击破一张首领的面孔再 {3} 至 {4} 点
+Has # to Evasion Rating per # player levels	玩家每升 {2} 级，闪避值 {1}
+Has # to maximum Energy Shield per # player levels	玩家每升 {2} 级，最大能量护盾 {1}
+Has # to maximum Runic Ward per # player levels	玩家每升 {2} 级，最大符文结界 {1}
+Has no Accuracy Penalty from Range	命中值不受距离惩罚
+Herald of Ash has #% increased Mana Reservation Efficiency	灰烬之捷的魔力保留效率提高 {1}%
+Herald of Ice has #% increased Mana Reservation Efficiency	寒冰之捷的魔力保留效率提高 {1}%
+Herald of Thunder has #% increased Buff Effect	闪电之捷的增益效果提高 {1}%
+Hits against you have #% reduced Critical Damage Bonus per Socket filled	每使用一个插槽，击中你时的暴击伤害加成降低 {1}%
+Hits have #% chance to ignore Enemy Monster Physical Damage Reduction	击中有 {1}% 的几率无视敌方怪物的物理伤害减免
+Hits ignore Enemy Monster Fire Resistance while you are Ignited	被点燃时，你的击中无视敌方怪物的火焰抗性
+If you've Warcried Recently, you and nearby allies have #% increased Attack, Cast and Movement Speed	若你近期使用过战吼，你和附近友军的攻击、施法和移动速度提高 {1}%
+Immunity to Freeze, Chill, Curses and Stuns during Effect	生效期间免疫冻结、冰缓、诅咒和晕眩
+Increases and Reductions to Cold Damage in Radius are Transformed to apply to Physical Damage	范围内对冰霜伤害的提高和降低转而作用于物理伤害
+Increases and Reductions to Energy Shield in Radius are Transformed to apply to Armour at #% of their value	范围内对能量护盾的提高和降低转而以原数值的 {1}% 作用于护甲
+Increases and Reductions to Mana Regeneration Rate also apply to Energy Shield Recharge Rate	对魔力再生速率的提高和降低也作用于能量护盾充能速率
+Increases and Reductions to other Damage Types in Radius are Transformed to apply to Fire Damage	范围内对其他伤害类型的提高和降低转而作用于火焰伤害
+Increases and Reductions to Physical Damage in Radius are Transformed to apply to Cold Damage	范围内对物理伤害的提高和降低转而作用于冰霜伤害
+Intelligence from Passives in Radius is Transformed to Strength	范围内天赋提供的智慧转化为力量
+Intimidate Enemies for # seconds on Hit with Attacks while at maximum Endurance Charges	耐力球达到上限时，攻击击中使敌人威吓 {1} 秒
+Leech #% faster	偷取速度加快 {1}%
+Left ring slot: #% increased Mana Regeneration Rate	左戒指栏位：魔力再生速率提高 {1}%
+Legacy of #	遗泽 {1}
+Life Leech from Hits with this Weapon is instant	使用此武器击中时的生命偷取立即生效
+Lightning Skills have #% chance to Poison on Hit	闪电技能击中时有 {1}% 的几率造成中毒
+Lose # Life per Enemy Hit with Spells	法术每击中一个敌人，失去 {1} 点生命
+Lose # Mana per enemy killed	每击杀一个敌人，失去 {1} 点魔力
+Lose #% of maximum Energy Shield on Kill	击败敌人时失去等同于能量护盾上限 {1}% 的能量护盾
+Mana Leech effects also Recover Energy Shield	魔力偷取效果也会回复能量护盾
+Manifested Dancing Dervishes die when Rampage ends	暴走结束时，具现的狂舞德尔维希死亡
+Melee Attacks have #% chance to Poison on Hit	近战攻击击中时有 {1}% 的几率造成中毒
+Meta Skills gain #% increased Energy while on Full Mana	魔力全满时，非凡技能获得的能量提高 {1}%
+Meta Skills gain #% reduced Energy	非凡技能获得的能量降低 {1}%
+Minions cannot be Blinded	召唤生物不会被致盲
+Minions deal # to # additional Attack Physical Damage	召唤生物的攻击附加 {1} 至 {2} 点物理伤害
+Minions deal #% increased Damage per # Dexterity	每有 {2} 点敏捷，召唤生物造成的伤害提高 {1}%
+Minions deal #% reduced Damage	召唤物造成的伤害降低 {1}%
+Minions Gain #% of their Physical Damage as Extra Cold Damage	召唤生物获得等同于其物理伤害 {1}% 的额外冰霜伤害
+Minions have # to Accuracy Rating per # Devotion	每有 {2} 点奉献，召唤生物的命中值 {1}
+Minions have #% chance to Blind Enemies on hit	召唤生物击中时有 {1}% 的几率致盲敌人
+Minions have #% to Critical Damage Bonus per Grand Spectrum	每颗聚光之石使召唤生物的暴击伤害加成 {1}%
+Modifiers to Claw Critical Hit Chance also apply to Unarmed Critical Hit Chance with Melee Skills	对爪类武器暴击率的修正也作用于近战技能的徒手暴击率
+Movement Attack Skills have #% reduced Attack Speed	位移攻击技能的攻击速度降低 {1}%
+Movement Skills Cost no Mana	位移技能不消耗魔力
+Movement Speed cannot be modified to below base value	移动速度无法被修正至低于基础值
+Nearby Allies gain #% increased Mana Regeneration Rate	附近友军的魔力再生速率提高 {1}%
+Nearby Allies gain #% of maximum Life Regenerated per second	附近友军每秒再生等同于生命上限 {1}% 的生命
+Nearby Allies have #% Chance to Block Attack Damage per # Strength you have	你每有 {2} 点力量，附近友军就有 {1}% 的攻击伤害格挡几率
+Nearby Allies have #% increased Cast Speed per # Intelligence you have	你每有 {2} 点智慧，附近友军的施法速度提高 {1}%
+Nearby Allies have #% to Critical Damage Bonus	附近友军的暴击伤害加成 {1}%
+Nearby Allies have #% to Critical Damage Bonus per # Dexterity you have	你每有 {2} 点敏捷，附近友军的暴击伤害加成 {1}%
+Nearby Enemies are Blinded	附近的敌人被致盲
+Nearby Enemies cannot deal Critical Hits	附近的敌人无法造成暴击
+Nearby Enemies take # Lightning Damage per second	附近的敌人每秒受到 {1} 点闪电伤害
+Non-Channelling Skills have #% increased Spell Critical Hit Chance per # maximum Mana	每有 {2} 点魔力上限，非持续吟唱技能的法术暴击率提高 {1}%
+Non-Channelling Spells have #% increased Magnitude of Ailments per # maximum Life	每有 {2} 点生命上限，非持续吟唱法术造成的异常状态幅度提高 {1}%
+Non-Critical Hits deal no Damage	未暴击的击中不造成伤害
+Notable Passive Skills in Radius also grant # to Spirit	范围内的核心天赋还使精魂 {1}
+Notable Passive Skills in Radius also grant #% increased Dexterity	范围内的核心天赋还使敏捷提高 {1}%
+Notable Passive Skills in Radius also grant #% increased Intelligence	范围内的核心天赋还使智慧提高 {1}%
+Notable Passive Skills in Radius also grant #% increased Strength	范围内的核心天赋还使力量提高 {1}%
+Notable Passive Skills in Radius also grant #% to Maximum Chaos Resistance	范围内的核心天赋还使混沌抗性上限 {1}%
+Notable Passive Skills in Radius also grant #% to Maximum Cold Resistance	范围内的核心天赋还使冰霜抗性上限 {1}%
+Notable Passive Skills in Radius also grant #% to Maximum Fire Resistance	范围内的核心天赋还使火焰抗性上限 {1}%
+Notable Passive Skills in Radius also grant #% to Maximum Lightning Resistance	范围内的核心天赋还使闪电抗性上限 {1}%
+Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Chaos Damage	范围内的核心天赋还使你获得等同于伤害 {1}% 的额外混沌伤害
+Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Cold Damage	范围内的核心天赋还使你获得等同于伤害 {1}% 的额外冰霜伤害
+Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Fire Damage	范围内的核心天赋还使你获得等同于伤害 {1}% 的额外火焰伤害
+Notable Passive Skills in Radius also grant Gain #% of Damage as Extra Lightning Damage	范围内的核心天赋还使你获得等同于伤害 {1}% 的额外闪电伤害
+Only affects Passives in Very Small Ring	仅影响极小环形范围内的天赋
+Passives granting Fire Resistance or all Elemental Resistances in Radius also grant Chance to Block Attack Damage at #% of its value	范围内提供火焰抗性或所有元素抗性的天赋，还提供等同于该数值 {1}% 的攻击伤害格挡率
+Penetrate #% Elemental Resistances per Frenzy Charge	每个狂怒球使你穿透 {1}% 的元素抗性
+Permanently Intimidate enemies on Block	格挡时永久威吓敌人
+Poisonous Hit	剧毒击中
+Projectile Attack Skills have #% increased Critical Hit Chance	投射物攻击技能的暴击率提高 {1}%
+Projectiles deal #% increased Damage with Hits for each time they have Chained	投射物每连锁一次，击中伤害提高 {1}%
+Projectiles from Attacks Fork	攻击发射的投射物会分叉
+Projectiles from Attacks Fork an additional time	攻击发射的投射物额外分叉一次
+Projectiles from Attacks have #% chance to inflict Bleeding on Hit while you have a Bestial Minion	拥有野兽召唤物时，攻击发射的投射物击中时有 {1}% 的几率造成流血
+Projectiles from Attacks have #% chance to Poison on Hit while you have a Bestial Minion	拥有野兽召唤物时，攻击发射的投射物击中时有 {1}% 的几率造成中毒
+Projectiles have #% chance to Freeze	投射物有 {1}% 的几率造成冻结
+Projectiles have #% chance to Shock	投射物有 {1}% 的几率造成感电
+Projectiles have #% increased Critical Hit Chance against Enemies further than #m	投射物对距离超过 {2} 米的敌人的暴击率提高 {1}%
+Projectiles Pierce # additional Targets while you have Phasing	拥有迷踪时，投射物额外穿透 {1} 个目标
+Projectiles Pierce all Targets while you have Phasing	拥有迷踪时，投射物穿透所有目标
+Punishment has no Reservation if Cast as an Aura	将惩戒作为光环施放时无需保留资源
+Rage grants Spell damage instead of Attack damage	怒火改为提供法术伤害，不再提供攻击伤害
+Raised Zombies deal #% more Physical Damage	复苏魔卫造成的物理伤害总增 {1}%
+Raised Zombies have # to maximum Life	复苏魔卫的生命上限 {1}
+Raised Zombies have #% to all Resistances	复苏魔卫的所有抗性 {1}%
+Regenerate # Energy Shield per second if all Equipped items are Corrupted	若所有已装备的物品均已腐化，每秒再生 {1} 点能量护盾
+Regenerate # Life per second per Buff on you	你身上每有一个增益效果，每秒再生 {1} 点生命
+Regenerate # Life per second per Level	每级每秒再生 {1} 点生命
+Regenerate # Life per second while Ignited	被点燃时，每秒再生 {1} 点生命
+Regenerate # Life per second while moving	移动时，每秒再生 {1} 点生命
+Regenerate # Life per Second while you have Avian's Flight	拥有飞羽之翔时，每秒再生 {1} 点生命
+Regenerate # Mana per second if all Equipped Items are Corrupted	若所有已装备的物品均已腐化，每秒再生 {1} 点魔力
+Regenerate # Mana per Second per # Devotion	每有 {2} 点奉献，每秒再生 {1} 点魔力
+Regenerate # Mana per Second while you have Avian's Flight	拥有飞羽之翔时，每秒再生 {1} 点魔力
+Regenerate #% of maximum Energy Shield per second	每秒再生相当于能量护盾上限 {1}% 的能量护盾
+Regenerate #% of maximum Energy Shield per second while on Low Life	低生命时，每秒再生相当于能量护盾上限 {1}% 的能量护盾
+Regenerate #% of maximum Life per second per Endurance Charge	每个耐力球使你每秒再生生命上限的 {1}%
+Regenerate #% of maximum Life per second per Frenzy Charge	每个狂怒球使你每秒再生生命上限的 {1}%
+Regenerate #% of maximum Life per second per Power Charge	每个暴击球使你每秒再生生命上限的 {1}%
+Regenerate #% of maximum Runic Ward per second during Effect	效果持续期间，每秒再生相当于符文结界上限 {1}% 的符文结界
+Remembrancing # songworthy deeds by the line of Vorana Passives in radius are Conquered by the Kalguur	铭记沃拉娜一族的 {1} 项丰功伟绩。范围内的天赋被卡古兰人征服
+Right ring slot: Regenerate #% of maximum Energy Shield per second	右戒指栏位：每秒再生相当于能量护盾上限 {1}% 的能量护盾
+Sentinels of Purity deal #% increased Damage	纯净哨兵造成的伤害提高 {1}%
+Shock Attackers for # seconds on Block	格挡时使攻击者感电 {1} 秒
+Skills Chain an additional time while at maximum Frenzy Charges	狂怒球达到上限时，技能额外连锁一次
+Skills Fire # additional Projectiles for # seconds after you consume a total of # Steel Shards	累计消耗 {3} 个钢铁碎片后，技能在 {2} 秒内额外发射 {1} 个投射物
+Skills Gain #% of damage as Extra Lightning damage per # Runic Ward Cost	技能每消耗 {2} 点符文结界，获得等同于伤害 {1}% 的额外闪电伤害
+Small Passive Skills in Radius also grant # to maximum Life	范围内的小型天赋还使最大生命 {1}
+Small Passive Skills in Radius also grant # to maximum Mana	范围内的小型天赋还使最大魔力 {1}
+Small Passive Skills in Radius also grant #% increased maximum Life	范围内的小型天赋还使最大生命提高 {1}%
+Small Passive Skills in Radius also grant #% increased maximum Mana	范围内的小型天赋还使最大魔力提高 {1}%
+Small Passive Skills in Radius also grant #% increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds	若过去八秒内你用投射物攻击击中过敌人，范围内的小型天赋还使近战伤害提高 {1}%
+Small Passive Skills in Radius also grant #% increased Projectile Damage if you've dealt a Melee Hit in the past eight seconds	范围内的小型天赋还提供以下效果：若过去八秒内造成过近战击中，投射物伤害提高 {1}%
+Small Passive Skills in Radius also grant #% reduced Freeze Duration on you	范围内的小型天赋还使你身上的冻结持续时间降低 {1}%
+Small Passive Skills in Radius also grant #% reduced Ignite Duration on you	范围内的小型天赋还使你受到的点燃持续时间缩短 {1}%
+Small Passive Skills in Radius also grant #% reduced Shock duration on you	范围内的小型天赋还使你身上的感电持续时间降低 {1}%
+Small Passive Skills in Radius also grant #% to Fire Resistance	范围内的小型天赋还使火焰抗性 {1}%
+Small Passive Skills in Radius also grant #% to Lightning Resistance	范围内的小型天赋还使闪电抗性 {1}%
+Socketed Gems are Supported by Level # Cluster Trap	插入的宝石受到 {1} 级集束陷阱辅助
+Socketed Gems are Supported by Level # Controlled Destruction	插入的宝石受到 {1} 级精准破坏辅助
+Socketed Gems are Supported by Level # Elemental Penetration	插入的宝石受到 {1} 级元素穿透辅助
+Socketed Gems are Supported by Level # Innervate	插入的宝石受到 {1} 级闪电支配辅助
+Socketed Gems are Supported by Level # Mana Leech	插入的宝石受到 {1} 级魔力偷取辅助
+Socketed Gems are Supported by Level # Trinity	插入的宝石受到 {1} 级三位一体辅助
+Socketed Gems have #% reduced Reservation Efficiency	插槽中宝石的保留效率降低 {1}%
+Socketed Gems have #% reduced Skill Effect Duration	插入的宝石的技能效果持续时间降低 {1}%
+Socketed Projectile Spells fire # additional Projectiles	插入的投射物法术额外发射 {1} 个投射物
+Spectres have #% increased maximum Life	灵体的生命上限提高 {1}%
+Spells Cast by Totems have #% increased Cast Speed per Summoned Totem	每召唤一个图腾，图腾施放法术的施法速度提高 {1}%
+Spells fire an additional Projectile	法术额外发射一个投射物
+Storm and Plant Spells: deal #% more damage cost #% less have #% less duration	风暴和植物法术造成的伤害总增 {1}%，消耗总降 {2}%，持续时间总降 {3}%
+Summoned Golems have #% increased Cooldown Recovery Rate	召唤的魔像冷却恢复速率提高 {1}%
+Survival	生存
+Targets affected by Abyssal Wasting you inflict are Blinded	受你施加的深渊耗散影响的目标被致盲
+Targets affected by Abyssal Wasting you inflict are Debilitated	受你施加的深渊耗散影响的目标陷入疲惫
+Targets affected by Abyssal Wasting you inflict are Hindered	受你施加的深渊耗散影响的目标受到缓速
+This item gains bonuses from Socketed Items as though it was Boots	此物品按靴子计算插入物品提供的加成
+This item gains bonuses from Socketed Soul Cores as though it was also a Sceptre	此物品还会按权杖计算插入的灵核提供的加成
+This item gains bonuses from Socketed Soul Cores as though it was also a Shield	此物品还会按盾牌计算插入的灵核提供的加成
+This item gains bonuses from Socketed Soul Cores as though it was also Boots	此物品还会按靴子计算插入的灵核提供的加成
+This item gains bonuses from Socketed Soul Cores as though it was also Gloves	此物品还会按手套计算插入的灵核提供的加成
+Vulnerability has no Reservation if Cast as an Aura	将脆弱作为光环施放时无需保留资源
+With # total Dexterity and Strength in Radius, Prismatic Skills deal #% less Lightning Damage	范围内敏捷与力量合计达到 {1} 点时，棱彩技能造成的闪电伤害总降 {2}%
+With # total Intelligence and Dexterity in Radius, Prismatic Skills deal #% less Fire Damage	范围内智慧与敏捷合计达到 {1} 点时，棱彩技能造成的火焰伤害总降 {2}%
+With # total Strength and Intelligence in Radius, Prismatic Skills deal #% less Cold Damage	范围内力量与智慧合计达到 {1} 点时，棱彩技能造成的冰霜伤害总降 {2}%
+With a Murderous Eye Jewel Socketed, Intimidate Enemies for # seconds on Hit with Attacks	插入凶残之凝珠宝时，攻击击中会威吓敌人 {1} 秒
+With a Murderous Eye Jewel Socketed, Melee Attacks grant # Rage on Hit, no more than once every second	插入凶残之凝珠宝时，近战攻击击中获得 {1} 点怒火，每秒最多一次
+With a Searching Eye Jewel Socketed, Blind Enemies for # seconds on Hit with Attacks	插入锐利之凝珠宝时，攻击击中会致盲敌人 {1} 秒
+With a Searching Eye Jewel Socketed, Maim Enemies for # seconds on Hit with Attacks	插入锐利之凝珠宝时，攻击击中会使敌人瘫痪 {1} 秒
+You always Ignite while Burning	燃烧时，你必定点燃敌人
+You and Allies in your Presence have #% increased Accuracy Rating	你和自身在场范围内友军的命中值提高 {1}%
+You and Allies in your Presence have #% increased Attack Speed	你和自身在场范围内友军的攻击速度提高 {1}%
+You and Allies in your Presence have #% increased Cooldown Recovery Rate	你和自身在场范围内友军的冷却恢复速率提高 {1}%
+You are at Maximum Chance to Block Attack Damage if you have not Blocked Recently	若近期未曾格挡，你的攻击伤害格挡率达到上限
+You are considered on Low Mana while at #% of maximum Mana or below instead	魔力不高于魔力上限的 {1}% 时即视为低魔状态
+You can apply an additional Curse while at maximum Power Charges	暴击球达到上限时，你可以额外施加一个诅咒
+You can apply one fewer Curse	可施加的诅咒数量减少一个
+You cannot be Shocked while at maximum Endurance Charges	耐力球达到上限时，你不会被感电
+You cannot be Shocked while Frozen	被冻结时，你不会被感电
+You cannot be Stunned while at maximum Endurance Charges	耐力球达到上限时，你不会被晕眩
+You gain Onslaught for # seconds on Critical Hit	暴击时获得持续 {1} 秒的猛攻
+You have Far Shot while you do not have Iron Reflexes	没有霸体时，你拥有远射
+You have Iron Reflexes while at maximum Frenzy Charges	狂怒球达到上限时，你拥有霸体
+You have Mind over Matter while at maximum Power Charges	暴击球达到上限时，你拥有心灵升华
+You have Onslaught while at maximum Endurance Charges	耐力球达到上限时，你拥有猛攻
+You have Phasing if Energy Shield Recharge has started Recently	若近期开始过能量护盾充能，你拥有迷踪
+You have Phasing if you've Killed Recently	若近期击败过敌人，你拥有迷踪
+You have Unholy Might while you have no Energy Shield	没有能量护盾时，你拥有不洁之力
+You take # Chaos Damage per second for # seconds on Kill	击败敌人后，每秒受到 {1} 点混沌伤害，持续 {2} 秒
+You take #% reduced Extra Damage from Critical Hits while you have no Power Charges	没有暴击球时，受到的暴击额外伤害降低 {1}%

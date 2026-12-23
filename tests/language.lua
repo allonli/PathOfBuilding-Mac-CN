@@ -1,0 +1,97 @@
+-- 运行在 compare_dps.py 的独立目录里，经过原生面板的按钮回调和菜单分发。
+local function frame()
+	runCallback("OnFrame")
+	assert(not launch.promptMsg, launch.promptMsg)
+end
+local function menu()
+	main.controls.options:Click()
+	frame()
+	return main.popups[1].controls
+end
+local function pick(which, button)
+	local ctl = menu()
+	ctl.language:SetSel(which)
+	ctl[button]:Click()
+	frame()
+	assert(not main.popups[1])
+end
+assert(CN.mode == "both")
+pick(1, "cancel")
+assert(CN.mode == "both")
+pick(1, "save")
+assert(CN.mode == "zh" and CN.name("gem","Eviscerate") == "剔骨")
+assert(build.controls.mainSkillLabel:GetProperty("label"):find("主技能"))
+assert(CN.stat("+55 to maximum Life"):find("+55",1,true))
+assert(CN.stat("Adds (5-7) to (11-12) Physical Damage") == "附加 (5-7) 至 (11-12) 点物理伤害")
+assert(CN.stat("10% more Attack Speed") == "攻击速度总增 10%")
+assert(CN.stat("10% increased Attack Speed") == "攻击速度提高 10%")
+assert(CN.name("node", "Gathering Winds") == "聚风")
+assert(CN.name("gem", "Unknown Name") == "Unknown Name")
+assert(CN.name("gem", "Morrigan's Insight") == "莫丽根的洞察")
+assert(CN.name("gem", "Oisin's Oath") == "奥辛之誓")
+local selector = new("GemSelectControl"):GemSelectControl(nil, {0,0,300,20}, build.skillsTab, 1, function() end)
+selector.sortCache = {canSupport = {}, dps = {}}
+for _, term in ipairs({"剔骨","tigu","tg","剔骨:melee","Eviscerate"}) do
+	selector:BuildList(term)
+	assert(selector.gems[selector.list[1]].name == "Eviscerate", term)
+end
+for _, term in ipairs({"Pin", "定身"}) do
+	selector:BuildList(term)
+	assert(selector.gems[selector.list[1]].name == "Pin", term)
+end
+-- 使用搜索控件自己的粘贴、退格和删除路径，避免依赖系统剪贴板。
+local paste, down = Paste, IsKeyDown
+Paste, IsKeyDown = function() return "剔骨" end, function(k) return k == "CTRL" end
+selector.changeFunc = nil
+selector:OnKeyDown("v")
+Paste, IsKeyDown = paste, down
+assert(selector.buf == "剔骨")
+selector:OnKeyDown("BACK")
+assert(selector.buf == "剔")
+selector:OnKeyDown("HOME")
+selector:OnKeyDown("DELETE")
+assert(selector.buf == "")
+pick(2, "save")
+assert(build.controls.mainSkillLabel:GetProperty("label"):find("Main Skill"))
+assert(CN.mode == "en" and CN.name("gem","Eviscerate") == "Eviscerate")
+assert(CN.stat("20% increased Attack Speed") == "20% increased Attack Speed")
+local f = assert(io.open(os.getenv("POB_MAC_USER_DIR") .. "/language"))
+assert(f:read("*l") == "en")
+f:close()
+pick(4, "cancel")
+assert(CN.mode == "en")
+pick(4, "save")
+assert(CN.mode == "tw")
+assert(CN.name("class","Monk") == "僧侶")
+assert(CN.name("class","Master at Arms") == "萬兵之主")
+assert(CN.name("gem","Rolling Slam") == "翻騰重擊")
+assert(CN.name("node","Gathering Winds") == "集風")
+assert(CN.name("item","Fanatic Bow") == "盲信之弓")
+assert(CN.display(CN.name("gem", "Shroud")) == "暗影斗篷")
+assert(CN.display(CN.name("gem", "Heavy Swing")) == "沉重揮擊")
+assert(CN.display(CN.name("item", "Queen of the Forest")) == "森林之后")
+assert(CN.description("unknown", "Eviscerate"):find("消耗你的狂怒球"))
+assert(CN.search("gem", "Rolling Slam", "翻騰重擊", true))
+assert(CN.search("gem", "Rolling Slam", "ftzj"))
+assert(CN.search("item", "Fanatic Bow", "盲信"))
+assert(CN.search("node", "Gathering Winds", "集風"))
+assert(CN.display("Notes") == "筆記")
+assert(CN.tree("15% increased chance to Shock") == "增加15%感電機率")
+pick(5, "save")
+assert(CN.mode == "both_tw")
+assert(CN.name("item", "Fanatic Bow") == "Fanatic Bow  盲信之弓")
+assert(CN.name("gem", "Rolling Slam") == "Rolling Slam  翻騰重擊")
+assert(CN.tree("Gathering Winds") == "Gathering Winds  集風")
+local saved = assert(io.open(os.getenv("POB_MAC_USER_DIR") .. "/language"))
+assert(saved:read("*l") == "both_tw")
+saved:close()
+pick(1, "save")
+assert(CN.name("item", "Fanatic Bow") == "狂热之弓")
+assert(CN.display("Notes") == "笔记")
+pick(3, "save")
+assert(CN.mode == "both" and CN.name("gem","Eviscerate"):find("剔骨"))
+for _, view in ipairs({"TREE","SKILLS","ITEMS","CALCS","IMPORT","CONFIG","NOTES","PARTY","COMPARE"}) do
+	build.viewMode = view
+	frame()
+end
+print("语言设置、保存、取消、搜索、词缀数值与主要页签通过。")
