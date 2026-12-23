@@ -37,7 +37,10 @@ local function offlineTrade()
 		else
 			assert(url:find("trade2/fetch/b,c?query=test123",1,true))
 			payload = {{id="b",item={name="Test Band",typeLine="Iron Ring",properties={{name="Quality",values={}},
-				{name="Level",values={{"18",0}}}},explicitMods={"+50 to maximum Life"}},
+				{name="Level",values={{"18",0}}}},explicitMods={"+50 to maximum Life"},
+				grantedSkills={{name="Grants Skill",values={{"Raise Shield",25}}},
+					{name="Grants Skill",values={{"Level 18 Cast on Block",25}}},
+					{name="Grants Skill",values={}}}},
 				listing={account={name="private-seller"},whisper="private-whisper",indexed="2026-01-01T10:10:00Z",
 					price={type="~b/o",amount=2,currency="divine"}}}}
 		end

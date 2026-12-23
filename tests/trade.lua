@@ -8,6 +8,7 @@ do
 	end
 	assert(CN.setMode("zh"))
 	has(CN.tooltip(price), "2200 神圣石")
+	has(CN.tooltip("Grants Skill: Level 18 Feasting Blade"), "18 级噬血之刃")
 	has(CN.tooltip(score), "总秒伤：+61.2%^7（权重 1.00）")
 	has(CN.tooltip("  ^2Overall: +61.2%"), "综合评分：+61.2%")
 	has(CN.display("Total Price: 1.5 divine, 8 chaos"), "1.5 神圣石，8 混沌石")

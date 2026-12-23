@@ -99,6 +99,7 @@ def check(app, home, build):
                     item = result["items"][0]
                     assert item["price"]["zh"] == "神圣石" and item["preview"]["compatible"]
                     assert item["properties"][1] == {"name":"Level","values":["18"]}
+                    assert "Implicits: 2\nGrants Skill: Raise Shield\nGrants Skill: Level 18 Cast on Block\n+50 to maximum Life" in item["item"]
                     assert "Life" in item["preview"]["summary"]
                     (home / "finish").touch()
                     wait("verified")

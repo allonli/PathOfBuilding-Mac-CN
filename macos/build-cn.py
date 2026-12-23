@@ -90,7 +90,7 @@ def assemble(data, base, core, stage):
     info = plistlib.loads((MAC / "Info.plist.in").read_bytes())
     info.update(CFBundleExecutable=APP, CFBundleDisplayName=APP, CFBundleName=APP,
                 CFBundleIdentifier="me.allon.PoB2Bilingual", CFBundleIconFile="AppIcon",
-                LSMinimumSystemVersion="13.3", CFBundleVersion="8", CFBundleShortVersionString="0.4.1")
+                LSMinimumSystemVersion="13.3", CFBundleVersion="9", CFBundleShortVersionString="0.4.2")
     (contents / "Info.plist").write_bytes(plistlib.dumps(info))
 
 

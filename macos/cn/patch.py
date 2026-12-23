@@ -83,6 +83,14 @@ def patch(src):
 							and escapeGGGString(property.name or "")'''),
         ('if requirement.name == "Level"  then', 'if requirement.name == "Level" and requirement.values and requirement.values[1] then'),
         ('trader = trade_entry.listing.account.name,', 'trader = trade_entry.listing.account and trade_entry.listing.account.name or "",'),
+        # 交易站把装备自带技能单列。按角色导入的格式写在固定词缀内，保留无等级的技能。
+        ('item.implicitMods = item.implicitMods or { }', '''item.implicitMods = item.implicitMods or { }
+				for _, skill in ipairs(item.grantedSkills or {}) do
+					local value = skill.values and skill.values[1] and skill.values[1][1]
+					if type(skill.name) == "string" and type(value) == "string" and value ~= "" then
+						t_insert(item.implicitMods, skill.name .. ": " .. value)
+					end
+				end'''),
         ('local function processLine(modLine)', '''local function processLine(modLine)
 					if type(modLine) == "string" then return escapeGGGString(modLine) end'''),
         ('id = trade_entry.id\n\t\t\t\t})', '''id = trade_entry.id, indexed = trade_entry.listing.indexed,

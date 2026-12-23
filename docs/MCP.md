@@ -68,6 +68,8 @@ ChatGPT 云端无法直接启动本机路径。适用的工作区可按 [OpenAI 
 
 0.4.1 起，有数据时还返回 `properties`、`requirements` 和 `stackSize`。宝石请按 `properties` 中的等级和品质核对，另查 `requirements` 的角色需求等级与物品文本内的辅助孔。成堆标价要结合数量判断。
 
+0.4.2 起，`item` 文本的固定词缀包含交易站 `grantedSkills` 中的技能和等级，例如 `Grants Skill: Level 18 Feasting Blade`。没有等级的技能也会保留。试穿属于单件计算，切换武器组和重新链接辅助后的结果仍需在副本中核对。
+
 先用 `trade_leagues` 确认赛季，再用 `trade_stats` 确认词条。以下示例在指定赛季搜索需求等级不超过 81、最大生命至少 100、混沌抗性至少 20%、标价不超过 5 神圣石的非传奇胸甲。示例只是筛选条件，不代表有货。按需替换赛季。
 
 ```json
