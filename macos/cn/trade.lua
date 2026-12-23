@@ -9,6 +9,7 @@ local leagues = { All="全部", Standard="标准", Hardcore="专家", Conqueror=
 	Conquerors="征服者", ["The Conquerors"]="征服者" }
 function CN.leagueName(name)
 	if not name then return end
+	if name == "Standard" and CN.traditional() then return "標準" end
 	local base = leagues[name] or CN.dict.league[name:lower()]
 	if base then return base end
 	for _, kind in ipairs({"HC SSF", "SSF Hardcore", "SSF", "Hardcore", "HC"}) do

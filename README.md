@@ -4,7 +4,7 @@
 
 **[下载 Mac 独立版 0.3.3（约 578 MB）](https://github.com/allonli/PathOfBuilding-Mac-CN/releases/download/cn-v0.3.3/PoB2-Bilingual.zip)** · [版本说明与校验值](https://github.com/allonli/PathOfBuilding-Mac-CN/releases/tag/cn-v0.3.3)
 
-当前源码为 **0.4.0**。交易搜索翻译和 [MCP 只读接口](docs/MCP.md) 需要 0.4.0 或以上版本。上面的 0.3.3 下载包不含这些功能。
+当前源码为 **0.4.1**。交易搜索翻译和 [MCP 只读接口](docs/MCP.md) 需要 0.4.0 或以上版本，0.4.1 补充宝石挂牌、精魂、属性需求和技能实际使用的武器组。上面的 0.3.3 下载包不含这些功能。
 
 解压后将 `PoB2 Bilingual.app` 拖入「应用程序」。不需要 Windows 或预装英文版，可与英文版共存。此社区构建使用本机临时签名，未经 Apple 公证。仅支持 Apple Silicon。
 

@@ -36,7 +36,8 @@ local function offlineTrade()
 			return callback({header="HTTP/2 200\r\n",body=json.encode({result=ids,id="test123",total=#ids})})
 		else
 			assert(url:find("trade2/fetch/b,c?query=test123",1,true))
-			payload = {{id="b",item={name="Test Band",typeLine="Iron Ring",rarity="Rare",explicitMods={"+50 to maximum Life"}},
+			payload = {{id="b",item={name="Test Band",typeLine="Iron Ring",properties={{name="Quality",values={}},
+				{name="Level",values={{"18",0}}}},explicitMods={"+50 to maximum Life"}},
 				listing={account={name="private-seller"},whisper="private-whisper",indexed="2026-01-01T10:10:00Z",
 					price={type="~b/o",amount=2,currency="divine"}}}}
 		end

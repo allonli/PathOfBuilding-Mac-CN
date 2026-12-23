@@ -54,10 +54,12 @@ end
 
 local metrics = {
 	"Life", "LifeUnreserved", "LifeRecoverable", "LifeRegen", "LifeLeechGainRate", "LifeCost", "LifePerSecondCost",
-	"Mana", "ManaUnreserved", "ManaCost", "ManaRegen", "EnergyShield", "Ward", "Armour", "Evasion", "EvadeChance",
+	"LifeDegen", "LifeRegenRecovery", "Mana", "ManaUnreserved", "ManaCost", "ManaRegen", "EnergyShield",
+	"Spirit", "SpiritUnreserved", "Ward", "Armour", "Evasion", "EvadeChance", "DeflectChance", "DeflectEffect",
 	"BlockChance", "SpellBlockChance", "PhysicalDamageReduction", "TotalEHP", "PhysicalMaximumHitTaken",
 	"FireMaximumHitTaken", "ColdMaximumHitTaken", "LightningMaximumHitTaken", "ChaosMaximumHitTaken",
-	"FireResist", "ColdResist", "LightningResist", "ChaosResist", "Str", "Dex", "Int", "StrReq", "DexReq", "IntReq",
+	"FireResist", "ColdResist", "LightningResist", "ChaosResist", "Str", "Dex", "Int", "ReqStr", "ReqDex", "ReqInt",
+	"AverageBurstDamage", "AverageBurstHits", "FrenzyCharges", "Rage", "MovementSpeedMod",
 	"AverageHit", "HitChance", "CritChance", "Speed", "TotalDPS", "CombinedDPS", "FullDPS", "BleedDPS", "TotalDotDPS",
 }
 function M.summary(output)
@@ -73,16 +75,22 @@ function M.read(b, section)
 		name=b.buildName, level=b.characterLevel, class=b.spec.curClassName, ascendancy=b.spec.curAscendClassName,
 		importedLeague=b.importTab.lastLeague,
 		weaponSet=b.itemsTab.activeItemSet.weaponSet, mainSocketGroup=b.mainSocketGroup,
+		calculationWeaponSet=b.calcsTab.mainEnv.weaponSet,
+		effectiveGemLevel=active and active.activeEffect and active.activeEffect.level,
 		mainSkill=active and active.activeEffect and active.activeEffect.grantedEffect.name or
 			(group and group.gemList[1] and group.gemList[1].nameSpec),
 		revision=b.outputRevision, summary=M.summary(b.calcsTab.mainOutput),
+		warnings=b.controls.warnings.lines,
 	}
 	local function include(name) return section == "all" or section == name end
 	if include("stats") then result.stats = stats(b.calcsTab.mainOutput) end
 	for _, name in ipairs({"Skills", "Items", "Tree", "Config", "Calcs"}) do
 		if include(name:lower()) then result[name:lower()] = readTab(b, name) end
 	end
-	if include("calcs") then result.calcs.output = stats(b.calcsTab.calcsOutput) end
+	if include("calcs") then
+		result.calcs.output = stats(b.calcsTab.calcsOutput)
+		result.calcs.weaponSet = b.calcsTab.calcsEnv.weaponSet
+	end
 	if include("config") then result.config.activeInputs = scalars(b.configTab.input) end
 	if include("party") then
 		result.party = setmetatable({}, object)

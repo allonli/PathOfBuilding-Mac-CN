@@ -76,9 +76,11 @@ def check(app, home, build):
                     assert [r["error"]["code"] for r in (bad, invalid, unknown)] == [-32700, -32602, -32601]
                     bd = content(all_data)
                     assert "Life" in bd["stats"] and set(bd) >= {"tree","items","skills","config","calcs","party"}
+                    assert "warnings" in bd and "SpiritUnreserved" in bd["summary"]
                     assert "notes" not in bd
                     if build:
                         xml = ET.fromstring(build)
+                        assert "calculationWeaponSet" in bd and "ReqStr" in bd["summary"]
                         assert len(bd["items"]["Item"]) == len(xml.findall("./Items/Item"))
                         assert bd["level"] == int(xml.find("Build").get("level"))
                     assert content(stats)["total"] and denied["result"]["isError"]
@@ -96,6 +98,7 @@ def check(app, home, build):
                     assert result["total"] == 3 and len(result["items"]) == 1
                     item = result["items"][0]
                     assert item["price"]["zh"] == "神圣石" and item["preview"]["compatible"]
+                    assert item["properties"][1] == {"name":"Level","values":["18"]}
                     assert "Life" in item["preview"]["summary"]
                     (home / "finish").touch()
                     wait("verified")

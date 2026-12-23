@@ -37,7 +37,7 @@ ChatGPT 云端无法直接启动本机路径。适用的工作区可按 [OpenAI 
 
 | `section` | 说明 |
 | --- | --- |
-| `overview` | 默认。等级、职业、升华、主技能组、当前武器组、主要伤害和生存数字 |
+| `overview` | 默认。等级、职业、升华、主技能组、有效等级、武器组、主要伤害、生存、精魂、属性需求和构筑警告 |
 | `stats` | 主面板输出，包括主副手、召唤物及可用的技能秒伤条目 |
 | `items` | 所有装备组、部位、镶嵌物、物品文本、变体和交易评分权重。用 `ItemSet[].Slot[].itemId` 对应 `Item[].id` |
 | `skills` | 所有技能组、启用状态、武器组、宝石等级、品质及辅助 |
@@ -50,6 +50,8 @@ ChatGPT 云端无法直接启动本机路径。适用的工作区可按 [OpenAI 
 
 分区复用 PoB 的存档字段名，子节点按类型分组为数组，存档属性通常是字符串。摘要和计算值直接取自引擎，非有限值可能是 `null` 或无穷标记。不要把缺少的值当成零。对多次读取，先核对构筑名、武器组和计算修订号 `revision`。
 
+0.4.1 起，`weaponSet` 是装备页选择，`calculationWeaponSet` 是主技能实际用于计算的武器组。技能限定在某一组时两者可能不同。核对 `effectiveGemLevel`、`warnings`、`SpiritUnreserved` 以及 `ReqStr`、`ReqDex`、`ReqInt`，再比较 `AverageBurstHits`、`AverageBurstDamage` 与 `CombinedDPS`。技能按序列消耗资源时，面板的每秒消耗可能按单次打击频率计算。
+
 ## 交易查询格式
 
 以本版 PoB 0.27.0 的 `TradeQueryRequests`、`TradeQueryGenerator`、`TradeHelpers` 和 `Data/TradeSiteStats` 为准。交易站内部格式可能变化，详见 [GGG 开发者文档与使用限制](https://www.pathofexile.com/developer/docs)。这里复用 PoB 的交易集成，不提供可独立调用的外部凭据。
@@ -59,6 +61,8 @@ ChatGPT 云端无法直接启动本机路径。适用的工作区可按 [OpenAI 
 | `FetchLeagues` | 固定 `poe2`，保留同服赛季 | `leagues[].id` 是查询用的英文原值 |
 | `PerformSearch` | 赛季单独传入。请求体为 `{"query":{…},"sort":{…}}`，默认价格升序 | `id`、`total`、按排序返回的挂牌 ID |
 | `FetchResults` | 用本次查询编号和选中区段的挂牌 ID 取详情，每次最多 10 件 | `items[].id`、`indexed`、`price`、`item`，以及可选的 `preview` |
+
+0.4.1 起，有数据时还返回 `properties`、`requirements` 和 `stackSize`。宝石请按 `properties` 中的等级和品质核对，另查 `requirements` 的角色需求等级与物品文本内的辅助孔。成堆标价要结合数量判断。
 
 先用 `trade_leagues` 确认赛季，再用 `trade_stats` 确认词条。以下示例在指定赛季搜索需求等级不超过 81、最大生命至少 100、混沌抗性至少 20%、标价不超过 5 神圣石的非传奇胸甲。示例只是筛选条件，不代表有货。按需替换赛季。
 

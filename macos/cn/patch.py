@@ -63,17 +63,32 @@ def patch(src):
 	end''')
     main.write_text(text)
     edit("Classes/TradeQueryRequests", [
+        # 下载完成回调发生在后续帧，外部客户端需要收到解析错误而非一直等待。
+        ('request.callback(response.body, errMsg, unpack(request.callbackParams or {}))', '''if self.cnParseFailure then
+							if not pcall(request.callback, response.body, errMsg) then self.cnParseFailure() end
+						else
+							request.callback(response.body, errMsg, unpack(request.callbackParams or {}))
+						end'''),
         # 查询与取回之间可能下架，按请求批次而非商品数量判定完成。
         ('local max_block_size = 10', '''local max_block_size = 10
 	if quantity_found == 0 then return callback({}) end
 	local remaining = math.ceil(quantity_found / max_block_size)'''),
         ('if #items >= quantity_found then', 'remaining = remaining - 1\n\t\t\tif remaining == 0 then'),
-        ('for _, trade_entry in pairs(response.result) do', '''for _, trade_entry in pairs(response.result) do
+        ('for _, trade_entry in pairs(response.result) do', '''for _, trade_entry in ipairs(response.result) do
 				if trade_entry.item and trade_entry.listing and trade_entry.listing.price then'''),
+        # 宝石和通货没有装备的 rarity，一些纯标签属性也没有数值。
+        ('"Rarity: " .. item.rarity)', '"Rarity: " .. (item.rarity or "Normal"))'),
+        ('if item.name ~= "" then', 'if item.name and item.name ~= "" then'),
+        ('local name = escapeGGGString(property.name)', '''local name = property.values and property.values[1] and property.values[1][1]
+							and escapeGGGString(property.name or "")'''),
+        ('if requirement.name == "Level"  then', 'if requirement.name == "Level" and requirement.values and requirement.values[1] then'),
         ('trader = trade_entry.listing.account.name,', 'trader = trade_entry.listing.account and trade_entry.listing.account.name or "",'),
         ('local function processLine(modLine)', '''local function processLine(modLine)
 					if type(modLine) == "string" then return escapeGGGString(modLine) end'''),
-        ('id = trade_entry.id\n\t\t\t\t})', 'id = trade_entry.id, indexed = trade_entry.listing.indexed\n\t\t\t\t})\n\t\t\t\tend'),
+        ('id = trade_entry.id\n\t\t\t\t})', '''id = trade_entry.id, indexed = trade_entry.listing.indexed,
+					properties = item.properties, requirements = item.requirements, stackSize = item.stackSize,
+				})
+				end'''),
         ('weight = trade_entry.item.pseudoMods and pseudoModLine:match', 'weight = type(pseudoModLine) == "string" and pseudoModLine:match'),
         ('errMsg = json_data and json_data.error or "Failed to parse trade leagues JSON"',
          'return callback({}, "Failed to parse trade leagues JSON")'),

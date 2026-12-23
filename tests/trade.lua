@@ -47,6 +47,7 @@ do
 		has(CN.tooltip("Price: 2 " .. id), "2 " .. zh)
 	end
 	assert(CN.setMode("tw"))
+	assert(CN.tradeLeague("Standard") == "標準")
 	has(CN.tooltip(price),"2200 神聖石")
 	has(CN.display("Orb of Annulment"), "無效石")
 	for _, pair in ipairs({{"both","神圣石"},{"both_tw","神聖石"}}) do

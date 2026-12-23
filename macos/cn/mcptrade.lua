@@ -57,10 +57,25 @@ local function evaluate(b, slot, raw, data)
 	return {compatible=true, summary=data.summary(after)}
 end
 
+-- 只保留游戏属性的名称与值（含宝石等级和品质），不转发原始挂牌对象。
+local function fields(entries)
+	if not entries then return end
+	local list = {}
+	for _, attr in ipairs(entries) do
+		local values = {}
+		for _, pair in ipairs(attr.values or {}) do
+			if type(pair[1]) == "string" or type(pair[1]) == "number" then values[#values+1] = pair[1] end
+		end
+		if type(attr.name) == "string" then list[#list+1] = {name=attr.name,values=values} end
+	end
+	return list
+end
+
 function M.start(job, args, data, json)
 	local b = job.build
 	local request = new("TradeQueryRequests"):TradeQueryRequests(b.itemsTab.tradeQuery.tradeQueryRequests.rateLimiter)
 	job.request = request
+	request.cnParseFailure = function() job.fail("Cannot read this trade result. Check the item type and retry.") end
 	-- 异步回调只能交付给发起请求时的客户端和构筑。
 	local function guarded(fn)
 		return function(value, err)
@@ -100,6 +115,7 @@ function M.start(job, args, data, json)
 			end
 			for _, entry in ipairs(items) do
 				local record = {id=entry.id, indexed=entry.indexed, item=entry.item_string,
+					properties=fields(entry.properties), requirements=fields(entry.requirements), stackSize=entry.stackSize,
 					price={currency=entry.currency, amount=entry.amount, type=entry.priceType,
 						zh=CN.withLanguage("zh",CN.tradeCurrency,entry.currency), tw=CN.withLanguage("tw",CN.tradeCurrency,entry.currency)}}
 				if args.slot then
