@@ -33,6 +33,7 @@ function CN.toTraditional(text)
 		:gsub("鼠標","滑鼠"):gsub("快捷鍵","快速鍵"):gsub("文件夾","資料夾"):gsub("文件","檔案")
 		:gsub("幾率","機率"):gsub("几率","機率"):gsub("復制","複製"):gsub("粘貼","貼上")
 		:gsub("鬥篷","斗篷"):gsub("沈重","沉重"):gsub("徵服","征服")
+		:gsub("低魔力","貧魔")
 	if count >= 8192 then converted, count = {}, 0 end
 	converted[text], count = value, count + 1
 	return value

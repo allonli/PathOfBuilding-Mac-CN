@@ -101,7 +101,7 @@ local function dispatch(host, line)
 	if not isObject(params) then return respond(id,nil,-32602,"Invalid params") end
 	if method == "initialize" then
 		return respond(id,{protocolVersion=versions[params.protocolVersion] and params.protocolVersion or "2025-11-25",
-			capabilities={tools={listChanged=false}}, serverInfo={name="pob2-bilingual",version="0.4.2"}})
+			capabilities={tools={listChanged=false}}, serverInfo={name="pob2-bilingual",version="0.4.3"}})
 	elseif method == "ping" then return respond(id,setmetatable({},object))
 	elseif method == "tools/list" then return respond(id,{tools=tools})
 	elseif method ~= "tools/call" then return respond(id,nil,-32601,"Method not found") end

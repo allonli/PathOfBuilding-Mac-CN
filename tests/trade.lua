@@ -8,6 +8,13 @@ do
 	end
 	assert(CN.setMode("zh"))
 	has(CN.tooltip(price), "2200 神圣石")
+	has(CN.tooltip("Agony Guard"), "苦痛之卫")
+	has(CN.tooltip("Plague Tower"), "瘟疫之塔")
+	has(CN.tooltip("Damnation Ornament"), "诅咒饰物")
+	has(CN.tooltip("Allocates Chakra of Thought"), "思维脉轮")
+	has(CN.tooltip("Concentrated Ultimate Mana Flask of the Sylvan"), "浓缩的终极魔力药剂（林地）")
+	has(CN.tooltip("Supported Skills deal 35% more Melee Physical Damage"), "近战物理伤害额外提高 35%")
+	has(CN.tooltip("Can Block Projectile Damage from enemies within 1.5 metres"), "1.5 米内")
 	has(CN.tooltip("Grants Skill: Level 18 Feasting Blade"), "18 级噬血之刃")
 	has(CN.tooltip(score), "总秒伤：+61.2%^7（权重 1.00）")
 	has(CN.tooltip("  ^2Overall: +61.2%"), "综合评分：+61.2%")

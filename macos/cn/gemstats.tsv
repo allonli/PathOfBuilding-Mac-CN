@@ -4,6 +4,12 @@
 # metre to Melee Strike Range	近战打击范围 {1} 米
 # metre to wave radius	波动半径 {1} 米
 # metres to Chilling radius	冰缓半径 {1} 米
+Can Block Damage from enemies within # metre	可格挡来自 {1} 米内敌人的伤害
+Can Block Damage from enemies within # metres	可格挡来自 {1} 米内敌人的伤害
+Can Block Projectile Damage from enemies within # metre	可格挡来自 {1} 米内敌人的投射物伤害
+Can Block Projectile Damage from enemies within # metres	可格挡来自 {1} 米内敌人的投射物伤害
+Supported Skills deal #% more Melee Physical Damage	被辅助技能造成的近战物理伤害额外提高 {1}%
+Supported Skills have #% less Attack Speed	被辅助技能的攻击速度额外降低 {1}%
 # metres to dash width	冲刺宽度 {1} 米
 # metres to eruption radius	喷发半径 {1} 米
 # metres to explosion radius	爆炸半径 {1} 米

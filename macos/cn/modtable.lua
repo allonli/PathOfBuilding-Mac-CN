@@ -37,6 +37,7 @@ local terms = {
 	["Can Gain Mana"]="可获得魔力", ["Can Gain Life"]="可获得生命", ["Can Sprint"]="可冲刺",
 	["Not Cannot Sprint"]="可冲刺", ["Not No Inherent Mana Regen"]="固有魔力再生生效",
 	["Not No Inherent Life Regen"]="固有生命再生生效", ["Low Life"]="低生命", ["Full Life"]="满生命",
+	["Low Mana"]="低魔力",
 	["Main Hand Attack"]="主手攻击", ["Off Hand Attack"]="副手攻击", ["Weapon Set"]="武器组",
 	["Blood Stance"]="血姿态", ["Sand Stance"]="沙姿态", ["Pride Max Effect"]="骄傲效果最大",
 	Combat="战斗中", Effective="实际秒伤模式", ["Enemy Condition"]="敌人条件", ["Parent Condition"]="主体条件",
@@ -51,7 +52,7 @@ local traditional = {
 local function term(name)
 	if CN.traditional() and traditional[name] then return traditional[name] end
 	local key = name:lower()
-	local value = terms[name] or CN.dict.tag[key] or CN.dict.gem[key]
+	local value = terms[name] or CN.dict.tag[key] or CN.dict.gem[key] or CN.breakdown(name)
 	if value then return value end
 	local stat = CN.statLabels[name]
 	if stat then return stat[1] end

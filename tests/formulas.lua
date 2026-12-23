@@ -1,6 +1,13 @@
 -- 通过明细的显示入口核对颜色、缩进、数值精度和运算符，未识别的说明不做局部替换。
 do
 	local cases = {
+		["Base Physical Damage Reduction: 7%"] = "基础物理伤害减免: 7%",
+		["Total Physical Damage Reduction: 57%"] = "物理伤害减免合计: 57%",
+		["Armour contributing to reduction: 4,963"] = "参与减伤的护甲值: 4,963",
+		["49% percent of Armour applies"] = "49% 的护甲值参与减伤",
+		["Mana through MoM: 228"] = "由心灵升华分摊的魔力: 228",
+		["x 0.92 (portion taken from life)"] = "× 0.92 (由生命承担的比例)",
+		["/ 0.08 (portion taken from mana)"] = "/ 0.08 (由魔力承担的比例)",
 		["from Config: 962"] = "来自配置: 962",
 		["67,478.3 ^8(average hit)"] = "67,478.3 ^8(平均击中伤害)",
 		["x 9.00 ^8(number of hits)"] = "× 9.00 ^8(击中次数)",

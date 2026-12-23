@@ -1,5 +1,8 @@
 -- 计算明细沿用原式的运算符、数值精度、缩进和颜色，只替换说明文字。
 local headers = {
+	["Total life protected:"]="受保护的生命总量：",
+	["Lowest Of Armour And Evasion On Helmet"]="头盔护甲与闪避值中的较小值",
+	["Physical Damage Reduction"]="物理伤害减免",
 	["Crit confirmation roll:"]="暴击确认判定：", ["Crit Chance is Lucky:"]="暴击率幸运：",
 	["Critical Strike Bifurcates:"]="暴击分裂：", ["Inevitable Critical Hits:"]="必定暴击：",
 	["Approximate hit chance at:"]="不同距离的预估命中率：",
@@ -100,6 +103,10 @@ local notes = {
 	["minimum"]="最小值", ["maximum"]="最大值", ["avg"]="平均值",
 	["crit min"]="暴击最小值", ["crit max"]="暴击最大值", ["crit avg"]="暴击平均值",
 	["base from life"]="来自生命的基础值", ["increased threshold"]="阈值提高", ["stun multiplier"]="晕眩倍率",
+	["base from item"]="来自装备的基础值", ["unreserved mana"]="未保留魔力",
+	["portion taken from life"]="由生命承担的比例", ["portion taken from mana"]="由魔力承担的比例",
+	["effective life"]="有效生命", ["mana through mom"]="由心灵升华分摊的魔力",
+	["armour contributing to reduction"]="参与减伤的护甲值", ["percent of armour applies"]="的护甲值参与减伤",
 	["effective enemy stun damage"]="敌人的实际晕眩伤害", ["stun threshold"]="晕眩阈值",
 	["enemy physical damage reduction"]="敌人物理减伤", ["physical damage reduction"]="物理减伤",
 	["enemy resistance"]="敌人抗性", ["enemy crit effect"]="敌人暴击效果", ["enemy pen"]="敌人穿透",
@@ -120,6 +127,9 @@ for _, name in ipairs({"Physical", "Fire", "Cold", "Lightning", "Chaos", "Elemen
 	headers["Final " .. name .. " Damage taken:"] = "最终承受的" .. zh .. "伤害："
 	notes["base " .. name:lower() .. " damage taken"] = "基础" .. zh .. "承伤倍率"
 	headers[name .. " Resist Max"] = zh .. "抗性上限"
+	headers["Armour Applies To " .. name .. " Damage Taken"] = "护甲作用于承受的" .. zh .. "伤害"
+	notes["base " .. name:lower() .. " damage reduction"] = "基础" .. zh .. "伤害减免"
+	notes["total " .. name:lower() .. " damage reduction"] = zh .. "伤害减免合计"
 end
 for _, name in ipairs({"Base", "Total", "Life", "Mana", "Energy Shield", "Strength", "Dexterity",
 	"Intelligence", "Crit Chance", "Chance to Hit", "Attack Rate", "Cast Rate", "Hit Rate", "Average Damage"}) do

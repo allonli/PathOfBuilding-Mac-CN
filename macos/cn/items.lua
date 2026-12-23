@@ -135,18 +135,25 @@ local template = {
 }
 -- 随机稀有名只组合已知前后缀，自定义名称不拆分。
 local rarePrefix = { Maelstrom="漩涡", Empyrean="苍穹", Behemoth="巨兽", Woe="灾厄",
+	Agony="苦痛", Damnation="诅咒", Plague="瘟疫",
 	Miracle="奇迹", Glyph="符文", Phoenix="凤凰", Viper="毒蛇", Sable="乌黑", Dread="恐惧",
 	Doom="末日", Death="死亡", Dragon="巨龙", Blood="鲜血", Demon="恶魔", Apocalypse="天启",
 	Rune="符文", Sol="烈日", Grim="冷酷", Storm="风暴", Corruption="腐蚀", Honour="荣耀" }
 local rareSuffix = { Star="之星", Turn="之环", Beads="珠链", Slicer="切割者",
+	Guard="之卫", Ornament="饰物", Tower="之塔",
 	Mantle="披风", Nails="利爪", Hold="之握", Gutter="剖腹者", Gate="之门", Goad="之刺",
 	Bite="之噬", Fang="之牙", Edge="之刃", Sever="斩刃", Cleaver="劈砍者", Razor="利刃",
 	Thirst="之渴", Bane="之祸", Song="之歌", Brand="烙印", Impaler="穿刺者", Spell="咒刃" }
+local flaskPrefix = {Seething="沸腾", Concentrated="浓缩", Potent="强效"}
+local flaskSuffix = {Perpetual="永续", Sylvan="林地", Verdant="青翠", Distiller="蒸馏师"}
 local function itemTitle(line)
 	local first, last = line:match("^(%a+) (%a+)$")
 	if rarePrefix[first] and rareSuffix[last] then return rarePrefix[first] .. rareSuffix[last] end
-	local flask = line:match("^Seething (.- Flask) of the Perpetual$")
-	if flask and CN.dict.item[flask:lower()] then return "沸腾的" .. CN.dict.item[flask:lower()] .. "（永续）" end
+	local affix, flask, suffix = line:match("^(%a+) (.- Flask) of the (%a+)$")
+	if flask and CN.dict.item[flask:lower()] then
+		local prefix, ending = flaskPrefix[affix], flaskSuffix[suffix]
+		if prefix and ending then return prefix .. "的" .. CN.dict.item[flask:lower()] .. "（" .. ending .. "）" end
+	end
 	local slot, number = line:match("^(.-) (#?%d+)$")
 	if types[slot] then return types[slot] .. " " .. number end
 	local level, rest = line:match("^(%+%d+ )(.+)$")
@@ -222,6 +229,8 @@ local exactMods = {
 	["Instant Recovery"]="立即回复", ["Grenade Skills Fire an additional Projectile"]="手雷技能额外发射一枚投射物",
 }
 local function mod(line)
+	local node = line:match("^Allocates (.+)$")
+	if node and CN.dict.node[node:lower()] then return "配置天赋：" .. CN.dict.node[node:lower()] end
 	if exactMods[line] then return exactMods[line] end
 	local min, max, kind, target = line:match("^Adds ([%d%.%+%-%(%)]+) to ([%d%.%+%-%(%)]+) (%a+) Damage(.*)$")
 	if min and words[kind] and (target == "" or target == " to Attacks" or target == " to Spells") then
@@ -402,9 +411,11 @@ function CN.items(text)
 	end
 	if line:find("[\128-\255]") then
 		if CN.chinese() then
-			line = line:gsub("^Seething ", "沸腾的"):gsub("^Potent ", "强效的")
-				:gsub(" of the Verdant$", "（青翠）"):gsub(" of the Distiller$", "（蒸馏师）")
-				:gsub(" of the Perpetual$", "（永续）")
+			line = line:gsub("^(%a+) ", function(key)
+				if flaskPrefix[key] then return flaskPrefix[key] .. "的" end
+			end):gsub(" of the (%a+)$", function(key)
+				if flaskSuffix[key] then return "（" .. flaskSuffix[key] .. "）" end
+			end)
 		end
 		return prefix .. line .. tail
 	end
