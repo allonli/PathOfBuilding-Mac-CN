@@ -12,7 +12,7 @@ def compact(value):
     return " ".join(value.split())
 
 
-def generate(data, target):
+def original(data):
     def load(name):
         return json.loads((data / name).read_text(encoding="utf-8"))
 
@@ -20,8 +20,7 @@ def generate(data, target):
     rows = {}
     # 原词表将两个中文地区写在同一行，例如「狂热之弓（盲信之弓）」。
     tw = {}
-    names = dict(line.split("\t") for line in Path(__file__).with_name("glossary_tw.tsv").read_text().splitlines())
-    names = {en.casefold(): value for en, value in names.items()}
+    names = traditional_names()
     with (data / "glossary.csv").open(encoding="utf-8-sig", newline="") as f:
         for row in csv.DictReader(f):
             if row["tgt_lng"] != "zh-CN":
@@ -64,6 +63,30 @@ def generate(data, target):
         en, zh = record["en"], record["zh"].rstrip(" 。")
         if en.count("#") == zh.count("#"):
             rows["stat", en.lower()] = zh
+    return rows, tw, names
+
+
+def traditional_names():
+    names = Path(__file__).with_name("glossary_tw.tsv").read_text().splitlines()
+    return {en.casefold(): value for en, value in (line.split("\t") for line in names)}
+
+
+def generate(data, target, seed=None):
+    if seed:
+        # 公开构建复用已发布的词典，不需要开发机上的原始抓取数据。
+        rows, tw, names = {}, {}, traditional_names()
+        previous = {}
+        for line in seed.read_text().splitlines():
+            kind, word, zh, hant, _, _ = line.split("\t")
+            rows[kind, word] = zh
+            previous[kind, word] = (zh, hant)
+        for line in Path(__file__).with_name("currencies.tsv").read_text().splitlines():
+            kind, word, zh, hant = line.split("\t")
+            rows[kind, word], tw[kind, word] = zh, hant
+            if "liquid " in word:
+                rows["item", word], tw["item", word] = zh, hant
+    else:
+        rows, tw, names = original(data)
     for line in Path(__file__).with_name("supplement.tsv").read_text().splitlines():
         name, zh = line.split("\t")
         if "#" in name:
@@ -104,6 +127,11 @@ def generate(data, target):
             if section == "trade_mods" and en.count("#") != zh.count("#"):
                 raise ValueError(f"交易词缀占位符不匹配 {en}")
             rows[section, compact(en).lower()] = zh
+    for line in Path(__file__).with_name("keywords.tsv").read_text().splitlines():
+        word, zh, *variant = line.split("\t")
+        rows["keyword", word] = zh
+        if variant:
+            tw["keyword", word] = variant[0]
     for source in ("tree_tw.tsv", "skills_tw.tsv"):
         for line in Path(__file__).with_name(source).read_text().splitlines():
             kind, name, value = line.split("\t")
@@ -115,6 +143,8 @@ def generate(data, target):
     lines = []
     for (kind, name), zh in sorted(rows.items()):
         variant = tw.get((kind, name), "")
+        if seed and not variant and (kind, name) in previous and previous[kind, name][0] == zh:
+            variant = previous[kind, name][1]
         if not variant and kind in ("class", "gem", "node", "item", "monster", "tag", "currency", "league"):
             variant = names.get(name, "")
         lines.append("\t".join((kind, name, compact(zh), compact(variant))))

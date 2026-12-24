@@ -15,7 +15,7 @@ local terms = {
 	Xesht="薛斯", Hit="击中", Dot="持续伤害", Cast="施法", Thorns="荆棘", Area="范围", Ailment="异常状态",
 	MeleeHit="近战击中", Weapon="武器", Axe="斧", Bow="弓", Claw="爪", Dagger="匕首", Mace="锤",
 	Staff="长杖", Wand="法杖", Unarmed="空手", Fishing="鱼竿", Crossbow="弩", Flail="连枷",
-	Spear="长矛", Warstaff="战杖", Talisman="护符", WeaponMelee="近战武器", WeaponRanged="远程武器",
+	Spear="长矛", Quarterstaff="节杖", Talisman="护符", WeaponMelee="近战武器", WeaponRanged="远程武器",
 	Weapon1H="单手武器", Weapon2H="双手武器", SourceMask="范围与投射物", WeaponMask="全部武器类型",
 	Movement="移动", Vaal="瓦尔", Arrow="箭矢", Mine="地雷", Brand="烙印", Poison="中毒",
 	Bleed="流血", Ignite="点燃", MatchAll="全部满足", Debuff="减益", Level="等级",
@@ -45,6 +45,7 @@ local terms = {
 	["Gem tag"]="宝石标签", ["Monster Tag"]="怪物标签", True="是", False="否", Modifier="词缀", Override="覆盖值",
 }
 local traditional = {
+	Quarterstaff="細杖",
 	Xesht="烈許", Rage="盛怒", ["Enemy Heavy Stun Buildup"]="對敵人的沉重暈眩累積",
 	["Physical Heavy Stun Buildup"]="物理沉重暈眩累積", ["Rage Effect"]="盛怒效果",
 	["Ward Regen Percent"]="符文保護再生百分比", ["Can Gain Rage"]="可獲得盛怒", Cold="冰冷",

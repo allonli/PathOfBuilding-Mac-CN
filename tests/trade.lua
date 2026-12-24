@@ -8,6 +8,8 @@ do
 	end
 	assert(CN.setMode("zh"))
 	has(CN.tooltip(price), "2200 神圣石")
+	has(CN.tooltip("Tower Shield"), "塔盾")
+	has(CN.tooltip("^x7F7F7FKalguuran Tower Shield"), "^x7F7F7F卡古兰塔盾")
 	has(CN.tooltip("Agony Guard"), "苦痛之卫")
 	has(CN.tooltip("Plague Tower"), "瘟疫之塔")
 	has(CN.tooltip("Damnation Ornament"), "诅咒饰物")
@@ -17,6 +19,9 @@ do
 	has(CN.tooltip("Compact 终极魔力药剂 of the Verdant"), "紧凑的终极魔力药剂（苍翠）")
 	has(CN.tooltip("Fate Twirl"), "命运之旋")
 	has(CN.tooltip("Maelström Refuge"), "漩涡庇护")
+	has(CN.tooltip("Oblivion Paw"), "湮灭兽爪")
+	has(CN.tooltip("Ghoul Hand"), "食尸鬼之手")
+	has(CN.tooltip("Storm Guard"), "风暴之卫")
 	has(CN.items("Sable Edge"), "玄锋")
 	assert(CN.items("My Sword") == "My Sword")
 	has(CN.tooltip("92% chance to Intimidate enemies in your Presence on kill"), "92% 的几率威吓")
@@ -47,6 +52,7 @@ do
 	local mods = LoadModule("Data/QueryMods")
 	for _, language in ipairs({"tw", "zh"}) do
 		assert(CN.setMode(language))
+		has(CN.tooltip("Soul Core of Tacati"), language == "tw" and "特卡蒂靈魂核心" or "塔卡提的灵核")
 		for _, emotion in pairs(data.emotions) do
 			local title = CN.tooltip(emotion.name)
 			assert(title == CN.name("item", emotion.name) and not title:find("%a"), emotion.name)
@@ -74,6 +80,7 @@ do
 		has(CN.tooltip("Price: 2 " .. id), "2 " .. zh)
 	end
 	assert(CN.setMode("tw"))
+	has(CN.tooltip("Kalguuran Tower Shield"), "卡爾葛塔盾")
 	assert(CN.tradeLeague("Standard") == "標準")
 	has(CN.tooltip(price),"2200 神聖石")
 	has(CN.tooltip("Full-bodied Ultimate Mana Flask of the Sylvan"), "濃郁的終極魔力藥劑（森林）")

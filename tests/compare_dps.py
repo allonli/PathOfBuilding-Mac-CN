@@ -1,5 +1,6 @@
-"""运行 python3 tests/compare_dps.py，离线对照英文原版和双语包的两套剔骨构筑。"""
+"""离线对照英文原版和双语包的单手、双持剔骨构筑。"""
 import ctypes
+import json
 import os
 from pathlib import Path
 import shutil
@@ -10,9 +11,10 @@ import xml.etree.ElementTree as ET
 
 
 ROOT = Path(__file__).resolve().parents[1]
-ORIGINAL = Path.home() / "Library/Application Support/PathOfBuildingMacPoE2/src"
+CORE = json.loads((ROOT / "macos/cn/version.json").read_text())["core"]
+ORIGINAL = Path(os.environ.get("POB_TEST_CORE", Path.home() / "Library/Application Support/PathOfBuildingMacPoE2/src"))
 ARCHIVE = ROOT / "build-cn/PoB2-Bilingual.zip"
-EN_APP = Path("/Applications/Path of Building - PoE2.app/Contents")
+EN_APP = Path(os.environ.get("POB_TEST_CONTENTS", "/Applications/Path of Building - PoE2.app/Contents"))
 
 
 def lua(script):
@@ -52,12 +54,14 @@ def run(src, app, temp, mode, case=None):
         shutil.copyfile(src / "mac_entry.lua", work / "mac_entry.lua")
     if mode in ("tw", "both_tw"):
         (work / "language").write_text(mode + "\n")
-    assert ET.parse(work / "manifest.xml").find("Version").get("number") == "0.27.0"
+    assert ET.parse(work / "manifest.xml").find("Version").get("number") == CORE
     # 使用同一份离线封装，禁止版本检查，不触碰日常使用的设置或存档。
     wrapper = (ORIGINAL / "HeadlessWrapper.lua").read_text()
     wrapper, entry, _ = wrapper.partition('dofile("Launch.lua")')
     assert entry and wrapper.startswith("#@")
     wrapper = wrapper.split("\n", 1)[1]
+    if 'dofile("_SimpleGraphic.def.lua")' in wrapper:
+        shutil.copyfile(ORIGINAL / "_SimpleGraphic.def.lua", work / "_SimpleGraphic.def.lua")
     script = wrapper + BOOT
     if mode == "both" and case is None:
         for check in ("language", "tree", "items", "screens", "character", "keys", "sidebar",
@@ -99,6 +103,7 @@ elseif mode ~= "original" then
 end
 runCallback("OnInit")
 runCallback("OnFrame")
+local mainObject = mainObject or __mainObject__
 build = mainObject.main.modes["BUILD"]
 """
 
@@ -119,11 +124,19 @@ local function check(label, raw)
     local weapon = new("Item"):Item(raw)
     assert(weapon.base)
     build.itemsTab:AddItem(weapon)
+    if label == "dual" then
+        local second = new("Item"):Item("Rarity: NORMAL\nShortsword")
+        build.itemsTab:AddItem(second, true)
+        build.itemsTab.slots["Weapon 2"]:SetSelItemId(second.id)
+    end
     build.mainSocketGroup = 1
     build.calcsTab:BuildOutput()
     local out = build.calcsTab.mainOutput
     assert(build.calcsTab.mainEnv.player.mainSkill.activeEffect.grantedEffect.name == "Eviscerate")
     assert(out.TotalDPS > 0 and out.CombinedDPS > 0)
+    local hands = label == "dual" and 2 or 1
+    assert(math.abs(out.TotalDPS - out.AverageDamage * out.Speed * hands) < 0.00001, "剔骨双手命中计数错误")
+    assert(math.abs(out.AverageBurstDamage - out.AverageDamage * out.AverageBurstHits) < 0.00001)
     local tooltip = new("Tooltip"):Tooltip()
     LoadModule("Classes/GemTooltip").AddGemTooltip(tooltip, build, build.skillsTab.socketGroupList[1].gemList[1])
     local title = StripEscapes(tooltip.lines[1].text):match("^%s*(.-)%s*$")
@@ -143,18 +156,20 @@ local function check(label, raw)
     end
     print(mode, label, title, out.TotalDPS, out.CombinedDPS, out.Life)
     local stats = assert(io.open(label..".tsv", "w"))
-    for _, k in ipairs({"AverageDamage", "Speed", "TotalDPS", "CombinedDPS", "Life", "Mana"}) do
+    for _, k in ipairs({"AverageDamage", "AverageBurstDamage", "AverageBurstHits", "Speed", "TotalDPS", "CombinedDPS", "Life", "Mana"}) do
         stats:write(k, "\t", string.format("%.17g", assert(out[k])), "\n")
     end
     stats:close()
     local f = assert(io.open(label..".xml", "w"))
     f:write(assert(build:SaveDB("fixture")))
     f:close()
-    return out.TotalDPS
+    return out.TotalDPS, out.AverageBurstHits
 end
-local plain = check("plain", "Rarity: NORMAL\nShortsword")
+local plain, hits = check("plain", "Rarity: NORMAL\nShortsword")
 local magic = check("magic", "Rarity: MAGIC\nShortsword\nImplicits: 0\n50% increased Physical Damage")
 assert(magic > plain, "weapon modifier did not apply")
+local _, dualHits = check("dual", "Rarity: NORMAL\nShortsword")
+assert(dualHits == hits * 2, "剔骨整轮命中次数未包含副手")
 """
 
 def main():
@@ -165,11 +180,11 @@ def main():
         base = run(ORIGINAL, EN_APP, root, "original")
         for mode in ("both", "zh", "en", "tw", "both_tw"):
             cn = run(app / "Resources/src", app, root, mode)
-            for label in ("plain", "magic"):
+            for label in ("plain", "magic", "dual"):
                 for ext in ("tsv", "xml"):
                     name = f"{label}.{ext}"
                     assert (base / name).read_bytes() == (cn / name).read_bytes(), (mode, name)
-    print("剔骨两套武器、五种显示模式的数值及存档 XML 与英文版完全一致。")
+    print("剔骨三套武器、五种显示模式的数值及存档 XML 与英文版完全一致。")
 
 
 if __name__ == "__main__":

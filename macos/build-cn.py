@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""用已安装的 mac-v0.1.4 运行库及 0.27.0 核心生成独立、离线的双语版。"""
+"""从指定的 Mac 运行库和已校验的 PoB 2 核心生成独立双语版。"""
 import argparse
 import hashlib
+import json
 import tempfile
 from pathlib import Path
 import plistlib
+import re
 import shutil
 import subprocess
 import xml.etree.ElementTree as ET
@@ -18,7 +20,12 @@ ROOT = MAC.parent
 BUILD = ROOT / "build-cn"
 APP = "PoB2 Bilingual"
 SUPPORT = "PathOfBuildingMacPoE2CN"
-VERSION = "0.27.0"
+RELEASE = json.loads((MAC / "cn/version.json").read_text())
+VERSION = RELEASE["core"]
+if (not re.fullmatch(r"[0-9]+\.[0-9]+(?:\.[0-9]+)?", RELEASE["version"])
+        or not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", VERSION)
+        or not isinstance(RELEASE["build"], int) or RELEASE["build"] < 1):
+    raise ValueError("无效的双语版发布版本")
 
 
 def run(*cmd):
@@ -29,7 +36,7 @@ def stage_core(source, src):
     # 只取上游发布清单中的程序文件，绝不打包 OAuth 令牌、账号、缓存或用户存档。
     manifest = source / "manifest.xml"
     doc = ET.parse(manifest)
-    if doc.find("Version").get("number") != VERSION:
+    if doc.find("Version").get("number") != VERSION or doc.find("Version").get("platform") != "macos":
         raise ValueError(f"需要 PoB 2 {VERSION} 的 macOS 核心")
     src.mkdir()
     shutil.copyfile(manifest, src / "manifest.xml")
@@ -40,12 +47,18 @@ def stage_core(source, src):
                     "Launch.lua", "LaunchServer.lua", "GameVersions.lua", "UpdateApply.lua",
                     "UpdateCheck.lua", "changelog.txt", "help.txt", "LICENSE.md")):
             raise ValueError(f"清单包含意外文件 {path}")
+        contents = (source / path).read_bytes()
+        # 上游有些清单按 Windows 换行计算校验值，和 UpdateCheck.lua 同时接受这两种格式。
+        digest = record.get("sha1")
+        if (hashlib.sha1(contents).hexdigest() != digest and
+                hashlib.sha1(contents.replace(b"\n", b"\r\n")).hexdigest() != digest):
+            raise ValueError(f"核心文件与清单不一致 {path}")
         (src / path).parent.mkdir(exist_ok=True, parents=True)
-        shutil.copyfile(source / path, src / path)
-    patch(src)
+        (src / path).write_bytes(contents)
+    patch(src, RELEASE)
 
 
-def assemble(data, base, core, stage):
+def assemble(data, base, core, stage, seed):
     contents = stage / "Contents"
     exe, res = contents / "MacOS", contents / "Resources"
     exe.mkdir(parents=True)
@@ -66,14 +79,23 @@ def assemble(data, base, core, stage):
     shutil.copyfile(MAC / "cn/tree.tsv", cn / "tree.tsv")
     shutil.copyfile(MAC / "cn/tree_tw.tsv", cn / "tree_tw.tsv")
     shutil.copytree(MAC / "cn/licenses", cn / "licenses")
-    vocab = prepare_model(ROOT / "build-data/translation", cn / "model", exe)
+    if seed:
+        model = base / "Resources/cn/model"
+        shutil.copytree(model, cn / "model", copy_function=shutil.copyfile)
+        vocab = (model / "vocab.tsv").read_text()
+        for name in ("cntranslate.dylib", "libonnxruntime.1.22.1.dylib"):
+            shutil.copy(base / "MacOS" / name, exe)
+    else:
+        vocab = prepare_model(ROOT / "build-data/translation", cn / "model", exe)
     mcp = ["clang++", "-std=c++17", "-O2", "-arch", "arm64", "-mmacosx-version-min=13.3", MAC / "cn/mcp.mm"]
     run(*mcp, "-DPOB_MCP_STDIO", "-fobjc-arc", "-framework", "Foundation", "-o", exe / "pob2-mcp")
     run(*mcp, "-dynamiclib", "-install_name", "@rpath/pob2rpc.dylib", "-o", exe / "pob2rpc.dylib")
-    for binary in ("pob2-mcp", "pob2rpc.dylib"):
+    run("swiftc", "-target", "arm64-apple-macosx13.3", "-parse-as-library", "-O",
+        MAC / "cn/Updater.swift", "-o", exe / "pob2-update")
+    for binary in ("pob2-mcp", "pob2rpc.dylib", "pob2-update"):
         run("codesign", "--force", "--sign", "-", exe / binary)
 
-    text = generate(data, cn)
+    text = generate(data, cn, base / "Resources/cn/dictionary.tsv" if seed else None)
     # 除词表外也要覆盖设置页和各面板里写死的中文。
     chars = stage / "characters.txt"
     chars.write_text(text + "".join(c for c in vocab if "\u3400" <= c <= "\u9fff")
@@ -82,24 +104,27 @@ def assemble(data, base, core, stage):
     run("swiftc", MAC / "cn/atlas.swift", "-o", atlas)
     run(atlas, cn, chars)
     stamp = hashlib.sha256()
+    stamp.update((src / "manifest.xml").read_bytes())
     for path in sorted([*src.glob("*.lua"), *src.glob("Classes/*.lua"), *src.glob("Modules/*.lua")]):
         stamp.update(path.read_bytes())
     run("clang++", "-std=c++17", "-O2", "-arch", "arm64", "-mmacosx-version-min=11.0",
         f'-DPOB_BUNDLE_VERSION_STRING="{VERSION}-cn-{stamp.hexdigest()[:12]}"',
+        f'-DPOB_MAC_VERSION_STRING="{RELEASE["version"]}"',
         f'-DPOB_APP_SUPPORT_DIR="{SUPPORT}"', MAC / "launcher.cpp", "-o", exe / APP)
     info = plistlib.loads((MAC / "Info.plist.in").read_bytes())
     info.update(CFBundleExecutable=APP, CFBundleDisplayName=APP, CFBundleName=APP,
                 CFBundleIdentifier="me.allon.PoB2Bilingual", CFBundleIconFile="AppIcon",
-                LSMinimumSystemVersion="13.3", CFBundleVersion="11", CFBundleShortVersionString="0.4.4")
+                LSMinimumSystemVersion="13.3", CFBundleVersion=str(RELEASE["build"]),
+                CFBundleShortVersionString=RELEASE["version"], PoBCoreVersion=VERSION)
     (contents / "Info.plist").write_bytes(plistlib.dumps(info))
 
 
-def build(data, base, core):
+def build(data, base, core, seed=None):
     # 在同步目录中反复生成上千个文件会产生冲突副本，且 FinderInfo 会使签名失败。
     BUILD.mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
         stage = Path(tmp) / "stage"
-        assemble(data, base, core, stage)
+        assemble(data, seed or base, core, stage, seed)
         app = Path(tmp) / (APP + ".app")
         run("ditto", "--noextattr", "--norsrc", stage / "Contents", app / "Contents")
         run("codesign", "--force", "--sign", "-", "--options", "runtime", "--entitlements",
@@ -115,6 +140,7 @@ def build(data, base, core):
 if __name__ == "__main__":
     args = argparse.ArgumentParser(description=__doc__)
     args.add_argument("--data", type=Path, default=ROOT / "build-data")
+    args.add_argument("--seed", type=Path, help="从经校验的双语版 .app 复用运行库、翻译模型和基础词库")
     args.add_argument("--base", type=Path, default=Path("/Applications/Path of Building - PoE2.app"))
     args.add_argument("--core", type=Path, default=Path.home() / "Library/Application Support/PathOfBuildingMacPoE2/src")
     build(**vars(args.parse_args()))

@@ -10,7 +10,7 @@ _LABELS = {
     "Hex colour for positive values:": "正值颜色（十六进制）",
     "Hex colour for negative values:": "负值颜色（十六进制）",
     "Hex colour for highlight nodes:": "节点高亮颜色（十六进制）",
-    "Opt-in to weekly beta test builds:": "使用每周测试版",
+    "Auto-check for updates:": "自动检查双语版更新",
     "Show search circles at viewport edge": "在视野边缘标记搜索结果",
     "Styled Tooltips with Flavour Text:": "显示带背景故事的样式提示",
     "Show Animations:": "显示动画",
@@ -39,7 +39,7 @@ _SHORT = {
     "Hex colour for positive values:": "Positive hex  正值颜色",
     "Hex colour for negative values:": "Negative hex  负值颜色",
     "Hex colour for highlight nodes:": "Highlight hex  高亮颜色",
-    "Opt-in to weekly beta test builds:": "Weekly beta  每周测试版",
+    "Auto-check for updates:": "Auto-check  自动检查更新",
     "Show search circles at viewport edge": "Search markers  边缘搜索标记",
     "Styled Tooltips with Flavour Text:": "Flavour text  背景故事",
     "Show all item affixes sliders:": "Affix sliders  全部词缀滑块",
@@ -101,6 +101,17 @@ def patch_options(source: str) -> str:
                       'self.mcpEnabled = node.attrib.mcpEnabled == "true"\n\t\t\t\tif node.attrib.showAnimations then')
     header = _replace(header, "showTitlebarName = tostring(self.showTitlebarName),",
                       "mcpEnabled = tostring(self.mcpEnabled == true),\n\t\tshowTitlebarName = tostring(self.showTitlebarName),")
+    # 用双语稳定版检查替代上游每周测试版，沿用原有设置的保存和取消流程。
+    header = _replace(header, '''if node.attrib.betaTest then
+					self.betaTest = node.attrib.betaTest == "true"
+				end''', 'self.cnAutoUpdate = node.attrib.cnAutoUpdate ~= "false"')
+    header = _replace(header, 'betaTest = tostring(self.betaTest),', 'cnAutoUpdate = tostring(self.cnAutoUpdate ~= false),')
+    body = _replace(body, '''if not launch.devMode then
+			main:SetManifestBranch(self.betaTest and "beta" or "master")
+		end''', '')
+    body = _replace(body, '"^7Opt-in to weekly beta test builds:"', '"^7Auto-check for updates:"')
+    body = _replace(body, 'controls.betaTest.state = self.betaTest', 'controls.betaTest.state = self.betaTest ~= false')
+    body = body.replace("betaTest", "cnAutoUpdate")
     # 每增加一个控件行，单列和双列触发滚动条的高度也要增加 26 像素。
     body = _replace(body, "local oneColumnHeightReq = 850", "local oneColumnHeightReq = launch.devMode and 956 or 930")
     body = _replace(body, "and self.screenW >= columnWidth * 2", "and self.screenH >= 576 and self.screenW >= columnWidth * 2")

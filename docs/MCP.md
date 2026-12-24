@@ -54,7 +54,7 @@ ChatGPT 云端无法直接启动本机路径。适用的工作区可按 [OpenAI 
 
 ## 交易查询格式
 
-以本版 PoB 0.27.0 的 `TradeQueryRequests`、`TradeQueryGenerator`、`TradeHelpers` 和 `Data/TradeSiteStats` 为准。交易站内部格式可能变化，详见 [GGG 开发者文档与使用限制](https://www.pathofexile.com/developer/docs)。这里复用 PoB 的交易集成，不提供可独立调用的外部凭据。
+双语版 1.0 以 PoB 0.28.0 的 `TradeQueryRequests`、`TradeQueryGenerator`、`TradeHelpers` 和 `Data/TradeSiteStats` 为准。交易站内部格式可能变化，详见 [GGG 开发者文档与使用限制](https://www.pathofexile.com/developer/docs)。这里复用 PoB 的交易集成，不提供可独立调用的外部凭据。
 
 以下为 PoB 访问 `https://www.pathofexile.com` 时的请求和字段映射。AI 客户端只需调用上面的 MCP 工具。授权和限流由 PoB 处理。
 

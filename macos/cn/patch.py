@@ -1,4 +1,4 @@
-"""在隔离副本上接入 0.27.0 的显示逻辑。遇到上游源码漂移时停止打包。"""
+"""在隔离副本上接入显示逻辑。遇到上游源码漂移时停止打包。"""
 from .options import patch_options
 from .panels import patch_panels
 from .tree import patch_tree
@@ -16,11 +16,11 @@ from .searchpanels import patch_searchpanels
 
 def one(source, old, new):
     if source.count(old) != 1:
-        raise ValueError(f"未找到唯一的 PoB 0.27.0 源码锚点 {old!r}")
+        raise ValueError(f"未找到唯一的 PoB 源码锚点 {old!r}")
     return source.replace(old, new)
 
 
-def patch(src):
+def patch(src, release):
     def edit(file, changes):
         path = src / (file + ".lua")
         text = path.read_text()
@@ -33,15 +33,14 @@ def patch(src):
     text = patch_options(main.read_text())
     text = one(text, 'function main:OnFrame()', 'function main:OnFrame()\n\tCN.poll()')
     text = one(text, 'self:CallMode("OnFrame", self.inputEvents, self.viewPort)',
-               'self:CallMode("OnFrame", self.inputEvents, self.viewPort)\n\tCN.pollMcp(self)')
+               'self:CallMode("OnFrame", self.inputEvents, self.viewPort)\n\tCN.pollMcp(self)\n\tCN.pollUpdate()')
     first = text.index("\tif launch.devMode or (GetScriptPath()")
     last = text.index("\tself.buildSortMode", first)
     text = text[:first] + '\tself.userPath = os.getenv("POB_MAC_USER_DIR") .. "/Profile/"\n\n' + text[last:]
     text = one(text, 'return launch.updateCheckRunning and launch.updateProgress or "Check for Update"',
-               'return CN.ui("Local build", "本地版", 134)')
-    text = one(text, "controls.betaTest.state = self.betaTest",
-               "controls.betaTest.state = false\n\tcontrols.betaTest.enabled = false")
-    text = one(text, 'main:SetManifestBranch(self.betaTest and "beta" or "master")', '-- 此版本随应用更新。')
+               'return CN.updateLabel()')
+    text = one(text, 'return "^8PoB Community Fork"',
+               'return "^8" .. CN.ui("Bilingual", "双语版") .. " " .. CN.version')
     text = one(text, 'function main:OnKeyDown(key, doubleClick)', '''function main:OnKeyDown(key, doubleClick)
 	if key == "F8" and not self.popups[1] then
 		self:OpenOptionsPopup()
@@ -127,18 +126,22 @@ def patch(src):
     text = one(text, 'function launch:OnFrame()', 'function launch:OnFrame()\n\tCN.attachInput()')
     text = one(text, 'function launch:OnChar(key)', 'function launch:OnChar(key)\n\tkey = CN.inputChar(key)')
     text = one(text, 'function launch:OnExit()', 'function launch:OnExit()\n\tCN.enableMcp(false)\n\tCN.detachInput()\n\tCN.shutdown()')
-    first = text.index("function launch:CheckForUpdate(inBackground)")
+    # 双语版只安装整包。即使首装标志残留，也不运行会原地覆盖汉化的上游更新器。
+    first = text.index('\tlocal firstRunFile = io.open("first.run"')
+    text = text[:first] + text[text.index('\tlocal xml = require("xml")', first):]
+    text = one(text, 'if not self.devMode and not firstRunFile then', 'if not self.devMode then')
+    first = text.index("function launch:ApplyUpdate(mode)")
     last = text.index("function launch:ShowPrompt", first)
-    # 直接应用上游清单会覆盖本地化文件，固定此构建的核心版本。
     launch.write_text(text[:first] + '''function launch:CheckForUpdate(inBackground)
 	self.lastUpdateCheck = GetTime()
-	if not inBackground then
-		main:OpenMessagePopup("PoB2 Bilingual", CN.ui("Core 0.27.0. Update with the bilingual app.", "核心 0.27.0，随双语应用更新。"))
-	end
+	CN.checkUpdate(inBackground)
 end
 
 ''' + text[last:])
-    (src / "mac_entry.lua").write_text('dofile(os.getenv("SG_BASE_PATH") .. "/cn/language.lua")\ndofile("Launch.lua")\n')
+    (src / "mac_entry.lua").write_text('dofile(os.getenv("SG_BASE_PATH") .. "/cn/language.lua")\n'
+                                       f'CN.version, CN.coreVersion = "{release["version"]}", "{release["core"]}"\n'
+                                       'dofile(CN.root .. "/update.lua")\n'
+                                       'dofile("Launch.lua")\n')
 
     edit("Modules/Build", [
         ('self.controls.characterLevel, "RIGHT" }, { 8, 0, 90, 20 }',
@@ -218,17 +221,20 @@ end
     edit("Classes/Tooltip", [
         ('if doUpdate or self.updateParams.notSupportedModTooltips ~= main.notSupportedModTooltips then',
          'if doUpdate or self.updateParams.notSupportedModTooltips ~= main.notSupportedModTooltips or self.updateParams.cnMode ~= CN.mode or self.updateParams.cnRevision ~= CN.revision then\n\t\tself.updateParams.cnMode = CN.mode\n\t\tself.updateParams.cnRevision = CN.revision'),
-        ('if self.maxWidth then\n\t\t\t\tfor _, wrappedLine in ipairs(main:WrapString(line, size, self.maxWidth - H_PAD)) do',
+        ('for word, id in pairs(self.keywords) do', 'for word, id in pairs(CN.keywordNames(self.keywords)) do'),
+        ('if self.maxWidth then\n\t\t\t\tlocal rowStart = 1\n\t\t\t\tfor _, wrappedLine in ipairs(main:WrapString(line, size, self.maxWidth - H_PAD)) do',
          r'''line = CN.tooltip(line)
+			local parts
 			if line:find("[\128-\255]") then
-				local lines = CN.wrap(line, size, (self.maxWidth or 600) - H_PAD, fontToUse)
+				parts = CN.wrap(line, size, (self.maxWidth or 600) - H_PAD, fontToUse)
 				local block = self.blocks[#self.blocks]
-				block.height = block.height + (#lines - 1) * (size + 2)
-				for _, part in ipairs(lines) do
-					t_insert(self.lines, {size=size, text=part, block=#self.blocks, font=fontToUse, center=self.center, background=background, modLine=modLine})
-				end
-			elseif self.maxWidth then
-				for _, wrappedLine in ipairs(main:WrapString(line, size, self.maxWidth - H_PAD)) do'''),
+				block.height = block.height + (#parts - 1) * (size + 2)
+			end
+			if parts or self.maxWidth then
+				local rowStart = 1
+				for _, wrappedLine in ipairs(parts or main:WrapString(line, size, self.maxWidth - H_PAD)) do'''),
+        # 中文逐字断行保留每个字节，上游按空格断行会去掉一个空格。
+        ('rowStart = rowStart + rowLength + 1', 'rowStart = rowStart + rowLength + (parts and 0 or 1)'),
     ])
     edit("Classes/DropDownControl", [
         ("selLabel = selItem.label", '''selLabel = selItem.label

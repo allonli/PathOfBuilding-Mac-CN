@@ -1,5 +1,12 @@
 -- 计算明细沿用原式的运算符、数值精度、缩进和颜色，只替换说明文字。
 local headers = {
+	["Hits with both weapons"]="双手武器各击中一次",
+	["Simultaneous hits from each weapon:"]="两把武器同时击中：",
+	["Combined chance:"]="综合几率：", ["Enemy Accuracy"]="敌人命中值",
+	["Enemy Hit"]="敌人击中", ["Enemy Shock Magnitude"]="敌人受到的感电强度",
+	["Minimum Movement Speed while using this skill"]="使用此技能时的最低移动速度",
+	["(This is the lowest movement speed you will reach while using this skill,"]="（这是使用此技能时能达到的最低移动速度，",
+	["subject to acceleration and deceleration)"]="实际速度还受加速与减速过程影响。）",
 	["Total life protected:"]="受保护的生命总量：",
 	["Lowest Of Armour And Evasion On Helmet"]="头盔护甲与闪避值中的较小值",
 	["Physical Damage Reduction"]="物理伤害减免",
@@ -40,6 +47,16 @@ local headers = {
 }
 
 local notes = {
+	["skill hits once with each weapon"]="此技能用每把武器各击中一次",
+	["hits twice per attack"]="每次攻击击中两次", ["skill use"]="技能使用次数",
+	["dps multiplier for this skill"]="此技能的秒伤倍率", ["duration modifier"]="持续时间修正",
+	["chance from crits"]="暴击贡献的几率", ["chance from non-crits"]="非暴击贡献的几率",
+	["chance on crit"]="暴击时的几率", ["chance on non-crit"]="非暴击时的几率",
+	["damage converted from other damage types"]="从其他伤害类型转化而来",
+	["converted to other damage types"]="转化为其他伤害类型",
+	["movement speed penalty from using skill"]="使用技能时的移动速度惩罚",
+	["movement speed penalty"]="移动速度惩罚", ["movement speed while casting"]="施法时的移动速度",
+	["increased/reduced penalty"]="惩罚提高或降低", ["more/less penalty"]="惩罚总增或总降",
 	["average"]="平均值", ["main hand average"]="主手平均值", ["off hand average"]="副手平均值",
 	["average hit"]="平均击中伤害", ["number of hits"]="击中次数", ["total burst damage"]="总爆发伤害",
 	["degen"]="持续流失", ["overkill damage"]="溢出伤害",
@@ -182,6 +199,11 @@ function CN.breakdown(text)
 	local line = text:gsub("%^[xX]%x%x%x%x%x%x", mask):gsub("%^%d", mask)
 	local prefix, key, suffix = line:match("^([%s\1]*)(.-)([%s\1]*)$")
 	local result = headers[key]
+	local from, to = key:match("^Skill (%a+) Damage Convert To (%a+)$")
+	if from then
+		local types = {Physical="物理", Lightning="闪电", Cold="冰霜", Fire="火焰", Chaos="混沌"}
+		if types[from] and types[to] then result = "技能" .. types[from] .. "伤害转化为" .. types[to] .. "伤害" end
+	end
 	-- 属性需求来源的宝石名、等级/品质和辅助数量由核心分别着色。
 	local gem, level = key:match("^(.-)( \1*%d+/%d+)$")
 	if gem and CN.dict.gem[gem:lower()] then

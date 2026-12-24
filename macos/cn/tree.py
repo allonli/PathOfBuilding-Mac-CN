@@ -13,6 +13,8 @@ def patch_tree(src):
 
     # 节点悬停有“未支持词缀”、普通词缀、变体名称三条独立路径。
     patch("PassiveTreeView", [
+        ('tooltip:AddLine(16, colorCodes.MAGIC .. popup.name)',
+         'tooltip:AddLine(16, colorCodes.MAGIC .. CN.keywordTitle(popup.name))'),
         ('local nodeName = CN.name("node", node.dn)', 'local nodeName = CN.tree(CN.name("node", node.dn))'),
         ('CN.search("node", node.dn, needMatches[i])', 'CN.searchTreeName(node.dn, needMatches[i])'),
         ('colorCodes.MAGIC..CN.stat(line)', 'colorCodes.MAGIC..CN.stat(CN.tree(line))'),

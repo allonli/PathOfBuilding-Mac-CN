@@ -410,3 +410,10 @@ Guardian / Pinnacle Boss adds the following modifiers:	守护者或巅峰首领�
 +50% to enemy Elemental Resistances	敌人元素抗性+50%
 Uber Pinnacle Boss adds the following modifiers:	终极巅峰首领会获得以下修正：
 70% less to enemy Damage taken	敌人受到的伤害额外降低70%
+Bloodwell grants 1% of Damage as Extra Physical Damage per 10 Flask charges consumed.	血泉每消耗 10 点药剂充能，会获得等同于伤害 1% 的额外物理伤害。
+If not specified, the Flask is assumed to be used at maximum charges.	留空时按充能已满时使用药剂计算。
+Number of regular Poisons converted to Necrotic Poison by Acidic Concoction.	酸性灵药将普通中毒转化为腐化中毒的层数。
+If you hit multiple enemies, use the highest number converted on a single enemy.	若同时击中多个敌人，填入单个敌人身上转化的最高层数。
+This increases the Gas Cloud's damage and area of effect.	这会提高毒气云的伤害并扩大其效果范围。
+You will automatically be considered to have used a Skill that Requires Glory in the past 20 seconds	下列情况会自动视为在过去 20 秒内使用过需要荣耀的技能：
+if your main skill requires Glory or your Banner is planted,	主技能需要荣耀，或已插下旗帜。

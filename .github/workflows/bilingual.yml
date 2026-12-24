@@ -1,0 +1,159 @@
+name: PoB2 Bilingual
+
+on:
+  workflow_call:
+    inputs:
+      mode:
+        required: true
+        type: string
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "check 只验证，auto 检查上游稳定版，publish 发布当前版本"
+        type: choice
+        default: check
+        options: [check, auto, publish]
+
+concurrency:
+  group: bilingual-stable
+  cancel-in-progress: false
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    if: github.repository == 'allonli/PathOfBuilding-Mac-CN' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    outputs:
+      build: ${{ steps.plan.outputs.build }}
+      version: ${{ steps.plan.outputs.version }}
+      core: ${{ steps.plan.outputs.core }}
+      config: ${{ steps.plan.outputs.config }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          set -euo pipefail
+          file=macos/cn/version.json
+          if [[ "$MODE" == auto ]]; then
+            upstream=$(gh api repos/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases/latest --jq .tag_name)
+            latest=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)
+            python3 macos/cn/release.py plan "$upstream" "$latest"
+            if git diff --quiet -- "$file"; then exit 0; fi
+          fi
+          version=$(jq -er .version "$file")
+          core=$(jq -er .core "$file")
+          [[ "$version" =~ ^[0-9]+\.[0-9]+(\.[0-9]+)?$ && "$core" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          {
+            echo 'build=yes'
+            echo "version=$version"
+            echo "core=$core"
+            echo "config=$(jq -c . "$file")"
+          } >> "$GITHUB_OUTPUT"
+
+  package:
+    needs: plan
+    if: needs.plan.outputs.build == 'yes'
+    runs-on: macos-15
+    timeout-minutes: 35
+    env:
+      CORE: ${{ needs.plan.outputs.core }}
+      CONFIG: ${{ needs.plan.outputs.config }}
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verify public base and prepare upstream release
+        run: |
+          set -euo pipefail
+          [[ "$(uname -m)" == arm64 ]]
+          mkdir -p build-cn/base build-cn/upstream
+          curl -fsSL --retry 3 --max-time 600 -o build-cn/base.zip \
+            "https://github.com/$GITHUB_REPOSITORY/releases/download/cn-v0.3.3/PoB2-Bilingual.zip"
+          echo '2cf5181f1472ff44449a75acafef8f7a545053f19b5aa78463bbfea0c788c1ff  build-cn/base.zip' | shasum -a 256 -c -
+          ditto -x -k --noextattr --norsrc build-cn/base.zip build-cn/base
+          seed="$PWD/build-cn/base/PoB2 Bilingual.app"
+          codesign --verify --deep --strict "$seed"
+          curl -fsSL --retry 3 --max-time 600 -o build-cn/upstream.tar.gz \
+            "https://codeload.github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/tar.gz/refs/tags/v$CORE"
+          tar -xzf build-cn/upstream.tar.gz -C build-cn/upstream --strip-components 1
+          printf '%s\n' "$CONFIG" > macos/cn/version.json
+          python3 macos/cn/release.py stage build-cn/upstream "$seed" build-cn/core
+          echo "POB_TEST_CORE=$PWD/build-cn/core" >> "$GITHUB_ENV"
+          echo "POB_TEST_CONTENTS=$seed/Contents" >> "$GITHUB_ENV"
+      - name: Build and verify the signed archive
+        run: |
+          python3 macos/build-cn.py --core "$POB_TEST_CORE" --seed "$PWD/build-cn/base/PoB2 Bilingual.app"
+          python3 tests/check_update.py
+      - name: Compare calculations, saved XML, localizations, native window and MCP
+        run: |
+          python3 tests/compare_dps.py
+          python3 tests/check_window.py
+          python3 tests/check_mcp.py
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: verified-bilingual
+          path: build-cn/PoB2-Bilingual.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 2
+
+  publish:
+    needs: [plan, package]
+    if: inputs.mode == 'auto' || inputs.mode == 'publish'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    env:
+      VERSION: ${{ needs.plan.outputs.version }}
+      CORE: ${{ needs.plan.outputs.core }}
+      CONFIG: ${{ needs.plan.outputs.config }}
+      MODE: ${{ inputs.mode }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: verified-bilingual
+          path: build-cn
+      # 发布任务只传输已验证的 ZIP，不运行上游代码，不接收工作区文件。
+      - name: Publish verified bilingual version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag="cn-v$VERSION"
+          file=build-cn/PoB2-Bilingual.zip
+          digest=$(sha256sum "$file" | cut -d ' ' -f1)
+          [[ "$(git ls-remote origin refs/heads/master | cut -f1)" == "$GITHUB_SHA" ]]
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if [[ "$MODE" == auto ]]; then
+            python3 -c 'import json,os; print(json.dumps(json.loads(os.environ["CONFIG"])))' > macos/cn/version.json
+            git add macos/cn/version.json
+            git commit -m "更新双语版至 $VERSION，核心 $CORE"
+          fi
+          if git ls-remote --exit-code --tags origin "refs/tags/$tag" >/dev/null; then
+            git fetch origin "refs/tags/$tag:refs/tags/$tag"
+            [[ "$(git rev-parse "$tag^{commit}")" == "$(git rev-parse HEAD)" ]]
+          else
+            git tag "$tag"
+            git push --atomic origin HEAD:refs/heads/master "refs/tags/$tag"
+          fi
+          if ! gh release view "$tag" >/dev/null 2>&1; then
+            gh release create "$tag" --verify-tag --draft --title "PoB2 Bilingual $VERSION · PoB $CORE" \
+              --notes "国际服 PoE 2 · Apple Silicon · macOS 13.3+。支持简中、繁中、英文、简英与繁英双语，中文搜索和本地只读 MCP。首次升级请下载 ZIP，将应用移至应用程序。保留构筑和设置，不覆盖英文版。应用为本地签名，未经 Apple 公证。"
+          fi
+          [[ "$(gh release view "$tag" --json isDraft --jq .isDraft)" == true ]]
+          gh release upload "$tag" "$file" --clobber
+          actual=$(gh api "repos/$GITHUB_REPOSITORY/releases" | jq -r --arg tag "$tag" \
+            '.[] | select(.tag_name == $tag and .draft) | .assets[] | select(.name == "PoB2-Bilingual.zip") | .digest')
+          [[ "$actual" == "sha256:$digest" ]]
+          gh release edit "$tag" --draft=false --latest
+          echo "Published $tag SHA256 $digest"

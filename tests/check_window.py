@@ -130,7 +130,7 @@ def main(build=None):
             "--entitlements", ROOT / "macos/entitlements.plist", app)
         with (folder / "run.log").open("w+") as log:
             try:
-                run(app / "Contents/MacOS/PoB2 Bilingual", env=dict(os.environ, HOME=str(home)),
+                run(app / "Contents/MacOS/PoB2 Bilingual", env=dict(os.environ, HOME=str(home), POB_SKIP_UPDATE="1"),
                     stdout=log, stderr=subprocess.STDOUT, timeout=360 if build else 150)
             except subprocess.SubprocessError:
                 log.seek(0)

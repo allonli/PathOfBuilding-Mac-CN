@@ -33,6 +33,7 @@ local tips = {
 	["Tip: Right click this socket to go to the items page and choose the jewel for this socket."]="右键点击插槽，前往装备页选择珠宝。",
 	["Tip: Hold Shift or Ctrl to hide this tooltip."]="按住 Shift 或 Ctrl 隐藏提示。",
 	["Tip: Hold Ctrl to hide this tooltip."]="按住 Ctrl 隐藏提示。",
+	["Tip: Hold Alt and hover an underlined keyword to see what it means."]="按住 ⌥，将鼠标移到带下划线的关键词上查看说明。",
 	["Tip: Press Ctrl+C to copy this node's text."]="按 Ctrl+C 复制该天赋的文字。",
 	["Tip: Press Ctrl+D to disable the display of stat differences."]="按 Ctrl+D 隐藏属性差异。",
 	["Tip: Press Ctrl+D to enable the display of stat differences."]="按 Ctrl+D 显示属性差异。",
@@ -98,6 +99,25 @@ local function lookup(text)
 			return (pattern:gsub("{(%d+)}", function(id) return values[tonumber(id)] end))
 		end
 	end
+end
+
+-- 原始键和 ID 仍由上游持有。只在命中测试时补充当前语言的显示名。
+function CN.keywordNames(keywords)
+	if CN.mode == "en" then return keywords end
+	local names = {}
+	for word, id in pairs(keywords) do
+		local popup = data.keywordPopups[id]
+		names[word] = id
+		for _, key in ipairs({word, popup and popup.name or nil}) do
+			local name = CN.dict.keyword[key:lower()] or lookup(key)
+			if name and name ~= "" then names[name] = id end
+		end
+	end
+	return names
+end
+
+function CN.keywordTitle(name)
+	return CN.ui(name, CN.dict.keyword[name:lower()])
 end
 
 local function detail(text)

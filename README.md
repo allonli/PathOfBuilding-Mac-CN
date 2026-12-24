@@ -2,15 +2,23 @@
 
 **仅支持《流放之路 2》国际服。** 简体中文采用与国服一致的文本，繁体中文采用国际服用词。选择简中只切换显示和搜索，不支持国服账号或角色导入。
 
-**[下载 Mac 独立版 0.3.3（约 578 MB）](https://github.com/allonli/PathOfBuilding-Mac-CN/releases/download/cn-v0.3.3/PoB2-Bilingual.zip)** · [版本说明与校验值](https://github.com/allonli/PathOfBuilding-Mac-CN/releases/tag/cn-v0.3.3)
+**[下载 Mac 独立版](https://github.com/allonli/PathOfBuilding-Mac-CN/releases/latest/download/PoB2-Bilingual.zip)** · [最新版本与校验值](https://github.com/allonli/PathOfBuilding-Mac-CN/releases/latest) · [MCP 只读接口](docs/MCP.md)
 
-当前源码为 **0.4.4**。交易搜索翻译和 [MCP 只读接口](docs/MCP.md) 需要 0.4.0 或以上版本。上面的 0.3.3 下载包不含这些功能。
+**双语版 1.0** 升级到 [PoB 2 核心 0.28.0](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases/tag/v0.28.0)，支持整包更新。应用版本和核心版本分别编号，仓库当前使用的版本见 [version.json](macos/cn/version.json)。
 
-0.4.4 让装备实物与交易筛选器共用词缀译文，补充稀有装备名和药剂的简繁前后缀。此前的 0.4.x 版本已支持宝石挂牌、精魂、属性需求、技能实际使用的武器组和装备自带技能，并补全盾牌、药剂、项链涂油、辅助宝石及护甲减伤和魔力分摊明细的翻译。
+0.28.0 [修正了部分技能的双持命中次数](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/pull/2995)。例如「剔骨」会计入双手分别造成的命中。同一构筑的估算秒伤可能翻倍，升级工具不会改变游戏内伤害。比较换装收益时请在同一核心上重算两套构筑。
 
 解压后将 `PoB2 Bilingual.app` 拖入「应用程序」。不需要 Windows 或预装英文版，可与英文版共存。此社区构建使用本机临时签名，未经 Apple 公证。仅支持 Apple Silicon。
 
-PoB2 Bilingual 0.3.3 适用于装有 macOS 13.3 或更高版本的 Apple Silicon Mac。首次启动默认显示中英双语。打开左下角 **Options 设置 → 语言**，选择 **中文、英文、中英双语、中文(繁)、中(繁)英双语**，点击 **Save 保存**。取消会保留原设置。也可以按 F8（部分 Mac 需同时按 Fn），用上下键选择，回车保存或按 Esc 取消。
+需要 macOS 13.3 或更高版本。首次启动默认显示中英双语。打开左下角 **Options 设置 → 语言**，选择 **中文、英文、中英双语、中文(繁)、中(繁)英双语**，点击 **Save 保存**。取消会保留原设置。也可以按 F8（部分 Mac 需同时按 Fn），用上下键选择，回车保存或按 Esc 取消。
+
+## 更新双语版
+
+1. 从 0.x 升级时先保存构筑、退出双语版，下载上面的 ZIP 并替换「应用程序」下同名应用一次。英文版继续独立更新。
+2. 从 1.0 起，启动和连续运行时默认每 12 小时检查一次双语正式版。按 F8 可关闭「自动检查双语版更新」并保存。手动检查可随时用左下角「检查更新」或 ⌘U，检查只访问 GitHub，不上传个人构筑。
+3. 有新版时选择「下载」或「稍后」。下载后检查文件大小、GitHub 发布的 SHA-256、软件包标识、版本、核心清单及本地签名。选择「退出后安装」，保存构筑并正常退出，程序会替换应用后自动重开。左下角可核对版本。
+4. 网络或校验失败时保留当前应用，可再次手动检查。遇到 GitHub 限流时，手动检查会显示本地重试时间，此前不会重复请求。
+5. 新版启动后在首帧确认前退出，会自动换回旧版。如果启动一直没有响应，更新程序不会强行关闭窗口。正常安装后，上一份应用在 `~/Library/Application Support/PathOfBuildingMacPoE2CN/Updates/Previous.app`。手动恢复时先退出双语版，将备份复制为「应用程序」中的 `PoB2 Bilingual.app`。跨卷或无写入权限时请手动安装。
 
 ## 使用范围
 
@@ -31,7 +39,7 @@ PoB2 Bilingual 0.3.3 适用于装有 macOS 13.3 或更高版本的 Apple Silicon
 - 中文模式保留用户输入的构筑名、笔记、链接、导入码、快捷键和颜色值。双语模式在空间有限处使用简称或单语。英文模式沿用原文。
 - 计算、构筑 XML 和复制的装备文本沿用英文数据。导入装备请使用英文物品文本。原版的构筑可通过分享码导入，或将 XML **复制**到双语版的 Builds 目录。
 - 与英文版分别安装，使用独立的应用标识 `me.allon.PoB2Bilingual`。默认数据目录为 `~/Library/Application Support/PathOfBuildingMacPoE2CN/`，构筑在 `Profile/Builds/`，设置在 `Profile/Settings.xml`，语言在 `language`。不会自动迁移英文版账号、缓存或存档。
-- 当前基于 Mac 移植版 mac-v0.1.4 和 PoB 2 核心 0.27.0。为防止本地化脚本被覆盖，双语版随应用包更新。原版仍按自己的方式更新。
+- 基于 Mac 移植版 mac-v0.1.4。双语版的核心、翻译和本地工具随经过测试的整包一起安装，避免上游增量更新覆盖本地化脚本。
 
 ## 实机界面
 
@@ -54,23 +62,34 @@ PoB2 Bilingual 0.3.3 适用于装有 macOS 13.3 或更高版本的 Apple Silicon
 | 天赋或装备页显示或隐藏属性差异 | ⌘D 或 Ctrl+D |
 | 打开天赋或装备页 | ⌘1 或 ⌘3，亦可用 Ctrl 替代 ⌘ |
 | 聚焦当前页的搜索框 | ⌘F 或 Ctrl+F |
+| 手动检查双语版更新 | ⌘U 或 Ctrl+U |
 | 在天赋树上切换主树与武器组 | 按住 ⌥ 滚动 |
 | 放大或缩小天赋树 | 按住 ⌘ 或 Ctrl 左击或右击 |
 
 ## 本地构建
 
-需要 Xcode Command Line Tools、Python 3.9 或以上版本、已安装并启动过的英文版和 0.27.0 macOS 核心。构建脚本复用英文版的图形运行库，编译独立启动器，只在暂存目录修改 Lua。首次构建会下载并校验模型及 ONNX Runtime，缓存到 `build-data/translation/`，之后可离线构建。已构建的应用可以独立运行。
+需要 Xcode Command Line Tools 和 Python 3.9 或以上版本。有两种构建方式。
+
+- **公开材料构建**。按 [双语版工作流](.github/workflows/bilingual.yml) 的打包步骤，校验并解压 cn-v0.3.3 的公开 ZIP，用 `macos/cn/release.py stage` 整理对应标签的上游源码。将解出的应用传给 `macos/build-cn.py --seed`，整理后的核心目录传给 `--core`。构建会复用基础词典、模型和 Mac 运行库，再应用仓库内的词表与补丁。可在没有英文应用和私有词表的机器上运行。
+- **本地词表构建**。先安装并启动英文版，确认核心与 `macos/cn/version.json` 的 `core` 一致。脚本只在暂存目录修改 Lua，首次构建会下载并校验模型及 ONNX Runtime，缓存到 `build-data/translation/`，之后可离线构建。
 
 将 Poe2Glossary 的 `affix-study/data/` 中的 `glossary.csv`、`glossary-metadata.json`、`skills.json`、`sentences.json` 放到本仓库的 `build-data/`，或构建时用 `--data` 指定目录。私有快照与构建产物均由 Git 忽略。人工补充词条放在 [supplement.tsv](macos/cn/supplement.tsv)。
 
 ```sh
 python3 -B macos/build-cn.py
+python3 -B tests/check_update.py
 python3 -B tests/compare_dps.py
 python3 -B tests/check_window.py
 python3 -B tests/check_mcp.py
 ```
 
-解压 `build-cn/PoB2-Bilingual.zip`，把 `PoB2 Bilingual.app` 拖入「应用程序」。这是本机临时签名构建，未做 Apple 公证。更新时先退出双语版，仅替换同名应用。构建可用 `--base` 和 `--core` 指定其他英文应用和核心目录。对照测试使用默认路径，在临时目录对比两套剔骨构筑、五种显示模式下的六项数值和 XML。
+解压 `build-cn/PoB2-Bilingual.zip`，把 `PoB2 Bilingual.app` 拖入「应用程序」。构建可用 `--base` 和 `--core` 指定其他英文应用和核心目录。对照测试用 `POB_TEST_CONTENTS` 和 `POB_TEST_CORE` 选择参考应用的 Contents 和英文核心，默认使用已安装英文版。在临时目录对比普通剑、魔法剑和双持三组剔骨测试，检查五种显示模式的命中、整轮伤害、秒伤与存档 XML。
+
+## 跟进上游正式版
+
+本仓库的 [Update canary](.github/workflows/update-canary.yml) 每日 06:00 UTC 调用 [PoB2 Bilingual](.github/workflows/bilingual.yml)。发现新的上游正式版后，检查版本、清单和补丁定位，构建并运行签名、计算、语言、窗口和 MCP 测试。通过后递增双语版补丁号及构建号，再发布 `cn-v` 正式包。上游更改导致测试失败时，用户仍使用上一次通过的版本。请查看失败的 Actions 记录并修复后重跑。
+
+维护者可在 Actions 手动运行 PoB2 Bilingual，`check` 仅验证，`auto` 检查上游，`publish` 发布当前源码声明的版本。若发布中断，请先核对标签指向和草稿，再以 `publish` 重试。工作流只在本仓库 master 发布，依赖公开基础包和 GitHub Actions。请保留 cn-v0.3.3。GitHub 可能在公开仓库连续 60 天没有活动后[暂停定时工作流](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows)，可在 Actions 中重新启用 Update canary。
 
 ## 窗口验收
 
@@ -96,6 +115,7 @@ python3 -B tests/check_build.py "$HOME/Library/Application Support/PathOfBuildin
 
 12. 装备页打开交易搜索，展开赛季列表，悬停「查找升级」，展开通货列表，选择词缀并检查结果的名称、价格、百分比和评分明细。取消后重新进入，确认切换语言不会修改查询内容。没有授权时可先通过 PoB 登录。
 13. 按 F8 勾选 MCP 后取消，确认仍关闭。重新勾选，复制配置，保存并连接客户端。读取当前构筑，对照等级、主技能和装备。重启后确认恢复。关闭并保存，客户端应提示启用，重新开启后可恢复连接。测试脚本在临时目录使用离线交易样本，不会购买物品。
+14. 按 F8，取消勾选自动检查后点取消，重新打开设置确认未生效。再关闭并保存，重开应用确认保留。手动检查应显示当前双语版和核心版本。断网重试应收到网络提示，恢复连接后可重新检查。有更新时先点「稍后」再检查，下载并在正常退出后安装，核对重启后的版本、语言与构筑。损坏的包应被拒绝，新版启动即退出应恢复旧版。
 
 ## 上游 Mac 移植版
 

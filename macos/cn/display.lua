@@ -44,6 +44,20 @@ function CN.modLine(text)
 end
 
 local function dynamic(key)
+	local source = key:match("^Already active from: (.+)$")
+	if source then return "已生效，来源：" .. CN.items(source) end
+	local number, element = key:match("^This applies ([%+%-]?[%d.]+%%) (%a+) Resistance to the enemy%.$")
+	local elements = {Cold="冰霜", Fire="火焰", Lightning="闪电", Physical="物理", Chaos="混沌"}
+	if number and elements[element] then return "使敌人的" .. elements[element] .. "抗性 " .. number .. "。" end
+	local pin = key:match("^Pin lasts ([%d.]+) seconds on enemies by default%.$")
+	if pin then return "敌人被定身的基础持续时间为 " .. pin .. " 秒。" end
+	local parry = key:match("^Parried enemies cannot Evade Attacks and take ([%d.]+%%) more Attack Damage%.$")
+	if parry then return "被招架的敌人无法闪避攻击，受到的攻击伤害总增 " .. parry .. "。" end
+	if key == "Pinned enemies cannot move, be moved or Evade. They are Light Stunned when they become Pinned." then
+		return "定身的敌人无法移动、被移位或闪避，并在被定身时受到轻度晕眩。"
+	end
+	local short, unit = key:match("^([%d.,]+)([kMB])$")
+	if short then return short .. ({k="千",M="百万",B="十亿"})[unit] end
 	local slot, index = key:match("^(%a+) Rune (%d+):$")
 	if slot then
 		local name = ({Body="胸甲", Boots="鞋子", Gloves="手套", Helmet="头盔", Weapon="武器"})[slot]
@@ -111,6 +125,7 @@ local function line(text, tooltip, measuring)
 		local result = CN.items(text)
 		if result == text then result = CN.tree(text) end
 		if result == text then result = CN.stat(text) end
+		if result == text then result = CN.ui(text, CN.breakdown(text)) end
 		if result == text and dict.ui[key:lower()] then result = CN.ui(text,dict.ui[key:lower()]) end
 		return result
 	end
@@ -125,6 +140,8 @@ local function line(text, tooltip, measuring)
 	if result == text then result = CN.stat(text) end
 	if result == text then result = CN.calcs(text) end
 	if result ~= text and not plain(result):find("%a%a") then return result end
+	local formula = CN.breakdown(text)
+	if formula then return formula end
 	if result == text and not key:find("[\228-\233]") then
 		-- 旧版宝石的换行片段会带额外空格，明细还会在数值和单位间插入颜色码。
 		if key ~= text and key:find("%d") then

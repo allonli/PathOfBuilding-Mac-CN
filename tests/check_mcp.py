@@ -1,6 +1,7 @@
 """从原生设置启动和关闭 MCP，通过包内 stdio 客户端测试。可传一份本机已保存的构筑。"""
 import json
 import os
+import plistlib
 from pathlib import Path
 import subprocess
 import sys
@@ -13,7 +14,7 @@ from check_window import ROOT, run
 
 
 def check(app, home, build):
-    env = dict(os.environ, HOME=str(home))
+    env = dict(os.environ, HOME=str(home), POB_SKIP_UPDATE="1")
     helper = app / "Contents/MacOS/pob2-mcp"
     profile = home / "Library/Application Support/PathOfBuildingMacPoE2CN"
     profile.mkdir(parents=True)
@@ -71,6 +72,8 @@ def check(app, home, build):
                         request(3, "arbitrary"), tool(4, "get_build", section="all"),
                         tool(5, "trade_stats", text="最大生命", type="explicit"), tool(6, "trade_leagues"))
                     assert init["id"] == 0 and init["result"]["protocolVersion"] == "2025-06-18"
+                    package = plistlib.loads((app / "Contents/Info.plist").read_bytes())
+                    assert init["result"]["serverInfo"]["version"] == package["CFBundleShortVersionString"]
                     assert pong["result"] == {} and pong["id"] == "ping"
                     assert {t["name"] for t in info["result"]["tools"]} == {"get_build","trade_stats","trade_search","trade_leagues"}
                     assert [r["error"]["code"] for r in (bad, invalid, unknown)] == [-32700, -32602, -32601]

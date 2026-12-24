@@ -90,7 +90,7 @@ static fs::path GetAppSupportDir()
 //   1. If the marker file matches POB_BUNDLE_VERSION_STRING, the extracted
 //      tree is up-to-date for this DMG — leave it alone. Preserves in-app
 //      updater state across launches.
-//   2. Otherwise remove App Support/src and re-populate from bundleSrc.
+//   2. Otherwise prepare a complete tree before swapping it into App Support/src.
 //      This handles first launch (marker missing) and DMG bumps (marker
 //      stale). In-app updater changes from a previous DMG are intentionally
 //      discarded — a new DMG is a "reset to this baseline" operation.
@@ -143,31 +143,29 @@ static std::optional<fs::path> RelocateRuntime(const fs::path& bundleSrc)
                 current.c_str(), wanted.c_str(), appSrc.c_str());
         }
 
-        fs::remove_all(appSrc, ec);
-        if (ec) {
-            std::fprintf(stderr, "RelocateRuntime: remove_all %s failed: %s\n",
-                appSrc.c_str(), ec.message().c_str());
-            return std::nullopt;
-        }
-
-        // fs::copy with copy_options::recursive creates `appSrc` as an
-        // empty directory and then recursively copies `bundleSrc`'s
-        // entries into it. `appSrc`'s parent (`root`) already exists from
-        // create_directories above.
-        fs::copy(bundleSrc, appSrc, fs::copy_options::recursive, ec);
-        if (ec) {
-            std::fprintf(stderr, "RelocateRuntime: copy %s -> %s failed: %s\n",
-                bundleSrc.c_str(), appSrc.c_str(), ec.message().c_str());
-            return std::nullopt;
-        }
-
-        std::ofstream f(markerPath);
-        if (!f) {
-            std::fprintf(stderr, "RelocateRuntime: write marker %s failed\n",
-                markerPath.c_str());
-            return std::nullopt;
-        }
+        // 先完整复制，再在同一卷原子交换。磁盘空间不足时旧核心仍可启动。
+        std::string temp = (root / ".refresh-XXXXXX").string();
+        if (!mkdtemp(temp.data())) return std::nullopt;
+        const fs::path staging(temp);
+        const fs::path incoming = staging / "src";
+        const fs::path marker = staging / "version";
+        fs::copy(bundleSrc, incoming, fs::copy_options::recursive, ec);
+        std::ofstream f(marker);
         f << wanted << '\n';
+        f.close();
+        const bool existed = fs::exists(appSrc);
+        bool ready = !ec && f && renamex_np(incoming.c_str(), appSrc.c_str(),
+            existed ? RENAME_SWAP : RENAME_EXCL) == 0;
+        if (ready && std::rename(marker.c_str(), markerPath.c_str()) != 0) {
+            if (existed && renamex_np(incoming.c_str(), appSrc.c_str(), RENAME_SWAP) != 0)
+                return std::nullopt; // 保留旧目录，不能清除唯一的回退副本。
+            ready = false;
+        }
+        if (!ready) std::fprintf(stderr, "RelocateRuntime: refresh failed: %s\n",
+            ec ? ec.message().c_str() : std::strerror(errno));
+        fs::remove_all(staging, ec);
+        if (!ready) return std::nullopt;
+        return root;
     }
 
     // Always refresh mac_entry.lua from the bundle. It's our file, the
@@ -176,14 +174,15 @@ static std::optional<fs::path> RelocateRuntime(const fs::path& bundleSrc)
     const fs::path entrySrc = bundleSrc / "mac_entry.lua";
     const fs::path entryDst = appSrc   / "mac_entry.lua";
     if (fs::exists(entrySrc)) {
-        fs::remove(entryDst, ec);  // ignore ENOENT
-        fs::copy_file(entrySrc, entryDst,
-            fs::copy_options::overwrite_existing, ec);
+        const fs::path temp = root / (".entry-" + std::to_string(getpid()));
+        fs::copy_file(entrySrc, temp, fs::copy_options::none, ec);
+        if (!ec) fs::rename(temp, entryDst, ec);
         if (ec) {
             // Non-fatal: the extracted tree already has a mac_entry.lua
             // from the refresh branch above, just potentially stale.
             std::fprintf(stderr, "RelocateRuntime: refresh mac_entry.lua failed: %s\n",
                 ec.message().c_str());
+            fs::remove(temp, ec);
         }
     }
 

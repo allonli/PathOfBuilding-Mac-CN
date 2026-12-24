@@ -54,7 +54,9 @@ local function tick(self)
 	if not (b and b.controls and b.controls.modeCalcs and b.spec and not main.rareDB.loading) then return end
 	if state == "start" then
 		if ready("restart") then
-			assert(main.mcpEnabled and options().mcp.state, "未从设置恢复")
+			local opts = options()
+			assert(main.mcpEnabled and opts.mcp.state, "未从设置恢复")
+			assert(main.cnAutoUpdate == false and not opts.cnAutoUpdate.state, "更新偏好未从设置恢复")
 			main.popups[1].controls.cancel:Click()
 			marker("restored")
 			state = "restored"
@@ -69,11 +71,14 @@ local function tick(self)
 	elseif state == "open" then
 		local c = options()
 		assert(not c.mcp.state)
+		assert(c.cnAutoUpdate.state and main.controls.checkUpdate:GetProperty("label") == "检查更新")
+		toggle(c.cnAutoUpdate)
 		toggle(c.mcp)
 		assert(c.mcp.state)
 		c.cancel:Click()
 		c = options()
-		assert(not c.mcp.state and not main.mcpEnabled)
+		assert(not c.mcp.state and not main.mcpEnabled and c.cnAutoUpdate.state)
+		toggle(c.cnAutoUpdate)
 		toggle(c.mcp)
 		local oldCopy = Copy
 		Copy = function(config) marker("config.json",config) end
@@ -99,9 +104,10 @@ local function tick(self)
 		state = "done"
 	elseif state == "restored" and ready("disable") then
 		local c = options()
+		toggle(c.cnAutoUpdate)
 		toggle(c.mcp)
 		c.save:Click()
-		assert(not main.mcpEnabled)
+		assert(not main.mcpEnabled and main.cnAutoUpdate)
 		marker("disabled")
 		state = "disabled"
 	elseif state == "disabled" and ready("quit") then

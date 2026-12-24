@@ -25,7 +25,8 @@ do
 		end
 		if node.flavourText then check(node.flavourText) flavour = flavour + 1 end
 	end
-	assert(names == 5443 and stats == 8756 and variants == 2059 and flavour == 94)
+	assert(names >= 5459 and stats >= 8794 and variants >= 2059 and flavour >= 94)
+	print("已验证天赋、词缀、变体、背景文本", names, stats, variants, flavour)
 	local function hover(id)
 		local tip = new("Tooltip"):Tooltip()
 		build.treeTab.viewer:AddNodeTooltip(tip, build.spec.nodes[id], build, 0)
@@ -36,6 +37,19 @@ do
 	local shock = hover(4)
 	assert(shock:find("感电几率") and shock:find("提高 15%", 1, true) and shock:find("隐藏提示"), shock)
 	assert(not shock:find("正在翻译") and not shock:find("未通过校验"), shock)
+	-- 0.28 按住 ⌥ 后可跨行悬停，不得把中文字符拆成多个字节。
+	local keyword = new("Tooltip"):Tooltip()
+	keyword.keywords = {Shock = "Shock"}
+	keyword.maxWidth = 27
+	keyword:AddLine(14, "^x8888FF触发感电")
+	local word = ""
+	for _, row in ipairs(keyword.lines) do
+		for _, span in ipairs(row.keywords) do
+			assert(span.id == "Shock" and #span.text == 3, row.text)
+			word = word .. span.text
+		end
+	end
+	assert(word == "感电" and keyword.keywords["感电"] == nil, word)
 	local tailwind = hover(30)
 	assert(tailwind:find("聚风") and tailwind:find("提速尾流"), tailwind)
 	assert(CN.tree("Projectiles deal 16.5% increased Damage with Hits against Enemies further than 6m")

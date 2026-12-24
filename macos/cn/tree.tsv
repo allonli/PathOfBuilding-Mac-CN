@@ -444,6 +444,7 @@ node	cold damage	冰霜伤害
 node	cold mastery	冰霜专精
 node	cold nature	性如寒冰
 node	cold penetration	冰霜穿透
+node	cold penetration and cold damage	冰霜穿透和冰霜伤害
 node	cold resistance	冰霜抗性
 node	cold tattoo of tasalio	塔萨里奥的冰霜纹身
 node	colossal capacity	巨人神力
@@ -665,6 +666,7 @@ node	eagle eye	鹰眼
 node	earthbreaker	裂地之灵
 node	easy going	随和
 node	easy target	活靶子
+node	echoed spell area of effect	回响法术效果范围
 node	echoes of ferocity	狂怒回响
 node	echoing flames	回响烈焰
 node	echoing frost	回响冰霜
@@ -810,6 +812,7 @@ node	exploit the elements	元素利用
 node	explosive concoction	爆破灵药
 node	explosive empowerment	爆炸强化
 node	explosive impact	暴烈冲击
+node	explosives expert	普洛斯彼罗契约
 node	exposed to the cosmos	迎面浩渺
 node	exposed to the inferno	迎面烈火
 node	exposed to the storm	迎面风暴
@@ -852,6 +855,7 @@ node	fire damage and attack damage	火焰伤害和攻击伤害
 node	fire damage if consumed endurance charge	消耗耐力球时火焰伤害
 node	fire mastery	火焰专精
 node	fire penetration	火焰穿透
+node	fire penetration and fire damage	火焰穿透和火焰伤害
 node	fire penetration and stun buildup	火焰穿透与晕眩积蓄
 node	fire resistance	火焰抗性
 node	fire resistance mastery	火焰抗性专精
@@ -871,6 +875,7 @@ node	flamewalker	火焰行者
 node	flammability and ignite magnitude	易燃和点燃抗性
 node	flammability magnitude	易燃强度
 node	flammability magnitude and fire damage	易燃强度和火焰伤害
+node	flammability magnitude and ignite magnitude	易燃强度和点燃强度
 node	flare	闪焰
 node	flash storm	迅闪雷暴
 node	flashy parrying	飞速格挡
@@ -1007,6 +1012,7 @@ node	hallowed	崇敬宗师
 node	harbinger of disaster	灾厄先驱
 node	hard to kill	不灭之躯
 node	harmonic generator	谐波发生器
+node	harmony of elements	元素核心
 node	harmony within	内境和谐
 node	harness the elements	驾驭元素
 node	harsh winter	凛冽寒冬
@@ -1113,6 +1119,7 @@ node	infernal covenant	炼狱之契
 node	infernal limit	炼狱上限
 node	infernalist	驱炎使
 node	infiltrator	潜行者
+node	infinite incantation	施法速度核心
 node	infused edge	灌注之刃
 node	infused flesh	血肉灌注
 node	infused limits	灌注上限
@@ -1250,6 +1257,7 @@ node	lightning damage and electrocute buildup	闪电伤害和触电积蓄
 node	lightning damage and resistance	闪电伤害和抗性
 node	lightning mastery	闪电专精
 node	lightning penetration	闪电穿透
+node	lightning penetration and lightning damage	闪电穿透和闪电伤害
 node	lightning quick	迅如闪电
 node	lightning resistance	闪电抗性
 node	lightning rod	引雷针
@@ -2120,6 +2128,7 @@ node	trained deflection	受训偏转
 node	trained turrets	训练炮台
 node	trap cooldown recovery rate	陷阱冷却回复速度
 node	trap damage	陷阱伤害
+node	trap detonation time	陷阱引爆时间
 node	trap mastery	陷阱专精
 node	trarthan ingenuity	特拉特斯匠心
 node	traveller's wisdom	旅人的智慧
@@ -2465,6 +2474,7 @@ tree	#% increased cast speed for each different spell you've cast in the last ei
 tree	#% increased cast speed if you've attacked recently	若你近期内有进行攻击，则施法速度提高 {1}%
 tree	#% increased cast speed if you've dealt a critical hit recently	若你近期内有打出过暴击，则施法速度提高 {1}%
 tree	#% increased cast speed if you've used a mana flask in the past # seconds	若你在过去 {2} 秒内使用了魔力药剂，施法速度提高 {1}%
+tree	#% increased cast speed per spell echoed recently, up to #%	近期法术每回响一次，施法速度提高 {1}%，最多提高 {2}%
 tree	#% increased cast speed when on full life	满血时施法速度提高 {1}%
 tree	#% increased cast speed when on low life	低血时施法速度提高 {1}%
 tree	#% increased cast speed while chilled	冰缓时，施法速度提高 {1}%
@@ -2514,6 +2524,7 @@ tree	#% increased critical damage bonus with daggers	匕首的暴击伤害加成
 tree	#% increased critical damage bonus with one handed melee weapons	近战单手武器的暴击伤害加成提高 {1}%
 tree	#% increased critical damage bonus with quarterstaves	节杖的暴击伤害加成提高 {1}%
 tree	#% increased critical damage bonus with spears	战矛的暴击伤害加成提高 {1}%
+tree	#% increased critical damage bonus with traps	陷阱暴击伤害加成提高 {1}%
 tree	#% increased critical hit chance	暴击率提高 {1}%
 tree	#% increased critical hit chance against targets that are on low life	对低血目标的暴击几率提高 {1}%
 tree	#% increased critical hit chance for spells	法术暴击率提高 {1}%
@@ -3015,6 +3026,7 @@ tree	#% reduced maximum mana	魔力上限降低 {1}%
 tree	#% reduced movement speed	移动速度降低 {1}%
 tree	#% reduced movement speed penalty from using cold skills while moving	移动时使用冰霜技能的移动速度惩罚降低 {1}%
 tree	#% reduced movement speed penalty from using fire skills while moving	移动时使用火焰技能的移动速度惩罚降低 {1}%
+tree	#% reduced movement speed penalty from using lightning skills while moving	移动时使用闪电技能的移动速度惩罚降低 {1}%
 tree	#% reduced movement speed penalty from using skills while moving	移动时使用技能的移动速度惩罚降低 {1}%
 tree	#% reduced movement speed penalty while blocking	格挡时移动速度惩罚降低 {1}%
 tree	#% reduced movement speed penalty while readied	移动时使用预备姿态的移动速度惩罚降低 {1}%
@@ -3033,6 +3045,7 @@ tree	#% reduced slowing potency of debuffs on you while you have a totem	当你�
 tree	#% reduced spell area damage	法术范围伤害降低 {1}%
 tree	#% reduced spell damage	法术伤害降低 {1}%
 tree	#% reduced spirit	精魂降低 {1}%
+tree	#% reduced trap detonation time	陷阱引爆时间缩短 {1}%
 tree	#% slower start of energy shield recharge	能量护盾充能时间延后 {1}%
 tree	#% surpassing chance for fissures to branch an additional time	裂缝有 {1}% 的溢出几率额外分叉一次
 tree	#% surpassing chance for mace slam skills you use yourself to cause an aftershock	你亲自使用的锤类猛击技能有 {1}% 的溢出几率造成一次余震
@@ -3074,6 +3087,7 @@ tree	+# to evasion rating per # item energy shield on equipped helmet	装备头�
 tree	+# to intelligence	+{1} 智慧
 tree	+# to level of all chaos skills	所有混沌技能等级 +{1}
 tree	+# to level of all cold skills	所有冰霜技能等级 +{1}
+tree	+# to level of all fire skills	所有火焰技能等级 +{1}
 tree	+# to level of all skills with a dexterity requirement	所有需要敏捷的技能等级 +{1}
 tree	+# to level of all skills with a strength requirement	所有需要力量的技能等级 +{1}
 tree	+# to level of all skills with an intelligence requirement	所有需要智慧的技能等级 +{1}
@@ -3123,6 +3137,7 @@ tree	+#% of armour also applies to lightning damage	+{1}% 的护甲同样作用�
 tree	+#% surpassing chance to fire an additional projectile	+{1}% 的溢出几率发射一个额外投射物
 tree	+#% surpassing chance to pierce a target	穿透目标的溢出几率 +{1}%
 tree	+#% to all elemental resistances	所有元素抗性 +{1}%
+tree	+#% to all maximum elemental resistances	元素抗性上限 +{1}%
 tree	+#% to all maximum elemental resistances if you have at	所有元素抗性上限 +{1}%，条件为
 tree	+#% to block chance	格挡几率 +{1}%
 tree	+#% to chaos resistance	混沌抗性 +{1}%
@@ -3295,6 +3310,7 @@ tree	charms applied to you have #% increased effect	对你生效的咒符效果�
 tree	charms applied to you have #% increased effect per empty charm slot	每有一个空咒符栏，你身上的咒符效果提高 {1}%
 tree	charms gain # charges per second	咒符每秒获得 {1} 次充能
 tree	choose a culture from which to learn and unlock passive benefits	选择一种文化，学习并解锁天赋加成
+tree	chosen skill has #% increased runic ward cost efficiency and no base reservation	所选技能的符文结界消耗效能提高 {1}%，且无基础保留
 tree	chosen skill has #% increased runic ward cost efficiency and no reservation	所选技能的符文结界消耗效能提高 {1}%，且无保留
 tree	cold damage from hits also contributes to flammability and ignite magnitudes	击中造成的冰霜伤害也会作用于易燃和点燃强度
 tree	collect all remnants in your presence when stealth breaks	打破潜行状态时，收集在场的所有残片
@@ -3821,6 +3837,7 @@ tree	no inherent mana regeneration	不具有固有魔力再生
 tree	no rage effect	无怒火效果
 tree	non-instant skills with cooldowns have +# cooldown use	非立即生效的冷却技能的冷却使用次数 +{1}
 tree	non-keystone passive skills in medium radius of allocated keystone passive skills can be allocated without being connected to your tree	已配置的钥石天赋的中等范围内的非钥石天赋无需连接到你的天赋树即可配置
+tree	non-keystone passive skills in very large radius of allocated keystone passive skills can be allocated without being connected to your tree	已配置的钥石天赋的超大范围内的非钥石天赋无需连接到你的天赋树即可配置
 tree	non-minion skills have #% less reservation efficiency	非召唤生物技能的保留效能总降 {1}%
 tree	non-necrotic poison you inflict has #% chance to be re-inflicted as necrotic poison after expiring, with an unscalable duration of # seconds	你施加的非腐化中毒在失效后有 {1}% 的几率重新施加为腐化中毒，持续 {2} 秒且不可增幅
 tree	non-persistent area fire skills are detonators	非永久性范围火焰技能均为引爆技能

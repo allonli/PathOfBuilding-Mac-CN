@@ -165,6 +165,7 @@
 #% increased Immobilisation buildup against targets affected by Abyssal Wasting	对受深渊耗散影响的目标造成的不可移动积蓄提高 {1}%
 #% increased Intelligence for each Unique Item Equipped	每装备一件传奇物品，智慧提高 {1}%
 #% increased Intelligence Requirement	智慧需求提高 {1}%
+#% increased Life Regeneration rate per Soul	每个灵魂使生命再生速度提高 {1}%
 #% increased Life Regeneration rate while Surrounded	被包围时，生命再生速率提高 {1}%
 #% increased Light Radius during Effect	生效期间，照亮范围提高 {1}%
 #% increased Lightning Damage per # Intelligence	每有 {2} 点智慧，闪电伤害提高 {1}%
@@ -241,6 +242,7 @@
 #% increased Vaal Skill Effect Duration	瓦尔技能的效果持续时间提高 {1}%
 #% increased Weapon Damage per # Strength	每 {2} 点力量使武器伤害提高 {1}%
 #% Life Recovery from Flasks also applies to Runic Ward	药剂提供的生命回复有 {1}% 也作用于符文结界
+#% less Rage effect	怒火效果总降 {1}%
 #% more damage taken while Cursed	受到诅咒时，受到的伤害总增 {1}%
 #% more damage taken while on Low Life	低生命时承受的伤害总增 {1}%
 #% more Damage with Arrow Hits at Close Range	近距离箭矢击中伤害总增 {1}%
@@ -253,6 +255,7 @@
 #% of Life Leeched from targets affected by Abyssal Wasting is Instant	从受深渊耗散影响的目标偷取的生命有 {1}% 立即回复
 #% of Lightning Damage from Hits taken as Fire Damage	击中所受闪电伤害的 {1}% 以火焰伤害承受
 #% of Mana Leeched from targets affected by Abyssal Wasting is Instant	从受深渊耗散影响的目标偷取的魔力有 {1}% 立即回复
+#% of Non-Fire Damage is taken as Fire damage	受到的非火焰伤害有 {1}% 转为火焰伤害承受
 #% of Physical Damage Converted to Chaos Damage per Level	每级将 {1}% 的物理伤害转化为混沌伤害
 #% of your current Energy Shield is added to your Armour for determining your Physical Damage Reduction from Armour	计算护甲提供的物理伤害减免时，将当前能量护盾的 {1}% 加到护甲上
 #% reduced Area of Effect for Attacks	攻击的效果范围缩小 {1}%
@@ -362,17 +365,20 @@ Cannot Knock Enemies Back	无法击退敌人
 Cannot Leech Life from Critical Hits	暴击无法偷取生命
 Cannot Leech or Regenerate Mana	无法偷取或再生魔力
 Cannot Leech when on Low Life	低生命时无法偷取
+Cannot be used more than once per second	每秒最多使用一次
 Catalysts can be applied to this item	可对此物品使用催化剂
 Channelling Skills deal #% increased Damage per # Devotion	每 {2} 点奉献使吟唱技能的伤害提高 {1}%
 Charms gain # charge per Second	咒符每秒获得 {1} 次充能
 Cold Exposure you inflict lowers Total Cold Resistance by an extra #%	你施加的冰霜曝露使总冰霜抗性额外降低 {1}%
 Cold Skills have #% chance to Poison on Hit	冰霜技能击中时有 {1}% 的几率使敌人中毒
 Conductivity has no Reservation if Cast as an Aura	导电作为光环施放时无需保留
+Consumes all charges when used to grant Bloodwell for # seconds	使用时消耗全部充能，获得血泉，持续 {1} 秒
 Counts as Dual Wielding	视为双持
 Creates Chilled Ground on Use	使用时制造冰缓地面
 Critical Hit chance for Attacks is #%	攻击暴击率为 {1}%
 Critical Hit Chance is increased by Overcapped Lightning Resistance	暴击率提高，幅度等同于超出上限的闪电抗性
 Critical Hits deal no Damage	暴击不造成伤害
+Critical Hits with Spells apply # Stack of Critical Weakness	法术暴击时施加 {1} 层暴击弱点
 Culling Strike against Burning Enemies	对燃烧的敌人具有终结效果
 Deal no Non-Elemental Damage	只造成元素伤害
 Deal no Non-Physical Damage	只造成物理伤害
@@ -435,15 +441,19 @@ Hits against you have #% reduced Critical Damage Bonus per Socket filled	每使�
 Hits have #% chance to ignore Enemy Monster Physical Damage Reduction	击中有 {1}% 的几率无视敌方怪物的物理伤害减免
 Hits ignore Enemy Monster Fire Resistance while you are Ignited	被点燃时，你的击中无视敌方怪物的火焰抗性
 If you've Warcried Recently, you and nearby allies have #% increased Attack, Cast and Movement Speed	若你近期使用过战吼，你和附近友军的攻击、施法和移动速度提高 {1}%
+Ignites you inflict deal Damage #% faster per Ignite you have inflicted Recently, up to a maximum of #%	近期每次点燃都会使你的点燃伤害生效加快 {1}%，最多加快 {2}%
 Immunity to Freeze, Chill, Curses and Stuns during Effect	生效期间免疫冻结、冰缓、诅咒和晕眩
 Increases and Reductions to Cold Damage in Radius are Transformed to apply to Physical Damage	范围内对冰霜伤害的提高和降低转而作用于物理伤害
 Increases and Reductions to Energy Shield in Radius are Transformed to apply to Armour at #% of their value	范围内对能量护盾的提高和降低转而以原数值的 {1}% 作用于护甲
+Increases and Reductions to Light Radius also apply to Area of Effect at #% of their value	照亮范围的提高和降低也按其数值的 {1}% 套用于效果范围
+Increases and Reductions to Light Radius also apply to Ignite Magnitude	照亮范围的提高和降低也套用于点燃强度
 Increases and Reductions to Mana Regeneration Rate also apply to Energy Shield Recharge Rate	对魔力再生速率的提高和降低也作用于能量护盾充能速率
 Increases and Reductions to other Damage Types in Radius are Transformed to apply to Fire Damage	范围内对其他伤害类型的提高和降低转而作用于火焰伤害
 Increases and Reductions to Physical Damage in Radius are Transformed to apply to Cold Damage	范围内对物理伤害的提高和降低转而作用于冰霜伤害
 Intelligence from Passives in Radius is Transformed to Strength	范围内天赋提供的智慧转化为力量
 Intimidate Enemies for # seconds on Hit with Attacks while at maximum Endurance Charges	耐力球达到上限时，攻击击中使敌人威吓 {1} 秒
 Leech #% faster	偷取速度加快 {1}%
+Leech #% of Physical Attack Damage as Life against Ignited Enemies	对点燃的敌人造成的物理攻击伤害的 {1}% 偷取为生命
 Left ring slot: #% increased Mana Regeneration Rate	左戒指栏位：魔力再生速率提高 {1}%
 Legacy of #	遗泽 {1}
 Life Leech from Hits with this Weapon is instant	使用此武器击中时的生命偷取立即生效
@@ -451,6 +461,7 @@ Lightning Skills have #% chance to Poison on Hit	闪电技能击中时有 {1}% �
 Lose # Life per Enemy Hit with Spells	法术每击中一个敌人，失去 {1} 点生命
 Lose # Mana per enemy killed	每击杀一个敌人，失去 {1} 点魔力
 Lose #% of maximum Energy Shield on Kill	击败敌人时失去等同于能量护盾上限 {1}% 的能量护盾
+Lose #% of maximum Life per second while you have a Soul	拥有灵魂时每秒失去 {1}% 最大生命
 Mana Leech effects also Recover Energy Shield	魔力偷取效果也会回复能量护盾
 Manifested Dancing Dervishes die when Rampage ends	暴走结束时，具现的狂舞德尔维希死亡
 Melee Attacks have #% chance to Poison on Hit	近战攻击击中时有 {1}% 的几率造成中毒
@@ -477,6 +488,8 @@ Nearby Allies have #% to Critical Damage Bonus per # Dexterity you have	你每�
 Nearby Enemies are Blinded	附近的敌人被致盲
 Nearby Enemies cannot deal Critical Hits	附近的敌人无法造成暴击
 Nearby Enemies take # Lightning Damage per second	附近的敌人每秒受到 {1} 点闪电伤害
+Non-Channelling Skills deal #% increased Spell Damage per # maximum Life	每有 {2} 点生命上限，非持续吟唱技能的法术伤害提高 {1}%
+Non-Channelling Skills deal #% increased Spell Damage per # maximum Mana	每有 {2} 点魔力上限，非持续吟唱技能的法术伤害提高 {1}%
 Non-Channelling Skills have #% increased Spell Critical Hit Chance per # maximum Mana	每有 {2} 点魔力上限，非持续吟唱技能的法术暴击率提高 {1}%
 Non-Channelling Spells have #% increased Magnitude of Ailments per # maximum Life	每有 {2} 点生命上限，非持续吟唱法术造成的异常状态幅度提高 {1}%
 Non-Critical Hits deal no Damage	未暴击的击中不造成伤害

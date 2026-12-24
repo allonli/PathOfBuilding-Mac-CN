@@ -2,6 +2,7 @@
 local types = {
 	Bow="弓", Crossbow="弩", Quiver="箭袋", Spear="长矛", Dagger="匕首", Claw="爪", Flail="连枷",
 	Staff="长杖", Quarterstaff="长杖", Warstaff="战杖", Wand="法杖", Sceptre="权杖", Shield="盾牌",
+	["Tower Shield"]="塔盾", ["Crest Shield"]="纹章盾", Buckler="轻盾",
 	Focus="法器", Talisman="护符", Trap="陷阱", ["Fishing Rod"]="鱼竿", Unarmed="空手",
 	["One Hand Sword"]="单手剑", ["Two Hand Sword"]="双手剑", ["Dual Swords"]="双持剑",
 	["One Hand Axe"]="单手斧", ["Two Hand Axe"]="双手斧", ["Dual Daggers"]="双持匕首",
@@ -135,7 +136,7 @@ local template = {
 }
 -- 随机稀有名只组合已知前后缀，自定义名称不拆分。
 local rarePrefix = { Maelstrom="漩涡", Empyrean="苍穹", Behemoth="巨兽", Woe="灾厄",
-	Agony="苦痛", Damnation="诅咒", Plague="瘟疫",
+	Agony="苦痛", Damnation="诅咒", Plague="瘟疫", Domination="统御", Spirit="灵魂",
 	Miracle="奇迹", Glyph="符文", Phoenix="凤凰", Viper="毒蛇", Sable="乌黑", Dread="恐惧",
 	Doom="末日", Death="死亡", Dragon="巨龙", Blood="鲜血", Demon="恶魔", Apocalypse="天启",
 	Rune="符文", Sol="烈日", Grim="冷酷", Storm="风暴", Corruption="腐蚀", Honour="荣耀",
@@ -150,6 +151,9 @@ local rarePrefix = { Maelstrom="漩涡", Empyrean="苍穹", Behemoth="巨兽", W
 	Vengeance="复仇", Victory="胜利", Vivid="鲜活", Vortex="涡流", Wrath="雷霆" }
 local rareSuffix = { Star="之星", Turn="之环", Beads="珠链", Slicer="切割者",
 	Guard="之卫", Ornament="饰物", Tower="之塔",
+	Caress="轻抚", Claw="之爪", Clutches="紧握", Fingers="之指", Fist="之拳", Hand="之手",
+	Joy="欢愉", Mitts="手套", Palm="之掌", Paw="兽爪", Talons="利爪", Touch="之触",
+	Urge="冲动", Vessel="容器", Vise="铁钳",
 	Mantle="披风", Nails="利爪", Hold="之握", Gutter="剖腹者", Gate="之门", Goad="之刺",
 	Bite="之噬", Fang="之牙", Edge="之刃", Sever="斩刃", Cleaver="劈砍者", Razor="利刃",
 	Thirst="之渴", Bane="之祸", Song="之歌", Brand="烙印", Impaler="穿刺者", Spell="咒刃",
@@ -179,6 +183,9 @@ local function flaskPart(terms, key)
 	local pair = terms[key]
 	if pair then return pair[CN.traditional() and 2 or 1] end
 end
+-- 核心会把传奇物品的文化来源和装备类型拼成一行，与底材名称分开显示。
+local origins = {Kalguuran={"卡古兰","卡爾葛"}, Ezomyte={"艾兹麦","艾茲麥"},
+	Vaal={"瓦尔","瓦爾"}, ["Seven-League"]={"神行","盟誓"}}
 local function itemTitle(line)
 	local first, last = line:match("^(%S+) (%a+)$")
 	if first == "Maelström" then first = "Maelstrom" end
@@ -196,6 +203,9 @@ local function itemTitle(line)
 	rest = rest or line
 	local base, weapon = rest:match("^(.-) (.+)$")
 	if not base then return end
+	if origins[base] and types[weapon] then
+		return (level or "") .. origins[base][CN.traditional() and 2 or 1] .. types[weapon]
+	end
 	if not types[weapon] then base, weapon = rest:match("^(.+) (%S+)$") end
 	local adjective = template[base] or words[base]
 	if adjective and types[weapon] then return (level or "") .. adjective .. types[weapon] end
