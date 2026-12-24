@@ -131,6 +131,7 @@ Supported Skills deal #% more Physical Damage	被辅助技能的物理伤害总�
 Supported Skills deal no Chaos Damage	被辅助技能不造成混沌伤害
 Supported Skills deal no Elemental Damage	被辅助技能不造成元素伤害
 Supported Skills Gain #% of Damage as Extra Physical Damage	被辅助技能获得等同于伤害 {1}% 的额外物理伤害
+Supported Skills Gain #% of Damage as extra Physical Damage per # Life cost, up to #%	被辅助技能每消耗 {2} 点生命，获得等同于伤害 {1}% 的额外物理伤害，最多 {3}%
 Supported Skills gain Glory equal to #% of Life spent on other Skills	被辅助技能获得等同于其他技能生命消耗 {1}% 的荣耀
 Supported Skills grant # Rage on Melee Hit	被辅助技能近战击中时，使你获得 {1} 点怒火
 Supported Skills have #% increased Area of Effect	被辅助技能的效果范围提高 {1}%

@@ -33,6 +33,17 @@ local headers = {
 	["Critical hits have no added effect due to damage cap"]="伤害已达上限，暴击不会额外增加偷取量",
 	["Damage from Non-crits:"]="非暴击伤害：", ["Damage from Crits:"]="暴击伤害：",
 	["Resulting ailment effect:"]="最终异常状态效果：",
+	["DPS Range:"]="秒伤范围：", ["Average Roll:"]="平均取值：",
+	["Non-Crit Dmg Derivation:"]="非暴击伤害计算：", ["Crit Dmg Derivation:"]="暴击伤害计算：",
+	["Max Damage comes from Main Hand"]="最高伤害来自主手", ["Max Damage comes from Off Hand"]="最高伤害来自副手",
+	["Contribution from Main Hand:"]="主手贡献：", ["Contribution from Off Hand:"]="副手贡献：",
+	["min combined sources + (max combined sources - min combined sources) * average roll"] =
+		"来源合计最小值 + (来源合计最大值 - 来源合计最小值) × 平均取值",
+	["The percentage of your max stacks that are applied on average if you are attacking constantly"] =
+		"连续攻击时，平均施加的异常状态层数占层数上限的比例",
+	["This is the average roll of an ailment affecting the enemy if you are constantly attacking"] =
+		"连续攻击时，敌人身上生效的异常状态的平均取值",
+	["Uses a weighted average formula when stack potential is over 100%"]="可叠加层数超过上限的 100% 时，按加权平均值计算",
 	["Recharge rate:"]="充能速率：", ["Effective Recharge rate:"]="实际充能速率：",
 	["Energy Shield Regeneration:"]="能量护盾再生：", ["Ward Regeneration:"]="符文结界再生：",
 	["rounded up to nearest server tick"]="向上取整至下一次服务器更新",
@@ -94,6 +105,18 @@ local notes = {
 	["damage from non-crits"]="非暴击伤害", ["damage from crits"]="暴击伤害",
 	["portion of damage from non-crits"]="非暴击伤害占比", ["portion of damage from crits"]="暴击伤害占比",
 	["source damage from non-crits"]="非暴击来源伤害", ["source damage from crits"]="暴击来源伤害",
+	["source damage"]="来源伤害", ["inflicting as though dealing more damage"]="按更高伤害施加异常状态",
+	["portion of instances created by main hand"]="主手产生的效果占比", ["portion of instances created by off hand"]="副手产生的效果占比",
+	["chance to apply"]="施加几率", ["max number of stacks"]="层数上限",
+	["duration / attack time"]="持续时间 / 攻击时间", ["cast on death override"]="死亡时施放的指定值",
+	["ailment stacks config override"]="配置中指定的异常状态层数", ["avg ailment stacks"]="平均异常状态层数",
+	["ailment magnitude effect"]="异常状态强度系数", ["ailment effect modifier"]="异常状态效果修正",
+	["effective dps modifier from enemy debuffs"]="敌人身上的减益对实际秒伤的修正",
+	["ailment dps range"]="异常状态秒伤范围", ["uncapped raw ailment dps"]="未计上限的原始异常状态秒伤",
+	["capped ailment dps"]="计入上限后的异常状态秒伤", ["uncapped ailment dps range"]="未计上限的异常状态秒伤范围",
+	["capped ailment dps range"]="计入上限后的异常状态秒伤范围",
+	["of ailment stacks use maximum damage"]="的异常状态层数采用较高伤害",
+	["of ailment stacks use non-maximum damage"]="的异常状态层数采用较低伤害",
 	["portion of instances created by non-crits"]="非暴击产生的效果占比", ["portion of instances created by crits"]="暴击产生的效果占比",
 	["skill alternates weapons"]="技能交替使用两把武器", ["main hand"]="主手", ["off hand"]="副手",
 	["seconds per attack"]="秒/次攻击", ["seconds per cast"]="秒/次施法", ["attack speed"]="攻击速度",
@@ -167,6 +190,7 @@ for name, zh in pairs({Freeze="冻结", HeavyStun="重度晕眩", Electrocute="�
 end
 for name, zh in pairs({Chill="冰缓", Shock="感电", Ignite="点燃", Bleed="流血", Poison="中毒"}) do
 	headers["Total base DPS per " .. name .. ":"] = "每次" .. zh .. "的基础总秒伤："
+	headers["Average DPS for all " .. name .. "s:"] = "所有" .. zh .. "的平均秒伤："
 end
 for name, zh in pairs({["an average"]="平均", ["an untyped"]="无类型", ["a melee"]="近战",
 		["a projectile"]="投射物", ["a spell"]="法术", ["a spell projectile"]="法术投射物"}) do
@@ -186,6 +210,15 @@ local function formula(key)
 		return (key:gsub("Reduction from Armour:", key:find("%%") and "护甲减伤比例：" or "护甲减伤后的伤害倍率："))
 	end
 	return (key:gsub("chance of >= (%d+) crit in ([%d.]+) instances", "暴击次数 >= %1 的几率，共 %2 次偷取")
+		:gsub("^If hitting constantly, your average strongest ailment currently achieves (\1*[%d.]+%%\1*) of its max damage$", "持续命中时，最强异常状态的平均伤害达到其上限的 %1")
+		:gsub("^([%d.]+%%) of Maximum ailment DPS$", "达到异常状态最高秒伤的 %1")
+		:gsub("Raw Min ailment DPS is ", "原始异常状态最低秒伤")
+		:gsub("Raw Max ailment DPS is ", "原始异常状态最高秒伤")
+		:gsub("Raw ailment DPS is ", "原始异常状态秒伤")
+		:gsub("overcapped (\1*)by", "超出%1上限")
+		:gsub("ailment deals (%d+%%) per second", "异常状态每秒造成 %1 的伤害")
+		:gsub("averaging <= (%d+) applications", "平均施加次数 <= %1")
+		:gsub("Duration / max%(Cooldown, Cast Time%)", "持续时间 / 最大值(冷却时间, 施法时间)")
 		:gsub("expected roll; <= (%d+) crit instance", "预期取值，暴击偷取次数 <= %1")
 		:gsub("expected roll; <= (%d+) active instance", "预期取值，生效的偷取次数 <= %1")
 		:gsub("level (%d+) enemy leech resistance", "%1 级敌人的偷取抗性")
@@ -197,11 +230,13 @@ end
 function CN.breakdown(text)
 	if type(text) ~= "string" or not text:find("%a") or text:find("[\228-\233]") then return nil end
 	local codes = {}
-	local function mask(code)
-		codes[#codes+1] = code
-		return "\1"
-	end
-	local line = text:gsub("%^[xX]%x%x%x%x%x%x", mask):gsub("%^%d", mask)
+	-- 短色码和十六进制色码可能交错出现，按原顺序记录，保留短色码后紧跟的数值。
+	local line = text:gsub("%^[xX%d]%x?%x?%x?%x?%x?%x?", function(part)
+		local size = part:match("^%^%d") and 2 or 8
+		if #part < size then return nil end
+		codes[#codes+1] = part:sub(1, size)
+		return "\1" .. part:sub(size + 1)
+	end)
 	local prefix, key, suffix = line:match("^([%s\1]*)(.-)([%s\1]*)$")
 	local result = headers[key]
 	local from, to = key:match("^Skill (%a+) Damage Convert To (%a+)$")

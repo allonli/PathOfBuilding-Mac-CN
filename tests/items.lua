@@ -63,6 +63,7 @@ do
 		["^x7F7F7FPer Equipped Item with a Physical modifier (5):"]="^x7F7F7F每件带有物理词缀的装备（共 5 件）：",
 		["^x8888FF1: 12% increased Global Physical Damage"]="^x8888FF1：全局物理伤害提高 12%",
 		["^x8888FF3: Prevent +1% of Damage from Deflected Hits"]="^x8888FF3：偏转击中的伤害减免比例 +1%",
+		['show them what happens to those who challenge the Vaal?"']="见识一下，挑战瓦尔人是什么下场？”",
 		["^xB8DAF1Bonded: Fissure Skills have +2 to Limit"]="^xB8DAF1绑定：裂缝技能的数量上限 +2",
 		["^xF05050Bonded: 15% chance for Damage of Enemies Hitting you to be Unlucky ^8(Not supported in PoB yet)"]=
 			"^xF05050绑定：敌人击中你的伤害有 15% 的几率不幸 ^8（构筑助手暂不支持）",
@@ -90,6 +91,8 @@ do
 	local zh = "被辅助技能对 1 米内敌人造成的攻击伤害总增 30%，该加成随距离递减，达到 3.5 米后不再生效"
 	assert(CN.setMode("zh"))
 	assert(CN.gemStat(original) == zh)
+	assert(CN.gemStat("Supported Skills Gain 2% of Damage as extra Physical Damage per 20 Life cost, up to 40%") ==
+		"被辅助技能每消耗 20 点生命，获得等同于伤害 2% 的额外物理伤害，最多 40%")
 	assert(CN.tooltip("^x6F9A98   Category: ^7Rapid Attacks") == "^x6F9A98   类别：^7快速攻击")
 	assert(CN.gemStat("While Dual Wielding, both weapons Hit separately with 35%\nless damage") ==
 		"双持时，两把武器分别击中，伤害总降 35%")

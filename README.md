@@ -33,7 +33,7 @@
 - 中文模式下，计算明细、天赋悬停、物品属性和装备对比优先使用本地词表及模板。数值来自当前构筑，保留范围、符号和小数。词表结合 [PoE2DB](https://poe2db.tw/cn/passive-skill-tree/)、[WebPoB](https://github.com/zhnpeng/WebPoB) 和人工补充译文。详见[来源和许可](macos/cn/licenses/SOURCES.txt)。
 - 导入角色时，平台下拉框按语言显示「流放之路 2」或「流亡黯道 2」。保留玩家名与自定义赛季名，职业、等级和已知赛季分别显示。若账号资料未公开，处理后可重新点击「开始」。授权过期时会重新显示授权按钮。
 - 技能页左侧、主技能下拉框和计算页的技能组悬停共用同一份提示。来源、主动技能和辅助宝石名称、基础等级、加成、品质及未生效原因分别显示。计算页的技能标签、条件、来源和增益逐项翻译，切换语言后重新计算明细表的列宽。
-- 计算页的晕眩门槛明细会标明来自天赋的基础值。「宝石爱好者」的辅助宝石计数按红、绿、蓝三种颜色显示。
+- 计算页的晕眩门槛明细会标明来自天赋的基础值。「宝石爱好者」的辅助宝石计数按红、绿、蓝三种颜色显示。点燃、流血和中毒的计算明细会列出异常状态的叠层、平均取值和秒伤范围。
 - 宝石说明优先整句匹配[效果模板](macos/cn/gemstats.tsv)，再按窗口宽度换行。保留「构筑助手暂不支持」标记，表示核心尚未实现该效果。部分装备名和背景引言使用人工译名。
 - 在 **配置 → 自定义词缀 → 加词缀** 中，可混合简繁中文和英文原文搜索。添加后显示译文，点击编辑时显示可供核心解析的英文原文。离开输入框即可回到译文。数值会按中文语序填入[词缀模板](macos/cn/modlines.tsv)。
 - 缺少译文时，内置的 [OPUS-MT 英译中模型](https://huggingface.co/Xenova/opus-mt-en-zh) 在后台翻译，首次可能短暂显示「正在翻译…」。翻译不联网，不需要密钥，不另起常驻服务。缓存只在本次运行内有效，最多保留 2048 条。机器翻译可能误解游戏机制。若模型不可用或译文未通过数字等检查，会出现中文提示，可按 F8 切到双语查看原文。
@@ -88,7 +88,7 @@ python3 -B tests/check_mcp.py
 
 ## 跟进上游正式版
 
-本仓库的 [Update canary](.github/workflows/update-canary.yml) 每日 06:00 UTC 调用 [PoB2 Bilingual](.github/workflows/bilingual.yml)。发现新的上游正式版后，检查版本、清单和补丁定位，构建并运行签名、计算、语言、窗口和 MCP 测试。通过后递增双语版补丁号及构建号，再发布 `cn-v` 正式包。上游更改导致测试失败时，用户仍使用上一次通过的版本。请查看失败的 Actions 记录并修复后重跑。
+本仓库的 [Update canary](.github/workflows/update-canary.yml) 每日 06:00 UTC 调用 [PoB2 Bilingual](.github/workflows/bilingual.yml)。发现新的上游正式版后，在 `macos-latest` 上确认处理器为 arm64，检查版本、清单和补丁定位，构建并运行签名、计算、语言、窗口和 MCP 测试。通过后递增双语版补丁号及构建号，再发布 `cn-v` 正式包。上游更改导致测试失败时，用户仍使用上一次通过的版本。请查看失败的 Actions 记录并修复后重跑。
 
 维护者可在 Actions 手动运行 PoB2 Bilingual，`check` 仅验证，`auto` 检查上游，`publish` 发布当前源码声明的版本。若发布中断，请先核对标签指向和草稿，再以 `publish` 重试。工作流只在本仓库 master 发布，依赖公开基础包和 GitHub Actions。请保留 cn-v0.3.3。GitHub 可能在公开仓库连续 60 天没有活动后[暂停定时工作流](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows)，可在 Actions 中重新启用 Update canary。
 
