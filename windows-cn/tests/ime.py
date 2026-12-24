@@ -135,7 +135,7 @@ def main():
     source = parser.parse_args().app
     with tempfile.TemporaryDirectory(prefix="ime-", dir=HERE) as temp:
         app = Path(temp) / "PoB"
-        shutil.copytree(source, app)
+        desktop.copy_clean(source, app)
         (app / "Profile/language").write_text("zh\n", encoding="utf-8")
         (app / "ime.lua").write_text(CHECK, encoding="utf-8")
         with (app / "Launch.lua").open("a", encoding="utf-8") as f:

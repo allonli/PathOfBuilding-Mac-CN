@@ -261,7 +261,7 @@ def suite(args, folder, cases, report):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--handoff", type=Path, default=DEFAULT_HANDOFF)
-    parser.add_argument("--base", type=Path, default=ROOT / "base")
+    parser.add_argument("--base", type=Path, default=ROOT / "base-0.28.1")
     parser.add_argument("--app", type=Path, default=ROOT / "app")
     parser.add_argument("--only", help="仅跑一个样例，例如 05")
     group = parser.add_mutually_exclusive_group()

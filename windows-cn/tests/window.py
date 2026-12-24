@@ -63,8 +63,7 @@ def test(args):
     out.mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory(prefix="pob-gui-", dir=HERE) as tmp:
         dest = Path(tmp) / "PoB 测试 Windows"
-        shutil.copytree(args.app, dest)
-        (dest / "Profile/Builds").mkdir(exist_ok=True, parents=True)
+        desktop.copy_clean(args.app, dest)
         (dest / "Profile/language").write_text("zh\n")
         if build:
             (dest / "build.xml").write_bytes(build)

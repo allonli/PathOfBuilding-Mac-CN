@@ -2,6 +2,7 @@
 /*
 !/.gitignore
 !/build.py
+!/auto_update.py
 !/README.md
 !/LICENSE
 !/win/

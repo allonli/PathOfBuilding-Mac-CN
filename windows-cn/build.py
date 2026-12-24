@@ -1,5 +1,6 @@
 """从固定摘要的 Windows 便携包生成独立测试版。运行时不依赖 Python。"""
 import argparse
+import difflib
 import hashlib
 import json
 from pathlib import Path
@@ -10,13 +11,15 @@ import sys
 import tempfile
 from zipfile import ZipFile, ZIP_DEFLATED, ZIP_STORED
 
-from win import keys, display, coverage
+from win import keys, display, coverage, upstream
 from win.mcp import build as mcp
 
 ROOT = Path(__file__).resolve().parent
 WIN = ROOT / "win"
 DEFAULT = Path.home() / "Documents/ChatGPT/PoB2-Windows-Handoff-Offline"
-VERSION = "1.0-win.1"
+VERSION = "1.0-win.2"
+CORE = upstream.PIN_VERSION
+COMMIT = upstream.PIN_COMMIT
 PORTABLE = "c16c5187a75c4ebab14875ec69bd3e67941423b14cc9077f838d424d90a71d60"
 ORT = "855276cd4be3cda14fe636c69eb038d75bf5bcd552bda1193a5d79c51f436dfe"
 EXE = "PoB2 Bilingual.exe"
@@ -135,14 +138,14 @@ extern "C" int translate_local(""")
 		return out''', '''		return out or src''')
 
 
-def windows(app):
+def windows(app, core):
     (app / "mac_entry.lua").unlink()
     for name in ("Update.exe", "UpdateApply.lua", "UpdateCheck.lua"):
         (app / name).unlink()
     (app / "Path of Building-PoE2.exe").rename(app / EXE)
     change(app / "Launch.lua", "#@ SimpleGraphic", f'''#@ SimpleGraphic
 dofile("cn/language.lua")
-CN.version, CN.coreVersion = "{VERSION}", "0.28.0"
+CN.version, CN.coreVersion = "{VERSION}", "{core}"
 dofile("cn/update.lua")''')
     lang = app / "cn/language.lua"
     change(lang, 'assert(os.getenv("SG_BASE_PATH")) .. "/cn"', '"cn"')
@@ -153,7 +156,7 @@ ffi.cdef[[int __stdcall MoveFileExA(const char*, const char*, unsigned long);]]'
     change(lang, "not os.rename(tmp, path)", "ffi.C.MoveFileExA(tmp, path, 9) == 0")
     main = app / "Modules/Main.lua"
     change(main, 'os.getenv("POB_MAC_USER_DIR") .. "/Profile/"', '"Profile/"')
-    # 本地校验后整包并列升级，不展示尚未提供的服务器更新开关。
+    # 移除 Mac 更新设置及轮询，Windows 使用独立本机更新程序。
     text = main.read_text()
     start = text.index("\tnextRow()\n\tcontrols.cnAutoUpdate =")
     text = text[:start] + text[text.index("\tnextRow()", start + 2):]
@@ -176,7 +179,8 @@ ffi.cdef[[int __stdcall MoveFileExA(const char*, const char*, unsigned long);]]'
 
 def package(app, dest):
     # 只从本次刚构建的干净目录生成 ZIP，不接受用户使用过的文件夹。
-    if any(p.is_file() for p in (app / "Profile").rglob("*")):
+    if (any(p.is_file() for p in (app / "Profile").rglob("*"))
+            or any((app / "cn").glob("update-*"))):
         raise ValueError("拒绝打包用户资料")
     dest.parent.mkdir(exist_ok=True)
     with ZipFile(dest, "x") as z:
@@ -192,34 +196,69 @@ def package(app, dest):
     print(dest, checksum)
 
 
-def build(src, target, make_zip=False):
+def changes(english, localized):
+    before, after = english.splitlines(), localized.splitlines()
+    diff = difflib.SequenceMatcher(None, before, after, autojunk=False)
+    return [(before[i:j], after[k:l]) for op, i, j, k, l in diff.get_opcodes() if op != "equal"]
+
+
+def localize(app, info, original, reference):
+    # 在新英文源码上重放同一组补丁。逐处核对删除和新增内容，防止覆盖上游修复。
+    from cn.patch import patch
+    current = {name: (app / name).read_text() for name in original}
+    patch(app, info["build"])
+    for name, old in original.items():
+        expected = (reference / name).read_text()
+        actual = (app / name).read_text()
+        if old == current[name]:
+            ok = actual == expected
+        else:
+            ok = changes(old, expected) == changes(current[name], actual)
+            print("Rebased", name, "matched", ok, flush=True)
+        if not ok:
+            raise ValueError(f"汉化差异需要人工复核 {name}")
+
+
+def assemble(src, target, core, commit, baseline):
     if not sys.flags.utf8_mode or not sys.dont_write_bytecode:
         raise SystemExit("请用 python -X utf8 -B build.py")
-    if target.exists() or target.parent != ROOT or target.name in ("base", "win", "tests"):
-        raise ValueError("输出须是项目内尚不存在的新目录")
+    if target.exists():
+        raise ValueError("目标目录已存在")
     verify, info = verify_inputs(src)
     portable = archive("portable.zip", "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/"
                        "releases/download/v0.28.0/PathOfBuildingCommunity-PoE2-Portable.zip", PORTABLE)
-    with tempfile.TemporaryDirectory(dir=ROOT) as tmp:
+    with tempfile.TemporaryDirectory(dir=target.parent) as tmp:
         app = Path(tmp) / "stage"
         with ZipFile(portable) as z:
-            if not (ROOT / "base").exists():
-                z.extractall(ROOT / "base")
             z.extractall(app)
         out = Path(tmp) / "replay"
         verify.replay(info, app, out)
-        shutil.copytree(out / "src", app, dirs_exist_ok=True)
+        original = {r["path"]: (app / r["path"]).read_text()
+                    for r in info["files"] if r["originalSha256"] is not None}
+        upstream.materialize(app, core, commit, ROOT / "upstream-cache")
+        if not baseline.exists():
+            shutil.copytree(app, baseline)
+        localize(app, info, original, out / "src")
         shutil.copytree(out / "cn", app / "cn")
         shutil.copyfile(src / "LICENSE", app / "cn/licenses/Handoff-LICENSE")
-        windows(app)
+        windows(app, core)
         offline(src, app)
         (app / "Profile/Builds").mkdir(parents=True)
-        (app / "cn/version.json").write_text(json.dumps({"version": VERSION, "core": "0.28.0",
-                                                          "channel": "windows-private"}))
-        if make_zip:
-            package(app, ROOT / "dist" / f"PoB2-Bilingual-{VERSION}-x64.zip")
+        meta = {"version": VERSION, "core": core, "commit": commit, "channel": "windows-private"}
+        (app / "cn/version.json").write_text(json.dumps(meta))
         app.rename(target)
-    print("Built", target / EXE)
+    print("Built", target / EXE, flush=True)
+
+
+def build(src, target, make_zip=False):
+    if target.parent != ROOT or target.name in ("base", "win", "tests", "base-" + CORE):
+        raise ValueError("输出须是项目内尚不存在的新目录")
+    dest = ROOT / "dist" / f"PoB2-Bilingual-{VERSION}-{CORE}-x64.zip"
+    if make_zip and dest.exists():
+        raise ValueError(f"压缩包已存在 {dest}")
+    assemble(src, target, CORE, COMMIT, ROOT / ("base-" + CORE))
+    if make_zip:
+        package(target, dest)
 
 
 if __name__ == "__main__":

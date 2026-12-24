@@ -12,7 +12,7 @@ import desktop
 import matrix
 
 p = argparse.ArgumentParser()
-p.add_argument("--zip", type=Path, default=matrix.ROOT / "dist/PoB2-Bilingual-1.0-win.1-x64.zip")
+p.add_argument("--zip", type=Path, default=matrix.ROOT / "dist/PoB2-Bilingual-1.0-win.2-0.28.1-x64.zip")
 p.add_argument("--handoff", type=Path, default=matrix.DEFAULT_HANDOFF)
 args = p.parse_args()
 pack = args.zip.resolve()

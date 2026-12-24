@@ -37,7 +37,7 @@ def drive(app):
 
 with tempfile.TemporaryDirectory(dir=matrix.HERE, prefix="reopen-") as tmp:
     app = Path(tmp) / "测试 包"
-    shutil.copytree(args.app, app)
+    desktop.copy_clean(args.app, app)
     saves = app / "Profile/Builds"
     saves.mkdir(exist_ok=True, parents=True)
     original = args.handoff / "fixtures/05.xml"

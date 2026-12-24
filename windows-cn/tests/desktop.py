@@ -2,6 +2,7 @@
 import ctypes as c
 from ctypes import wintypes as w
 import os
+import shutil
 import time
 import uuid
 from pathlib import Path
@@ -32,6 +33,14 @@ class Startup(c.Structure):
 
 class Process(c.Structure):
     _fields_ = [("process",w.HANDLE), ("thread",w.HANDLE), ("pid",w.DWORD), ("tid",w.DWORD)]
+
+
+def copy_clean(source, dest):
+    # 不带入真实存档、账号缓存或更新器绑定，防止测试副本触发后台更新。
+    shutil.copytree(source, dest, ignore=shutil.ignore_patterns(
+        "Profile", "Builds", "Settings.xml", "poe_api_response.json", "update-local.json",
+        "update-state.json", "update-off", "Screenshots", "SimpleGraphic.cfg", "imgui.ini"))
+    (dest / "Profile/Builds").mkdir(parents=True)
 
 
 def run(folder, timeout=90, close_after=None, width=1910, height=1070, exe="PoB2 Bilingual.exe", step=None):
