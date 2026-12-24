@@ -120,7 +120,8 @@ local notes = {
 	["minimum"]="最小值", ["maximum"]="最大值", ["avg"]="平均值",
 	["crit min"]="暴击最小值", ["crit max"]="暴击最大值", ["crit avg"]="暴击平均值",
 	["base from life"]="来自生命的基础值", ["increased threshold"]="阈值提高", ["stun multiplier"]="晕眩倍率",
-	["base from item"]="来自装备的基础值", ["unreserved mana"]="未保留魔力",
+	["base from item"]="来自装备的基础值", ["base from tree"]="来自天赋的基础值",
+	["unreserved mana"]="未保留魔力",
 	["portion taken from life"]="由生命承担的比例", ["portion taken from mana"]="由魔力承担的比例",
 	["effective life"]="有效生命", ["mana through mom"]="由心灵升华分摊的魔力",
 	["armour contributing to reduction"]="参与减伤的护甲值", ["percent of armour applies"]="的护甲值参与减伤",
@@ -147,6 +148,10 @@ for _, name in ipairs({"Physical", "Fire", "Cold", "Lightning", "Chaos", "Elemen
 	headers["Armour Applies To " .. name .. " Damage Taken"] = "护甲作用于承受的" .. zh .. "伤害"
 	notes["base " .. name:lower() .. " damage reduction"] = "基础" .. zh .. "伤害减免"
 	notes["total " .. name:lower() .. " damage reduction"] = zh .. "伤害减免合计"
+end
+-- 宝石爱好者按颜色计数，属性需求按力量、敏捷、智慧计数。
+for colour, zh in pairs({Red="红色", Green="绿色", Blue="蓝色"}) do
+	headers[colour .. " Support Gems"] = zh .. "辅助宝石"
 end
 for _, name in ipairs({"Base", "Total", "Life", "Mana", "Energy Shield", "Strength", "Dexterity",
 	"Intelligence", "Crit Chance", "Chance to Hit", "Attack Rate", "Cast Rate", "Hit Rate", "Average Damage"}) do
@@ -210,7 +215,11 @@ function CN.breakdown(text)
 		result = CN.gemTier(CN.dict.gem[gem:lower()]) .. level
 	end
 	local count, color, attr = key:match("^(%d+ )(\1*)(%a+) Support Gems$")
-	if count and notes[attr:lower()] then result = count .. "颗" .. color .. notes[attr:lower()] .. "辅助宝石" end
+	if count then
+		local name = headers[attr .. " Support Gems"]
+		if not name and notes[attr:lower()] then name = notes[attr:lower()] .. "辅助宝石" end
+		if name then result = count .. "颗" .. color .. name end
+	end
 	if not result then
 		if not key:find("%d") then return nil end
 		-- 只接受整行公式均匹配的结果，避免未知说明中个别单词被误替换。
