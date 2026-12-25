@@ -46,7 +46,9 @@ jobs:
             repo=PathOfBuildingCommunity/PathOfBuilding-PoE2
             upstream=$(git ls-remote --exit-code "https://github.com/$repo.git" refs/heads/master | cut -f1)
             [[ "$upstream" =~ ^[0-9a-f]{40}$ ]]
-            curl -fsSL --retry 3 --max-time 60 "https://raw.githubusercontent.com/$repo/$upstream/manifest.xml" -o "$RUNNER_TEMP/manifest.xml"
+            if ! curl -fsSL --retry 3 --max-time 60 "https://raw.githubusercontent.com/$repo/$upstream/manifest.xml" -o "$RUNNER_TEMP/manifest.xml"; then
+              gh api -H 'Accept: application/vnd.github.raw+json' "repos/$repo/contents/manifest.xml?ref=$upstream" > "$RUNNER_TEMP/manifest.xml"
+            fi
             latest=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)
             config=$(python3 shared/release.py plan "$RUNNER_TEMP/manifest.xml" "$upstream" "$latest")
             if [[ -z "$config" ]]; then
@@ -99,6 +101,11 @@ jobs:
           tar -xzf build-cn/upstream.tar.gz -C build-cn/upstream --strip-components 1
           printf '%s\n' "$CONFIG" > shared/version.json
           python3 shared/release.py stage build-cn/upstream "$seed" build-cn/core
+          # 将同一官方提交的原始清单传给 Windows，不能用已改成 macOS 平台的清单。
+          cache="build-cn/upstream-cache/$upstream"
+          mkdir -p "$cache"
+          cp build-cn/upstream/manifest.xml "$cache/manifest.xml"
+          shasum -a 256 "$cache/manifest.xml" | awk '{printf "%s",$1}' > "$cache/manifest.sha256"
           echo "POB_TEST_CORE=$PWD/build-cn/core" >> "$GITHUB_ENV"
           echo "POB_TEST_CONTENTS=$seed/Contents" >> "$GITHUB_ENV"
       - name: Build and verify the signed archive
@@ -119,6 +126,7 @@ jobs:
           name: shared-assets
           path: |
             build-cn/PoB2-Resources.zip
+            build-cn/upstream-cache/
             build-cn/core/**/*.lua
             build-cn/core/**/*.json
             build-cn/core/*.txt
@@ -150,7 +158,10 @@ jobs:
           path: build-cn
       - name: Use the same versions on both platforms
         shell: bash
-        run: printf '%s\n' "$CONFIG" > shared/version.json
+        run: |
+          set -euo pipefail
+          printf '%s\n' "$CONFIG" > shared/version.json
+          mv build-cn/upstream-cache windows/upstream-cache
       - name: Build Windows x64 and check the packaged LuaJIT
         shell: cmd
         run: |
