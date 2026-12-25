@@ -39,7 +39,7 @@ class RangeServer(BaseHTTPRequestHandler):
 
 def helper(home, url):
     def local_copy(name):
-        text = (ROOT / name).read_text("utf-8")
+        text = (ROOT / name).read_text("utf-8-sig")
         assert text.count("https://github.com/") == 1
         return text.replace("https://github.com/", url).replace("=https", "=http")
 
@@ -47,7 +47,8 @@ def helper(home, url):
         script = home / "Update-Package.ps1"
         script.write_text(local_copy("windows/win/Update-Package.ps1"), encoding="utf-8-sig")
         cn = home / "cn"
-        cmd = ["powershell.exe", "-NoProfile", "-NonInteractive", "-File", script, "-Action", "prepare",
+        cmd = ["powershell.exe", "-NoProfile", "-NonInteractive", "-ExecutionPolicy", "RemoteSigned",
+               "-File", script, "-Action", "prepare",
                "-Version", "99.0.1", "-Sha256", DIGEST, "-Size", str(len(DATA)), "-OwnerPid", "0"]
         archive = cn / f"package-{DIGEST}.zip"
     elif sys.platform == "darwin":
