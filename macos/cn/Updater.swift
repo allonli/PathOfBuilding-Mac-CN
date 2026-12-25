@@ -282,28 +282,47 @@ struct Updater {
         while true { _ = RunLoop.main.run(mode: .default, before: .distantFuture) }
     }
 
+    // 发布附件走独立下载通道。旧发布缺少清单或下载失败时仍可查询 Releases API。
+    static func latestRelease(_ current: AppInfo) async throws -> Release {
+        let index = "https://github.com/\(repository)/releases/latest/download/PoB2-Bilingual.json"
+        let api = "https://api.github.com/repos/\(repository)/releases?per_page=30"
+        do {
+            return try await fetch(index, current, attachment: true)
+        } catch {
+            return try await fetch(api, current, attachment: false)
+        }
+    }
+
+    static func fetch(_ address: String, _ current: AppInfo, attachment: Bool) async throws -> Release {
+        // 两个端点各自遵守限流时间。正常启动不受上次检查成功时间的限制。
+        let retry = updates.appendingPathComponent(attachment ? "retry-after-index" : "retry-after")
+        if let data = try? Data(contentsOf: retry), let until = try? JSONDecoder().decode(Date.self, from: data),
+           until > Date() { throw UpdateError.limited(until) }
+        var request = URLRequest(url: URL(string: address)!)
+        request.timeoutInterval = 20
+        request.setValue("PoB2-Bilingual/\(current.CFBundleShortVersionString)", forHTTPHeaderField: "User-Agent")
+        let (data, response) = try await session.data(for: request)
+        guard let http = response as? HTTPURLResponse, let url = http.url, url.scheme == "https",
+              attachment ? ["github.com", "release-assets.githubusercontent.com", "objects.githubusercontent.com"]
+                  .contains(url.host ?? "") : url == request.url else { throw UpdateError.feed }
+        if let until = retryDate(http) {
+            try? JSONEncoder().encode(until).write(to: retry, options: .atomic)
+            throw UpdateError.limited(until)
+        }
+        guard http.statusCode == 200 else { throw UpdateError.feed }
+        let release = try Release.latest(data)
+        _ = try release.asset()
+        try? files.removeItem(at: retry)
+        return release
+    }
+
     static func check() async {
         guard pid > 1 else { return }
         var interactive = !background
         do {
             let current = try AppInfo.read(app)
             try files.createDirectory(at: updates, withIntermediateDirectories: true, attributes: [.posixPermissions: 0o700])
-            // Lua 负责启动及每小时间隔，跨启动只保留 GitHub 指定的限流等待。
-            let retry = updates.appendingPathComponent("retry-after")
-            if let data = try? Data(contentsOf: retry), let until = try? JSONDecoder().decode(Date.self, from: data),
-               until > Date() { throw UpdateError.limited(until) }
-            var request = URLRequest(url: URL(string: "https://api.github.com/repos/\(repository)/releases?per_page=30")!)
-            request.timeoutInterval = 20
-            request.setValue("PoB2-Bilingual/\(current.CFBundleShortVersionString)", forHTTPHeaderField: "User-Agent")
-            let (data, response) = try await session.data(for: request)
-            guard let http = response as? HTTPURLResponse, http.url == request.url else { throw UpdateError.feed }
-            if let until = retryDate(http) {
-                try? JSONEncoder().encode(until).write(to: retry, options: .atomic)
-                throw UpdateError.limited(until)
-            }
-            guard http.statusCode == 200 else { throw UpdateError.feed }
-            try? files.removeItem(at: retry)
-            let release = try Release.latest(data)
+            let release = try await latestRelease(current)
             guard kill(pid, 0) == 0 else { return }
             let versions = loc("App \(current.CFBundleShortVersionString) · Core \(current.PoBCoreVersion)",
                                "双语版 \(current.CFBundleShortVersionString) · 核心 \(current.PoBCoreVersion)")
@@ -312,7 +331,6 @@ struct Updater {
                 if interactive { _ = alert(loc("No newer bilingual release", "已是最新双语版"), versions) }
                 return
             }
-            _ = try release.asset()
             try Data().write(to: stamp, options: .atomic)
             guard alert(loc("Update to \(release.label)?", "更新到双语版 \(release.label)？"),
                         versions + "\n" + loc("Your builds and settings are kept.", "保留构筑和设置。"),

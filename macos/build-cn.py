@@ -119,6 +119,20 @@ def assemble(data, base, core, stage, seed):
     (contents / "Info.plist").write_bytes(plistlib.dumps(info))
 
 
+def write_feed(archive):
+    # 与 GitHub Releases 保持相同的字段，只列出当前正式包，不依赖匿名 API 额度。
+    tag = "cn-v" + RELEASE["version"]
+    digest = hashlib.sha256()
+    with archive.open("rb") as stream:
+        for block in iter(lambda: stream.read(1 << 20), b""):
+            digest.update(block)
+    url = f"https://github.com/allonli/PathOfBuilding-Mac-CN/releases/download/{tag}/{archive.name}"
+    asset = dict(name=archive.name, size=archive.stat().st_size, state="uploaded",
+                 browser_download_url=url, digest="sha256:" + digest.hexdigest())
+    feed = [dict(tag_name=tag, draft=False, prerelease=False, assets=[asset])]
+    archive.with_suffix(".json").write_text(json.dumps(feed) + "\n")
+
+
 def build(data, base, core, seed=None):
     # 在同步目录中反复生成上千个文件会产生冲突副本，且 FinderInfo 会使签名失败。
     BUILD.mkdir(exist_ok=True)
@@ -134,6 +148,7 @@ def build(data, base, core, seed=None):
         packed = Path(tmp) / archive.name
         run("ditto", "-c", "-k", "--keepParent", "--norsrc", app, packed)
         shutil.move(packed, archive)
+        write_feed(archive)
         print(archive)
 
 

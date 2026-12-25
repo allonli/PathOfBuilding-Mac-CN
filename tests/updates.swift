@@ -42,6 +42,10 @@ struct TestUpdates {
         precondition(Version("1.0") == Version("1.0.0") && Version("1.0.10")! > Version("1.0.9")!)
         precondition(Version("1.0.2")! > Version("1.0.1")! && Version("1.0.1")! > Version("1.0")!)
         precondition(Version("1.0/../../") == nil && Version("1..0") == nil)
+        let index = zip.deletingPathExtension().appendingPathExtension("json")
+        let published = try Release.latest(Data(contentsOf: index))
+        let attached = try published.asset()
+        precondition(published.tag_name == tag && attached.size == size && attached.digest == digest)
         let release = try feed(address, digest)
         precondition(release.tag_name == tag)
         reject("不能信任其他仓库") { _ = try feed(address.replacingOccurrences(of: "allonli", with: "other"), digest).asset() }
