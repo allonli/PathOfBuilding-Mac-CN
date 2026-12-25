@@ -6,6 +6,7 @@ import sys
 import tempfile
 import unittest
 from unittest import mock
+from urllib.error import HTTPError
 import xml.etree.ElementTree as ET
 from zipfile import ZipFile
 
@@ -61,12 +62,58 @@ class UpstreamTests(unittest.TestCase):
     def upgrade(self):
         u.materialize(self.stage, NEXT, COMMIT, self.cache)
 
+    @mock.patch("time.sleep")
+    @mock.patch.object(u.request, "build_opener")
+    def test_retry_busy_upstream(self, build, sleep):
+        response = mock.MagicMock()
+        response.__enter__.return_value.status = 200
+        response.__enter__.return_value.read.return_value = self.after
+        get = build.return_value.open
+        get.side_effect = [HTTPError(u.HEAD, 503, "Backend.max_conn reached", {}, None),
+                           HTTPError(u.HEAD, 503, "Busy", {"Retry-After": "3"}, None), response]
+        self.assertEqual(u._get(u.HEAD), self.after)
+        self.assertEqual(sleep.call_args_list, [mock.call(1), mock.call(3)])
+        self.assertEqual(get.call_count, 3)
+
+    @mock.patch("time.sleep")
+    @mock.patch.object(u.request, "build_opener")
+    def test_http_retry_limits(self, build, sleep):
+        get = build.return_value.open
+        for status, headers, count in [(503, {}, 4), (503, {"Retry-After": "120"}, 1),
+                                       (404, {}, 1), (403, {}, 1), (302, {}, 1)]:
+            with self.subTest(status=status, headers=headers):
+                get.reset_mock()
+                sleep.reset_mock()
+                get.side_effect = [HTTPError(u.HEAD, status, "Unavailable", headers, None)
+                                   for _ in range(count)]
+                with self.assertRaises(HTTPError):
+                    u._get(u.HEAD)
+                self.assertEqual(get.call_count, count)
+                self.assertEqual(sleep.call_args_list, [mock.call(n) for n in (1, 2, 4)[:count - 1]])
+
+    def test_shared_core_validated_before_apply(self):
+        core = self.stage.parent / "core"
+        (core / NEW).parent.mkdir(parents=True)
+        (core / NEW).write_bytes(b"stale")
+        with mock.patch.object(u, "_get", side_effect=self.fake) as get:
+            with self.assertRaisesRegex(ValueError, "校验失败"):
+                u.materialize(self.stage, NEXT, COMMIT, self.cache, core)
+            self.assertEqual((self.stage / "manifest.xml").read_bytes(), self.before)
+            self.assertTrue((self.stage / PREVIOUS).exists())
+            self.assertFalse((self.stage / NEW).exists())
+            (core / NEW).write_bytes(BODY)
+            u.materialize(self.stage, NEXT, COMMIT, self.cache, core)
+            self.assertEqual((self.stage / NEW).read_bytes(), BODY)
+            self.assertFalse((self.stage / PREVIOUS).exists())
+            self.assertEqual([c.args[0] for c in get.call_args_list],
+                             [u.HEAD, u.RAW + COMMIT + "/manifest.xml"])
+
     def test_future_change_delete_and_offline_rebuild(self):
         copy = self.stage.parent / "copy"
         shutil.copytree(self.stage, copy)
         with mock.patch.object(u, "_get", self.fake):
             self.assertEqual(u.latest(), (NEXT, COMMIT))
-            self.upgrade()
+            u.materialize(self.stage, NEXT, COMMIT, self.cache, self.stage.parent / "missing-core")
         u._observed.clear()
         with mock.patch.object(u, "_get", side_effect=AssertionError("不应联网")):
             u.materialize(copy, NEXT, COMMIT, self.cache)

@@ -6,7 +6,8 @@ from pathlib import Path
 import re
 import stat
 import tempfile
-from urllib import request
+import time
+from urllib import error, request
 import xml.etree.ElementTree as ET
 
 
@@ -38,11 +39,23 @@ def _get(url, maximum=MAX_META):
     if url != HEAD and not re.fullmatch(re.escape(RAW) + r"[a-f0-9]{40}/(?:[a-zA-Z0-9_/-]|\.(?!\.)|%20)+", url):
         raise ValueError("非官方上游")
     req = request.Request(url, headers={"User-Agent": "PoB2-Windows-CN-upstream"})
-    with request.build_opener(_NoRedirect).open(req, timeout=35) as response:
-        data = response.read(maximum + 1)
-        if response.status != 200 or not data or len(data) > maximum:
-            raise ValueError("上游响应无效或超过大小限制")
-        return data
+    opener = request.build_opener(_NoRedirect)
+    # GitHub 偶尔因连接繁忙返回 503。只重试临时服务错误，不重试重定向和内容校验失败。
+    for attempt in range(4):
+        try:
+            with opener.open(req, timeout=35) as response:
+                data = response.read(maximum + 1)
+                if response.status != 200 or not data or len(data) > maximum:
+                    raise ValueError("上游响应无效或超过大小限制")
+                return data
+        except error.HTTPError as exc:
+            exc.close()
+            if attempt == 3 or exc.code not in (500, 502, 503, 504):
+                raise
+            delay = (exc.headers or {}).get("Retry-After", "0").strip()
+            if not re.fullmatch(r"[0-9]{1,2}", delay) or int(delay) > 30:
+                raise
+            time.sleep(max(2 ** attempt, int(delay)))
 
 
 def _version(version):
@@ -181,13 +194,19 @@ def _valid(name, data, expected):
             hashlib.sha1(data.replace(b"\n", b"\r\n")).hexdigest() == expected)
 
 
-def _fetch(folder, commit, name, info):
+def _fetch(folder, commit, name, info, shared_core=None):
     part, digest = info
     blob = folder / digest
-    if blob.exists():
-        if blob.stat().st_size > MAX_FILE or blob.is_symlink():
-            raise ValueError("缓存文件异常 " + name)
-        data = blob.read_bytes()
+    # Mac 构建已取回官方源码。Windows 仍用自己的清单校验，缺少的文件才单独下载。
+    source = blob
+    if not blob.exists() and shared_core is not None and Path(name).suffix in {".lua", ".json", ".txt", ".md"}:
+        source = shared_core / name
+        if shared_core not in source.resolve().parents:
+            raise ValueError("共用源码路径异常 " + name)
+    if source.exists():
+        if not source.is_file() or source.stat().st_size > MAX_FILE or source.is_symlink():
+            raise ValueError("源文件异常 " + name)
+        data = source.read_bytes()
     else:
         url = RAW + commit + "/" + PARTS[part] + name.replace(" ", "%20")
         data = _get(url, MAX_FILE)
@@ -213,7 +232,7 @@ def _plan(before, after):
     return changed, sorted(removed)
 
 
-def materialize(root: Path, version: str, commit: str, cache: Path):
+def materialize(root: Path, version: str, commit: str, cache: Path, shared_core=None):
     """仅接受刚从已校验 0.28.0 便携 ZIP 解压出的工作副本。"""
     _commit(commit)
     if _version(version) < _version(PIN_VERSION) or (version == PIN_VERSION and commit != PIN_COMMIT):
@@ -245,9 +264,11 @@ def materialize(root: Path, version: str, commit: str, cache: Path):
 
     meta, after = _manifest(version, commit, folder)
     changed, removed = _plan(before, after)
+    if shared_core is not None:
+        shared_core = shared_core.resolve()
     # 先完成整组校验，任何网络错误或坏缓存都不能改动工作副本。
     def collect(name):
-        _fetch(folder, commit, name, after[name])
+        _fetch(folder, commit, name, after[name], shared_core)
     with ThreadPoolExecutor(max_workers=4) as pool:
         list(pool.map(collect, changed))
     for name in changed:

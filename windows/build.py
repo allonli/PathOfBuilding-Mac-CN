@@ -181,7 +181,7 @@ def assemble(resources, target, core, commit, baseline):
         app = Path(tmp) / "stage"
         with ZipFile(portable) as z:
             z.extractall(app)
-        upstream.materialize(app, core, commit, ROOT / "upstream-cache")
+        upstream.materialize(app, core, commit, ROOT / "upstream-cache", resources.parent / "core")
         if not baseline.exists():
             shutil.copytree(app, baseline)
         localize(app, resources, core)

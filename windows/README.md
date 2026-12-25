@@ -16,6 +16,8 @@ python -X utf8 -B windows/tests/update_window.py
 python -X utf8 -B windows/tests/window.py
 ```
 
+手动交接时可将 Mac 的 `build-cn/core` 中的 Lua、JSON 及根目录的 TXT 和 Markdown 文件按原路径放到资源包旁的 `core` 目录。Windows 根据自己的官方清单逐个校验补丁，缺少的文件从固定提交下载。上游临时繁忙时最多重试三次。文件不匹配时构建中止，请核对两个平台的官方提交和本地缓存。
+
 `public.py` 需要同一官方提交的 `HeadlessWrapper.lua` 和 `_SimpleGraphic.def.lua`，放在 `build-cn/core` 下。它在交付 ZIP 的临时副本里比较三套合成剔骨构筑和五种语言，使用 Windows 便携包搭载的 LuaJIT。桌面测试需要可用的图形会话。只在隔离桌面操作目标程序。
 
 输出为 `windows/dist/PoB2-Bilingual-Windows-x64.zip`。发布前复制到 `build-cn`，与同版 Mac ZIP 一起运行 [统一检查](../docs/CROSS_PLATFORM.md)。不要打包已运行过的程序目录。

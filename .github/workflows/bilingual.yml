@@ -119,10 +119,12 @@ jobs:
           name: shared-assets
           path: |
             build-cn/PoB2-Resources.zip
-            build-cn/core/HeadlessWrapper.lua
-            build-cn/core/_SimpleGraphic.def.lua
+            build-cn/core/**/*.lua
+            build-cn/core/**/*.json
+            build-cn/core/*.txt
+            build-cn/core/*.md
           if-no-files-found: error
-          compression-level: 0
+          compression-level: 1
           retention-days: 2
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
