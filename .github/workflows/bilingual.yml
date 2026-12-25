@@ -70,7 +70,8 @@ jobs:
   macos:
     needs: plan
     if: needs.plan.outputs.build == 'yes'
-    runs-on: macos-latest
+    # 首次与原项目使用相同的 Apple Silicon 镜像，手动重跑时换另一种镜像。
+    runs-on: ${{ github.run_attempt == '1' && 'macos-15' || 'macos-latest' }}
     timeout-minutes: 35
     env:
       CORE: ${{ needs.plan.outputs.core }}

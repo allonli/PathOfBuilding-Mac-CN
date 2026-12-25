@@ -29,4 +29,6 @@
 
 已有的 [Update canary](../.github/workflows/update-canary.yml) 每小时检查上游。相关发布文件的推送只触发检查。手动运行 [PoB2 Bilingual](../.github/workflows/bilingual.yml) 时可选择 `check` 验证当前提交、`auto` 跟进官方稳定版、`publish` 发布当前版本。部署在仓库的 `master` 分支上。构建任务只具备读取权限，发布任务只接收经验证的成品。
 
+GitHub 首次构建使用与原项目一致的 Apple Silicon 环境 `macos-15`。如果任务因等待构建机超时，可在原运行记录中选择「Re-run failed jobs」，重跑时改用 `macos-latest`。两次都需通过原生构建和校验，排队失败时不发布。
+
 如果上游改变了 Windows 原生运行库、汉化入口或官方文件结构，构建会中止，需复核后再发布。若已创建标签而上传中断，核对标签和草稿后用 `publish` 重试。上传操作不得覆盖已公开的正式版本。
