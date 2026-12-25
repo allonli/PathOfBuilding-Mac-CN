@@ -13,7 +13,7 @@
 ## 同一次构建
 
 1. 在 Mac 按[工作流](../.github/workflows/bilingual.yml)校验并解压 `cn-v0.3.3` 基础包。它提供 Mac 运行库、基础词典与离线模型。保留这个历史附件，使用固定 SHA-256 校验。用 `shared/release.py stage` 从固定提交整理官方核心，或使用相同版本的本地核心。
-2. 运行 `python3 -B macos/build-cn.py --seed "build-cn/base/PoB2 Bilingual.app" --core build-cn/core`。构建会重新编译两端共用的翻译服务的 Mac 版本，生成 Mac 应用与 `build-cn/PoB2-Resources.zip`。本机生成的单平台 JSON 仅用于 Mac 自测，不能发布。
+2. 运行 `python3 -B macos/build-cn.py --seed "build-cn/base/PoB2 Bilingual.app" --core build-cn/core`。构建会重新编译两端共用的翻译服务的 Mac 版本，生成 Mac 应用与 `build-cn/PoB2-Resources.zip`。首次获取 ONNX Runtime 头文件遇到网络故障时会改用 GitHub 文件接口，两个入口使用同一份固定摘要。校验失败时停止构建。本机生成的单平台 JSON 仅用于 Mac 自测，不能发布。
 3. Windows 检出同一提交，将资源包放到相同位置，按 [Windows 构建步骤](../windows/README.md)编译和验收。资源包含源码指纹和逐文件摘要，修改共享源码后必须重新生成。工作流一并传递官方原始清单、同一提交下 `build-cn/core` 里的 Lua、JSON、根目录文本和两个测试入口，保留相对路径。Windows 按原始清单验证补丁，仅单独下载缺少的文件。不要传递已改成 Mac 平台的清单，不要打包个人 XML、Profile、授权和本机交接目录。
 4. 将两个 ZIP 放到同一个 `build-cn` 目录，运行 `python3 -B shared/distribution.py build-cn`。该命令会核对两个应用的版本、官方提交、安装器、共用模块、词典、图集、模型和资料目录，再生成正式的 `PoB2-Bilingual.json` 和 `SHA256SUMS`。
 5. 按[验收剧本](ACCEPTANCE.md)完成正常路径及失败恢复。正式发布应包含两份安装包、正式 JSON 和校验文件。在草稿中核对四个文件的 GitHub SHA-256 后一起发布。任一平台失败都保留上次正式版本。

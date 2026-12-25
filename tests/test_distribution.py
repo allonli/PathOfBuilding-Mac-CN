@@ -1,14 +1,17 @@
 """发布前拒绝版本混搭、平台缺包、私有文件和错误资源。只用临时测试包。"""
+import hashlib
 import json
 from pathlib import Path
 import plistlib
+import subprocess
 import sys
 import tempfile
 import unittest
+from unittest import mock
 from zipfile import ZipFile
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from shared import distribution as d, assets
+from shared import distribution as d, assets, model
 
 
 class DistributionTests(unittest.TestCase):
@@ -23,6 +26,41 @@ class DistributionTests(unittest.TestCase):
             path = self.cn / name
             path.parent.mkdir(exist_ok=True)
             path.write_bytes(b"fixture")
+
+    def test_header_fallback_verifies_bytes_and_reuses_cache(self):
+        header = self.root / "header.h"
+        data = b"official header"
+        digest = hashlib.sha256(data).hexdigest()
+
+        def fetch(cmd, check):
+            path = Path(cmd[cmd.index("-o") + 1])
+            if "primary" in cmd:
+                path.write_bytes(b"partial")
+                raise subprocess.CalledProcessError(22, cmd)
+            self.assertIn("fallback", cmd)
+            self.assertIn("Accept: application/vnd.github.raw+json", cmd)
+            path.write_bytes(data)
+
+        with mock.patch.object(model.subprocess, "run", side_effect=fetch) as download:
+            with self.assertRaises(ValueError):
+                model.get(header, "primary", "0" * 64, contents_url="fallback")
+            self.assertFalse(header.exists())
+            model.get(header, "primary", digest, contents_url="fallback")
+            model.get(header, "primary", digest, contents_url="fallback")
+            self.assertEqual(download.call_count, 4)
+            self.assertEqual(header.read_bytes(), data)
+
+    def test_no_fallback_on_integrity_failure(self):
+        header = self.root / "header.h"
+
+        def fetch(cmd, check):
+            Path(cmd[cmd.index("-o") + 1]).write_bytes(b"corrupt")
+
+        with mock.patch.object(model.subprocess, "run", side_effect=fetch) as download:
+            with self.assertRaises(ValueError):
+                model.get(header, "primary", "0" * 64, contents_url="fallback")
+            self.assertFalse(header.exists())
+            download.assert_called_once()
 
     def package(self, mac, extra=None, overrides=None):
         file = self.root / (d.MAC if mac else d.WIN)

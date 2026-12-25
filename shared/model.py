@@ -26,12 +26,19 @@ def check(path, digest):
         raise ValueError(f"翻译依赖校验失败 {path}")
 
 
-def get(path, url, digest):
+def get(path, url, digest, *, contents_url=None):
     if not path.exists():
         with tempfile.TemporaryDirectory(dir=path.parent) as folder:
             temp = Path(folder) / path.name
-            subprocess.run(['curl', '--fail', '--location', '--silent', '--show-error',
-                            '--retry', '3', '--max-time', '240', url, '-o', temp], check=True)
+            cmd = ['curl', '--fail', '--location', '--silent', '--show-error',
+                   '--retry', '3', '--max-time', '240', '-o', temp]
+            try:
+                subprocess.run([*cmd, url], check=True)
+            except subprocess.CalledProcessError as exc:
+                # GitHub 原始文件服务繁忙时从同版本的文件接口获取，仍使用原有摘要。
+                if not contents_url or exc.returncode not in (6, 7, 18, 22, 28, 56):
+                    raise
+                subprocess.run([*cmd, '-H', 'Accept: application/vnd.github.raw+json', contents_url], check=True)
             check(temp, digest)
             temp.rename(path)
     check(path, digest)
@@ -81,8 +88,9 @@ def compile_macos(cache, exe):
     cache.mkdir(parents=True, exist_ok=True)
     for name, sha in FILES.items():
         if name.endswith('.h'):
-            base = 'https://raw.githubusercontent.com/microsoft/onnxruntime/v1.22.1/include/onnxruntime/core/session/'
-            get(cache / name, base + name, sha)
+            header = 'include/onnxruntime/core/session/' + name
+            get(cache / name, 'https://raw.githubusercontent.com/microsoft/onnxruntime/v1.22.1/' + header, sha,
+                contents_url=f'https://api.github.com/repos/microsoft/onnxruntime/contents/{header}?ref=v1.22.1')
     lib = exe / 'cntranslate.dylib'
     run('clang++', '-arch', 'arm64', '-mmacosx-version-min=13.3', '-std=c++17', '-O2',
         '-dynamiclib', '-I', cache, HERE / 'service.cpp', HERE / 'translate.cpp', exe / ORT,
