@@ -171,7 +171,7 @@ jobs:
           test "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true
           gh release upload "$tag" "$file" "$index" --clobber
           assets=$(gh api "repos/$GITHUB_REPOSITORY/releases" | jq -ce --arg tag "$tag" \
-            '.[] | select(.tag_name == $tag and .draft) | .assets | map(select(.state = "uploaded")) | map({key: .name, value: .digest}) | from_entries')
+            '.[] | select(.tag_name == $tag and .draft) | .assets | map(select(.state == "uploaded")) | map({key: .name, value: .digest}) | from_entries')
           test "$(jq -r '.["PoB2-Bilingual.zip"]' <<< "$assets")" = "sha256:$digest"
           test "$(jq -r '.["PoB2-Bilingual.json"]' <<< "$assets")" = "sha256:$index_digest"
           gh release edit "$tag" --draft=false --latest
