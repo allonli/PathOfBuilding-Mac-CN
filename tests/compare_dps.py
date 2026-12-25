@@ -48,7 +48,7 @@ def run(src, app, temp, mode, case=None):
             target = work / path.relative_to(src)
             target.parent.mkdir(exist_ok=True, parents=True)
             shutil.copyfile(path, target)
-    for name in ("Launch.lua", "GameVersions.lua", "manifest.xml"):
+    for name in ("Launch.lua", "GameVersions.lua", "manifest.xml", "UpdateCheck.lua", "UpdateApply.lua"):
         shutil.copyfile(src / name, work / name)
     if mode != "original":
         shutil.copyfile(src / "mac_entry.lua", work / "mac_entry.lua")
@@ -94,9 +94,10 @@ local mode = os.getenv("MODE")
 dofile(mode == "original" and "Launch.lua" or "mac_entry.lua")
 local backgroundChecks = 0
 if CN then
-    CN.checkUpdate = function(background)
-        assert(background)
+    LaunchSubScript = function(script, _, callbacks)
+        assert(script:find("Checking for update", 1, true) and callbacks:find("UpdateProgress", 1, true))
         backgroundChecks = backgroundChecks + 1
+        return backgroundChecks
     end
 else
     launch.CheckForUpdate = function() end
@@ -110,6 +111,10 @@ elseif mode ~= "original" then
     assert(CN.setMode(mode))
 end
 runCallback("OnInit")
+if CN then
+    assert(launch.updateCheckRunning and launch.updateCheckBackground)
+    launch:OnSubFinished(1, "none")
+end
 runCallback("OnFrame")
 if mode == "both" then
     assert(backgroundChecks == 1, "启动时应检查一次")
@@ -122,6 +127,14 @@ if mode == "both" then
     runCallback("OnFrame")
     runCallback("OnFrame")
     assert(backgroundChecks == 2, "满一小时应只检查一次")
+    launch:OnSubFinished(2, "none")
+    main.cnAutoUpdate = false
+    launch:CheckForUpdate(true)
+    assert(backgroundChecks == 2, "自动检查开关未生效")
+    launch:CheckForUpdate()
+    assert(backgroundChecks == 3 and not launch.updateCheckBackground)
+    launch:OnSubFinished(3, "none")
+    main.cnAutoUpdate, launch.updateAvailable = true, nil
     GetTime = clock
     launch.lastUpdateCheck = GetTime()
 end

@@ -10,7 +10,7 @@ _LABELS = {
     "Hex colour for positive values:": "正值颜色（十六进制）",
     "Hex colour for negative values:": "负值颜色（十六进制）",
     "Hex colour for highlight nodes:": "节点高亮颜色（十六进制）",
-    "Auto-check for updates:": "自动检查双语版更新",
+    "Auto-check for updates:": "自动检查核心更新",
     "Show search circles at viewport edge": "在视野边缘标记搜索结果",
     "Styled Tooltips with Flavour Text:": "显示带背景故事的样式提示",
     "Show Animations:": "显示动画",
@@ -101,7 +101,7 @@ def patch_options(source: str) -> str:
                       'self.mcpEnabled = node.attrib.mcpEnabled == "true"\n\t\t\t\tif node.attrib.showAnimations then')
     header = _replace(header, "showTitlebarName = tostring(self.showTitlebarName),",
                       "mcpEnabled = tostring(self.mcpEnabled == true),\n\t\tshowTitlebarName = tostring(self.showTitlebarName),")
-    # 用双语稳定版检查替代上游每周测试版，沿用原有设置的保存和取消流程。
+    # 保留旧版的自动检查偏好，核心仍跟随官方稳定分支。
     header = _replace(header, '''if node.attrib.betaTest then
 					self.betaTest = node.attrib.betaTest == "true"
 				end''', 'self.cnAutoUpdate = node.attrib.cnAutoUpdate ~= "false"')

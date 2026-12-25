@@ -20,7 +20,7 @@ def one(source, old, new):
     return source.replace(old, new)
 
 
-def patch(src, release):
+def patch(src):
     def edit(file, changes):
         path = src / (file + ".lua")
         text = path.read_text()
@@ -33,14 +33,26 @@ def patch(src, release):
     text = patch_options(main.read_text())
     text = one(text, 'function main:OnFrame()', 'function main:OnFrame()\n\tCN.poll()')
     text = one(text, 'self:CallMode("OnFrame", self.inputEvents, self.viewPort)',
-               'self:CallMode("OnFrame", self.inputEvents, self.viewPort)\n\tCN.pollMcp(self)\n\tCN.pollUpdate()')
+               'self:CallMode("OnFrame", self.inputEvents, self.viewPort)\n\tCN.pollMcp(self)\n\tif CN.confirmUpgrade then CN.confirmUpgrade() end')
     first = text.index("\tif launch.devMode or (GetScriptPath()")
     last = text.index("\tself.buildSortMode", first)
     text = text[:first] + '\tself.userPath = os.getenv("POB_MAC_USER_DIR") .. "/Profile/"\n\n' + text[last:]
     text = one(text, 'return launch.updateCheckRunning and launch.updateProgress or "Check for Update"',
-               'return CN.updateLabel()')
+               'return CN.updateLabel(launch.updateCheckRunning and launch.updateProgress)')
+    text = one(text, '"^x50E050Update Ready", function()',
+               'function() return "^x50E050" .. CN.updateReady() end, function()')
+    text = one(text, '80, 20 }, "Dismiss", function()',
+               '80, 20 }, function() return CN.ui(CN.bilingual() and "Hide" or "Dismiss", "关闭", 76) end, function()')
+    text = one(text, '"Update Available\\nAn update has been downloaded and is ready\\nto be applied."',
+               'CN.updateNotice("ready")')
+    text = one(text, '"No update available\\nYou are running the latest version."',
+               'CN.updateNotice("current")')
+    text = one(text, 'string.format("Update check failed!\\n%s", launch.updateErrMsg)',
+               'CN.updateNotice("error", launch.updateErrMsg)')
     text = one(text, 'return "^8PoB Community Fork"',
                'return "^8" .. CN.ui("Bilingual", "双语版") .. " " .. CN.version')
+    text = one(text, 'self:OpenPopup(800, 600, "Update Available", controls)',
+               'self:OpenPopup(800, 600, CN.ui("Update Available", "有可用更新"), controls)')
     text = one(text, 'function main:OnKeyDown(key, doubleClick)', '''function main:OnKeyDown(key, doubleClick)
 	if key == "F8" and not self.popups[1] then
 		self:OpenOptionsPopup()
@@ -126,25 +138,16 @@ def patch(src, release):
     text = one(text, 'function launch:OnFrame()', 'function launch:OnFrame()\n\tCN.attachInput()')
     text = one(text, 'function launch:OnChar(key)', 'function launch:OnChar(key)\n\tkey = CN.inputChar(key)')
     text = one(text, 'function launch:OnExit()', 'function launch:OnExit()\n\tCN.enableMcp(false)\n\tCN.detachInput()\n\tCN.shutdown()')
-    # 双语版只安装整包。即使首装标志残留，也不运行会原地覆盖汉化的上游更新器。
-    first = text.index('\tlocal firstRunFile = io.open("first.run"')
-    text = text[:first] + text[text.index('\tlocal xml = require("xml")', first):]
-    text = one(text, 'if not self.devMode and not firstRunFile then', 'if not self.devMode then')
+    # 启动、进度、下载和应用更新均走上游逻辑。保留原有的自动检查偏好。
+    text = one(text, 'function launch:CheckForUpdate(inBackground)', '''function launch:CheckForUpdate(inBackground)
+	if inBackground and (not main or main.cnAutoUpdate == false or os.getenv("POB_SKIP_UPDATE") == "1" or self.updateAvailable) then
+		self.lastUpdateCheck = GetTime()
+		return
+	end''')
     text = one(text, '(GetTime() - self.lastUpdateCheck) > 1000*60*60*12',
                '(GetTime() - self.lastUpdateCheck) >= 1000*60*60')
-    text = text.replace('every 12 hours', 'every hour')
-    first = text.index("function launch:ApplyUpdate(mode)")
-    last = text.index("function launch:ShowPrompt", first)
-    launch.write_text(text[:first] + '''function launch:CheckForUpdate(inBackground)
-	self.lastUpdateCheck = GetTime()
-	CN.checkUpdate(inBackground)
-end
-
-''' + text[last:])
-    (src / "mac_entry.lua").write_text('dofile(os.getenv("SG_BASE_PATH") .. "/cn/language.lua")\n'
-                                       f'CN.version, CN.coreVersion = "{release["version"]}", "{release["core"]}"\n'
-                                       'dofile(CN.root .. "/update.lua")\n'
-                                       'dofile("Launch.lua")\n')
+    text = one(text, 'self:ShowErrMsg("In update thread: %s", errMsg)', 'self.updateErrMsg = errMsg')
+    launch.write_text(text.replace('every 12 hours', 'every hour'))
 
     edit("Modules/Build", [
         ('self.controls.characterLevel, "RIGHT" }, { 8, 0, 90, 20 }',

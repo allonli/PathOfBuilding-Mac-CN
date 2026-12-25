@@ -1,50 +1,64 @@
--- 独立进程负责联网和换包，绝不从 Lua 里拼接 shell 命令或传递构筑数据。
-local ffi = require("ffi")
-ffi.cdef[[
-char ***_NSGetEnviron(void);
-int posix_spawn(int *, const char *, const void *, const void *, const char *const *, char *const *);
-int waitpid(int, int *, int);
-]]
-local helper = CN.root:gsub("/Resources/cn$", "/MacOS/pob2-update")
-local pid, nextPoll, manual
-local nonce = os.getenv("POB_UPDATE_BOOT")
-local function problem()
-	main:OpenMessagePopup("PoB2 Bilingual", CN.ui("Could not start the updater. Reinstall the bilingual app.",
-		"更新程序启动失败，请重新安装双语版。"))
+-- 只翻译原版的进度和通知，状态、文件数和安装时机都由 PoB 提供。
+function CN.updateLabel(progress)
+	if not progress then
+		if CN.bilingual() then return CN.script("Update  检查更新") end
+		return CN.ui("Check for Update", "检查更新")
+	end
+	if CN.mode == "en" then return progress end
+	local count = progress:match("^Downloading (%d+/%d+)$")
+	if count then return CN.script((CN.bilingual() and "DL 下载 " or "下载中 ") .. count) end
+	if progress == "Checking..." then return CN.ui("Checking", "检查中", 134) end
+	return progress
 end
 
-function CN.updateLabel()
-	if pid then return CN.ui("Updating…", "检查更新中", 134) end
-	if CN.bilingual() then return CN.script("Update  检查更新") end
-	return CN.ui("Check for Update", "检查更新")
+function CN.updateReady()
+	if CN.bilingual() then return CN.script("Ready  更新就绪") end
+	return CN.ui("Update Ready", "更新就绪")
 end
 
-function CN.checkUpdate(background)
-	if pid or (background and (main.cnAutoUpdate == false or os.getenv("POB_SKIP_UPDATE") == "1" or nonce)) then return end
+function CN.updateNotice(state, reason)
+	if state == "ready" then
+		if CN.mode == "en" then return "Update Available\nAn update has been downloaded and is ready\nto be applied." end
+		return CN.ui("Update Available", "有可用更新") .. "\n" ..
+			CN.script("更新已下载，点击「更新就绪」即可安装。") ..
+			(CN.bilingual() and "\nDownloaded and ready to install." or "")
+	elseif state == "current" then
+		if CN.mode == "en" then return "No update available\nYou are running the latest version." end
+		return CN.ui("No update available", "暂无更新") .. "\n" .. CN.ui("Up to date.", "当前已是最新版本。")
+	end
+	if CN.mode == "en" then return "Update check failed!\n" .. reason end
+	local message = "请检查网络和代理设置，然后重试。"
+	if reason:find("Invalid local manifest", 1, true) then
+		message = "本地清单无效，请重新安装双语版。"
+	elseif reason:find("Invalid remote manifest", 1, true) then
+		message = "官方清单暂时不可用，请稍后重试。"
+	elseif reason:find("couldn't be downloaded", 1, true) then
+		message = "部分文件下载失败，点击检查更新重试。"
+	end
+	return CN.ui("Check failed", "更新检查失败") .. "\n" .. CN.script(message) ..
+		(CN.bilingual() and "\nCheck your connection and retry." or "")
+end
+
+-- 仅由 1.0 / 1.0.1 整包升级启动时，向等待中的旧进程确认新版本已画出首帧。
+if os.getenv("POB_UPDATE_BOOT") then
+	local ffi = require("ffi")
+	ffi.cdef[[
+	char ***_NSGetEnviron(void);
+	int posix_spawn(int *, const char *, const void *, const void *, const char *const *, char *const *);
+	int waitpid(int, int *, int);
+	]]
 	local child = ffi.new("int[1]")
-	local argv = ffi.new("const char *[4]", {helper, background and "--background" or "--manual", CN.mode, nil})
-	if ffi.C.posix_spawn(child, helper, nil, nil, argv, ffi.C._NSGetEnviron()[0]) ~= 0 then
-		if not background then problem() end
-		return
-	end
-	pid, nextPoll, manual = child[0], 0, not background
-	launch.updateCheckRunning = true
-end
-
-function CN.pollUpdate()
-	-- 首帧已画出才确认升级成功。只接受更新器生成的临时标记名。
-	if nonce and not launch.promptMsg then
-		if #nonce == 36 and not nonce:find("[^%x%-]") then
-			local f = io.open(os.getenv("POB_MAC_USER_DIR") .. "/Updates/" .. nonce, "w")
-			if f then f:write(CN.version) f:close() end
+	function CN.confirmUpgrade()
+		if launch.promptMsg then return end
+		if child[0] == 0 then
+			local helper = CN.root:gsub("/Resources/cn$", "/MacOS/pob2-update")
+			-- LuaJIT 的单元素初始化会填满数组，末尾必须保留空指针。
+			local argv = ffi.new("const char *[2]")
+			argv[0] = helper
+			if ffi.C.posix_spawn(child, helper, nil, nil, argv, ffi.C._NSGetEnviron()[0]) == 0 then return end
+		elseif ffi.C.waitpid(child[0], nil, 1) == 0 then
+			return
 		end
-		nonce = nil
+		CN.confirmUpgrade = nil
 	end
-	if not pid or GetTime() < nextPoll then return end
-	nextPoll = GetTime() + 300
-	local status = ffi.new("int[1]")
-	local result = ffi.C.waitpid(pid, status, 1) -- WNOHANG
-	if result == 0 or (result < 0 and ffi.errno() == 4) then return end
-	pid, launch.updateCheckRunning = nil, false
-	if result > 0 and status[0] ~= 0 and manual then problem() end
 end

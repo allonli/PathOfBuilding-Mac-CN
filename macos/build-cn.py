@@ -12,7 +12,7 @@ import subprocess
 import xml.etree.ElementTree as ET
 
 from cn.dictionary import generate
-from cn.patch import patch
+from cn.overlay import build_overlay
 from cn.model import prepare_model
 
 MAC = Path(__file__).resolve().parent
@@ -55,7 +55,6 @@ def stage_core(source, src):
             raise ValueError(f"核心文件与清单不一致 {path}")
         (src / path).parent.mkdir(exist_ok=True, parents=True)
         (src / path).write_bytes(contents)
-    patch(src, RELEASE)
 
 
 def assemble(data, base, core, stage, seed):
@@ -74,6 +73,7 @@ def assemble(data, base, core, stage, seed):
     stage_core(core, src)
     cn = res / "cn"
     cn.mkdir()
+    build_overlay(src, cn, RELEASE["version"])
     for path in (MAC / "cn").glob("*.lua"):
         shutil.copyfile(path, cn / path.name)
     shutil.copyfile(MAC / "cn/tree.tsv", cn / "tree.tsv")
