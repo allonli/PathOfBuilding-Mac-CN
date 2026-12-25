@@ -4,8 +4,8 @@ import sys
 import unittest
 import xml.etree.ElementTree as ET
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "macos"))
-from cn.release import plan
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from shared.release import plan
 
 
 def manifest(number, branch="master"):
@@ -23,6 +23,12 @@ class ReleaseTests(unittest.TestCase):
         self.assertEqual(plan(self.old, doc, "b" * 40, "cn-v1.0"), self.hotfix)
         self.assertEqual(plan(self.hotfix, manifest("0.28.2"), "c" * 40, "cn-v1.0.1"),
                          dict(version="1.0.2", core="0.28.2", build=14, upstream="c" * 40))
+
+    def test_core_only_preserves_localization(self):
+        current = dict(self.hotfix, localization=12)
+        planned = plan(current, manifest("0.28.2"), "c" * 40, "cn-v1.0.1")
+        self.assertEqual(planned["localization"], 12)
+        self.assertEqual((planned["version"], planned["build"]), ("1.0.2", 14))
 
     def test_no_repeat_or_downgrade(self):
         for core in ("0.28.1", "0.28.0", "0.27.5"):

@@ -1,39 +1,32 @@
-# Windows 与 macOS 共用汉化代码
+# 双平台维护
 
-建议在同一个仓库维护词表、汉化、搜索和计算回归测试。每次锁定一份官方核心，并行生成 Windows x64 和 macOS arm64 两个安装包。两端验证通过后，在同一个 GitHub Release 发布。当前 Mac 与 Windows 仍独立更新。
+两端以 [shared/version.json](../shared/version.json) 中的 `core` 和 `upstream` 确定同一版官方 PoB。源码从 [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) 的固定提交取得。计算和存档保留英文标识。旧 Windows 工程只迁入桌面集成与测试，不在本仓库复制另一份官方代码树或个人资料。
 
-## 0.28.1 实测
+| 范围 | 共用实现 | Mac | Windows |
+| --- | --- | --- | --- |
+| 汉化与搜索 | `shared/` 下的 Lua、词典、简繁转换、拼音、中文图集与离线翻译 | 加载时匹配片段，官方文件保留原样 | 打包时把同一批改动应用到干净的便携包 |
+| 输入与快捷键 | 中文编辑和搜索规则 | 处理 macOS 组合输入与 Command、Option | GLFW 字符回调、Ctrl、Alt |
+| 只读 MCP | 构筑、物价和试穿方法及 JSON 协议 | 本机 Unix 套接字 | 同用户命名管道 |
+| 更新 | `shared/packages.lua` 选择平台，校验正式版本和摘要格式 | 保留原生核心增量更新，另用 Swift 安装双语版 | PowerShell 校验预编译包、复制个人资料并同盘切换 |
+| 发布 | `shared/distribution.py` 验证版本、文件与两端一致性 | `PoB2-Bilingual.zip` | `PoB2-Bilingual-Windows-x64.zip` |
 
-对照 [Windows 工程 66e94da](https://github.com/allonli/PathOfBuilding-PoE2-CN/tree/66e94da83c6290265452ac2473d5e9515121d751/windows-cn) 和本仓库的 1.0.1，两端都使用[官方提交 60e8e7c](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/commit/60e8e7c4b761f12421c6b883e17cf6fa7a94ab65)。在 Mac 临时目录校验 Windows 离线交接包，调用 Windows 构建代码重放公共补丁，再运行按键、显示和词条补充三个适配步骤。在 Mac 上用官方 Windows 0.28.0 便携包重放了 11 项更新，Windows 工程的 7 项核心更新测试通过。本次未在 Windows 编译或启动程序。
+## 同一次构建
 
-| 核对项 | 结果 |
-| --- | --- |
-| 官方核心 | 1,970 个共用文件的清单摘要相同，其中 684 个逐字节相同、1,286 个仅换行符不同。Windows 另有 146 个运行库文件 |
-| 基础词表 | 17,186 条词条、1,615 行繁简转换及两份各 4,335 行的天赋表逐字节一致 |
-| 平台适配前的补丁 | 51 个输出中 49 个一致。差异在启动入口 `mac_entry.lua` 和 `Launch.lua` 的检查间隔。上游修改过的 `Classes/ImportTab.lua` 已成功重放 |
-| 平台适配前的资源 | 21 份 Lua 源文件与生成的 `atlas.lua` 全部一致 |
-| 三项适配后 | 改动了 `input.lua`、`display.lua`、`tree.lua`、`breakdown.lua` 和 `modtable.lua`。完整 Windows 打包还会修改库加载、更新入口和 MCP |
+1. 在 Mac 按[工作流](../.github/workflows/bilingual.yml)校验并解压 `cn-v0.3.3` 基础包。它提供 Mac 运行库、基础词典与离线模型。保留这个历史附件，使用固定 SHA-256 校验。用 `shared/release.py stage` 从固定提交整理官方核心，或使用相同版本的本地核心。
+2. 运行 `python3 -B macos/build-cn.py --seed "build-cn/base/PoB2 Bilingual.app" --core build-cn/core`。构建会重新编译两端共用的翻译服务的 Mac 版本，生成 Mac 应用与 `build-cn/PoB2-Resources.zip`。本机生成的单平台 JSON 仅用于 Mac 自测，不能发布。
+3. Windows 检出同一提交，将资源包放到相同位置，按 [Windows 构建步骤](../windows/README.md)编译和验收。资源包含源码指纹和逐文件摘要，修改共享源码后必须重新生成。公开测试只需额外传递同一官方提交的两个测试入口。请勿打包个人 XML、Profile、授权和本机交接目录。
+4. 将两个 ZIP 放到同一个 `build-cn` 目录，运行 `python3 -B shared/distribution.py build-cn`。该命令会核对两个应用的版本、官方提交、安装器、共用模块、词典、图集、模型和资料目录，再生成正式的 `PoB2-Bilingual.json` 和 `SHA256SUMS`。
+5. 按[验收剧本](ACCEPTANCE.md)完成正常路径及失败恢复。正式发布应包含两份安装包、正式 JSON 和校验文件。在草稿中核对四个文件的 GitHub SHA-256 后一起发布。任一平台失败都保留上次正式版本。
 
-## 1.0.2 如何共用汉化
+## 版本与升级
 
-Mac 的官方源码保留在磁盘上，汉化片段单独打包。每次加载模块时，按上下文匹配并在内存应用。用相同版本的 Windows 官方文件做了对照，统一换行符后，50 个文件的 496 处改动都能匹配，生成的代码与 Mac 汉化构建副本完全一致。此项只验证匹配与替换，包含 Mac 路径和快捷键的代码仍须按平台适配。
+- `version` 是三段式双语版号，`build` 每次递增。词表、界面、应用和安装逻辑变化时，将 `localization` 设为新 `build`。只跟进官方核心时保持 `localization` 不变，Mac 就能沿用官方差异下载。
+- `cn-v<version>` 指向经过验证的源码。两端选择内置仓库的正式清单，以明确的文件名定位本平台安装包。Mac 1.0.1 会核对清单中的历史仓库地址，保留它的兼容字段。统一版自行拼装下载地址。
+- Mac 1.0.2 没有整包检查功能，1.0 严格校验旧 API 地址。需要时下载一次 Mac ZIP。Windows 旧开发者绑定只会跟进官方核心。旧版的迁移脚本仍可安装新版并保留 Profile，详见[迁移与回退](../windows/docs/UPDATE.md)。
+- 整包检查只接受正式发布。失败时可重试，应用退出前不接管存档。安装后必须收到新版本启动确认。程序提前退出时尝试回退，不强制结束仍在运行的应用。
 
-在 Mac 上用 Windows 交接包的 14 个场景与同版英文核心对照，五种语言共核对 49,180 项数值和 70 对存档，结果一致。这些数据不能替代 Windows 原生窗口和输入法测试。
+## 发布流程
 
-## 分工
+已有的 [Update canary](../.github/workflows/update-canary.yml) 每小时检查上游。相关发布文件的推送只触发检查。手动运行 [PoB2 Bilingual](../.github/workflows/bilingual.yml) 时可选择 `check` 验证当前提交、`auto` 跟进官方稳定版、`publish` 发布当前版本。部署在仓库的 `master` 分支上。构建任务只具备读取权限，发布任务只接收经验证的成品。
 
-| 共用部分 | 按平台保留 |
-| --- | --- |
-| 官方版本和固定提交、公共 Lua 补丁、简繁词表、拼音索引、数值与 XML 对照 | Windows 英文便携包和 macOS 运行库分别校验，各自过滤平台文件 |
-| 搜索、交易、计算明细、离线翻译算法及模型、MCP 业务方法与 JSON 格式 | Mac 使用 AppKit、Command / Option、动态库和本地套接字。Windows 使用 Win32、Ctrl / Alt、DLL 和命名管道 |
-| 稳定版筛选、版本规则、发布说明、下载校验原则 | Mac 直接运行 PoB 官方增量更新，保留独立用户目录。Windows 目前由本机编译更新，保留 Profile 和上一个版本 |
-
-## 最短迁移路径
-
-1. 保留现有 Mac 发布仓库和 `cn-v` 标签，减少已安装客户端的迁移成本。引入 Windows 工程的 `windows-cn/` 适配代码和测试，保留上游开发版源码在原仓库。把通用汉化文件移到共享目录，让两端引用。
-2. 去掉 Windows 对私人交接包及固定 Mac 1.0 补丁摘要的依赖。用可公开、固定摘要的资源复建词典、模型和字形。核对许可和署名，仅将合成或脱敏用例用于公开回归。把 Windows 补充的技能词条等通用修正移回共享层。分别处理快捷键、路径和翻译失败时的显示差异。
-3. 统一版本清单，记录双语版号、构建号、核心版号和官方提交。去掉 Windows 界面写死的 `1.0`。一个检查任务生成计划，两台原生构建机并行打包。分别与同版英文核心对照五种显示模式下的数值和存档，再测中文输入、搜索、MCP、更新和回退。Windows 交互测试需要可用的桌面会话。
-4. 两端构建通过后向同一份发布草稿上传 `PoB2-Bilingual.zip` 和独立命名的 Windows x64 包，核对摘要后一起发布。保留现有 Mac 包名、地址及供旧版迁移的 `PoB2-Bilingual.json`。Windows 可先把启动、用户目录和运行库适配移出官方文件，再像 Mac 一样直接跟随官方核心清单。
-5. 分开验证核心热修复和纯汉化修订。核心更新验证无版本标签、损坏文件、取消重试和保留设置。汉化修订验证两端安装包及升级迁移，单端未通过时保留此前发布。两端可以同时提供新版安装包，看到核心更新的时间取决于各自的启动时间、网络和检查间隔。
-
-相关代码见 [Mac 发布计划](../macos/cn/release.py)、[Mac 更新入口](../macos/mac_entry.lua)、[汉化加载](../macos/cn/overlay.lua)、[Windows 构建](https://github.com/allonli/PathOfBuilding-PoE2-CN/blob/66e94da83c6290265452ac2473d5e9515121d751/windows-cn/build.py) 和 [Windows 更新器](https://github.com/allonli/PathOfBuilding-PoE2-CN/blob/66e94da83c6290265452ac2473d5e9515121d751/windows-cn/auto_update.py)。
+如果上游改变了 Windows 原生运行库、汉化入口或官方文件结构，构建会中止，需复核后再发布。若已创建标签而上传中断，核对标签和草稿后用 `publish` 重试。上传操作不得覆盖已公开的正式版本。

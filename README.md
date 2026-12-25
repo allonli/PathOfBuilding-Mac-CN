@@ -1,49 +1,57 @@
-# PoB2 Bilingual for Mac
+# PoB2 Bilingual · Windows 与 macOS
 
-**仅支持《流放之路 2》国际服。** 简体中文采用与国服一致的文本，繁体中文采用国际服用词。选择简中只切换显示和搜索，不支持国服账号或角色导入。
+**仅支持《流放之路 2》国际服。** 简体中文使用国服文本，繁体中文使用国际服译名。选择简中只改变显示和检索，不支持国服账号或角色导入。
 
-**[下载 Mac 独立版](https://github.com/allonli/PathOfBuilding-Mac-CN/releases/latest/download/PoB2-Bilingual.zip)** · [最新版本与校验值](https://github.com/allonli/PathOfBuilding-Mac-CN/releases/latest) · [MCP 只读接口](docs/MCP.md)
+| 系统 | 下载 | 使用 |
+| --- | --- | --- |
+| Windows x64 | [便携版 ZIP](https://github.com/allonli/PoB2-Bilingual/releases/latest/download/PoB2-Bilingual-Windows-x64.zip) | 完整解压至本机可写的新目录，运行 `PoB2 Bilingual.exe`。已有便携版请先[迁移资料](windows/docs/UPDATE.md)。 |
+| Mac Apple Silicon，macOS 13.3 及以上 | [独立版 ZIP](https://github.com/allonli/PoB2-Bilingual/releases/latest/download/PoB2-Bilingual.zip) | 将 `PoB2 Bilingual.app` 拖到「应用程序」。使用本机临时签名，未经 Apple 公证。 |
 
-**从双语版 1.0.2 起，核心直接使用 PoB 原版增量更新。** 1.0.2 内置 [PoB 2 核心 0.28.1](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/commit/60e8e7c4b761f12421c6b883e17cf6fa7a94ab65)。左下角上行是双语版号，下行是实际运行的核心版本。日常核心更新只改变下行。
+[最新版本与校验文件](https://github.com/allonli/PoB2-Bilingual/releases/latest) · [只读 MCP 和交易查询](docs/MCP.md) · [双平台构建](docs/CROSS_PLATFORM.md)
 
-0.28.0 [修正了部分技能的双持命中次数](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/pull/2995)。例如「剔骨」会计入双手分别造成的命中。同一构筑的估算秒伤可能翻倍，升级工具不会改变游戏内伤害。比较换装收益时请在同一核心上重算两套构筑。
-
-解压后将 `PoB2 Bilingual.app` 拖入「应用程序」。不需要 Windows 或预装英文版，可与英文版共存。此社区构建使用本机临时签名，未经 Apple 公证。仅支持 Apple Silicon。
-
-需要 macOS 13.3 或更高版本。首次启动默认显示中英双语。打开左下角 **Options 设置 → 语言**，选择 **中文、英文、中英双语、中文(繁)、中(繁)英双语**，点击 **Save 保存**。取消会保留原设置。也可以按 F8（部分 Mac 需同时按 Fn），用上下键选择，回车保存或按 Esc 取消。
+两端可以与英文版共存。首次打开默认中英双语。点击左下角 **Options 设置 → 语言**，可选择 **中文、英文、中英双语、中文(繁)、中(繁)英双语**。点击 **Save 保存** 后生效，取消则保留原设置。也可以按 F8 打开设置，部分 Mac 需要同时按 Fn。
 
 ## 更新
 
-1. **启动后自动检查**，持续打开时每小时再检查一次。发现官方更新后，左下角显示实际下载进度，例如「下载中 3/11」。可以继续编辑构筑。
-2. 下载完毕，左下角变为绿色的 **更新就绪**。关闭通知后按钮仍在。准备好时保存构筑，点按钮查看更新说明，确认安装后 PoB 重新加载。也可取消，稍后再点。
-3. 随时点 **检查更新** 或按 **⌘U** 手动检查。没有新版时，自动检查保持安静，手动检查会在左下角告知结果。下载或校验失败时检查网络和代理，恢复后重新检查。按 **F8** 可开关「自动检查核心更新」，修改后记得保存。
+左下角上行是双语版号，下行是实际运行的官方核心版本。两个平台使用同一份正式发布清单，分别下载自己的安装包。新装版本对应的核心和提交号见 [version.json](shared/version.json)。
 
-<img src="docs/screenshots/update-ready.png" width="318" alt="0.28.0 下载新核心后，左下角显示绿色的更新就绪按钮">
+1. 默认在启动时和每小时自动检查，后台下载期间可继续编辑构筑。点击左下角「检查更新」或按 Ctrl+U 手动检查，Mac 也支持 ⌘U。按 F8 可关闭自动检查。
+2. **Mac 官方核心更新**仍由原版按文件下载。左下角显示进度，例如「下载中 3/11」。下载完成后显示绿色的「更新就绪」。关闭通知后按钮仍在。确认安装后重新加载核心。词表及汉化片段保留在应用包内。
+3. **双语版整包更新**显示下载百分比，完成校验后点击「更新就绪」，可选择「稍后」。确认后请自行保存构筑并正常退出。安装完成会自动重开。下载失败时可点「重试更新」，不会强制关闭窗口。Windows 使用已编译的整包，无需本机编译工具。
 
-**从旧版切换一次**。1.0 和 1.0.1 可按 ⌘U，按旧版提示下载，校验后选「退出后安装」，保存并正常退出。旧版更新器会保留一份 `Updates/Previous.app`。也可以退出后下载 ZIP，替换「应用程序」中的同名双语版。0.x 请使用 ZIP。构筑和设置保存在独立的用户目录中，英文版不受影响。
+<img src="docs/screenshots/update-ready.png" width="318" alt="Mac 左下角的官方核心更新就绪提示">
 
-**核心与汉化分开更新**。应用直接读取官方稳定版清单，按差异下载文件，无需等双语版重新打包或发布标签。中文资源保存在应用包中，加载 Lua 时才应用匹配的汉化片段，官方文件保留原样。如果上游改写了某段代码，无法匹配的片段会保留原文。词表、Mac 运行库或汉化本身有修订时，请从上方链接下载新版 ZIP。
+### 从旧版迁移一次
+
+| 旧版 | 迁移方式 |
+| --- | --- |
+| Mac 0.x、1.0、1.0.2 | 1.0 的更新器严格校验旧仓库地址，1.0.2 只检查官方核心。请下载一次新版 ZIP，保存退出后替换同名双语应用。应用外的设置和构筑会保留。 |
+| Mac 1.0.1 | 可先按 ⌘U 检查。若旧地址不可用或下载长时间停滞，按上一行手动替换。 |
+| Windows 旧便携版 | 用旧目录的 `Install-Update.ps1` 安装统一版，或在新目录首次启动前复制旧版 `Profile`。旧目录可保留回退，详见 [Windows 更新说明](windows/docs/UPDATE.md)。 |
+
+**请保留英文应用与个人资料目录。** Mac 自动换包的上一版在双语版数据目录的 `Updates/Previous.app`。Windows 自动更新时，在安装目录旁保留 `PoB2-Previous-…` 供回退。
 
 ## 使用范围
 
 - 打开 **装备 → 在交易网站搜索装备**。赛季、通货、搜索说明、权重和评分明细按语言显示。价格保留数量和完整单位，例如「2200 神圣石」。必选和排除词缀支持简繁中文及英文检索。
 - 在 **设置 → MCP 只读接口** 勾选并保存后，可信的本地客户端可读取当前构筑、检索词条、通过 PoB 搜索国际服装备、预览单件替换。默认关闭。[连接方式、JSON 示例和隐私说明](docs/MCP.md)
 
-- 普通文本框和下拉搜索支持 macOS 中文输入法、粘贴、按字退格。笔记和构筑名称保留输入的简繁字形。数字框等受限字段仍遵守原有格式。
+- 普通文本框和下拉搜索支持中文输入、粘贴、按字退格。笔记和构筑名称保留输入的简繁字形。数字框等受限字段仍遵守原有格式。
 - 五种界面语言均可用简体、繁体或英文检索。计算页搜索 `暴击` 高亮匹配行，装备库可按名称或词缀筛选，搜 `狂热之弓` 和 `盲信之弓` 可找到同一底材。空格分隔多个关键词，如 `混沌弓 投射物`。制作装备时可直接在底材和词缀下拉框里输入中文。特殊传奇词缀缺少整句译文时，按已有的中文术语检索。
 - 配置、对比、天赋属性、涂油和召唤物选择也支持中文查询。技能可加中文标签，如 `剔骨：近战`。搜索使用本地索引，选中后仍使用原始游戏数据。
 - 技能、辅助宝石、天赋、装备、职业、属性侧栏和常用界面使用本地简繁中文词表。技能、天赋和物品库的名称支持简体、繁体和拼音检索。可以在技能搜索框试试 `剔骨`、`tigu`、`tg` 或 `Eviscerate`。
 - 繁中模式使用原始词表中的国际服名称，并按类别补入 [繁中天赋树](https://poe2db.tw/tw/passive-skill-tree/)、[技能](https://poe2db.tw/tw/Skill_Gems)与[辅助](https://poe2db.tw/tw/Support_Gems)译文。例如「行者」显示为「僧侶」，「狂热之弓」显示为「盲信之弓」。缺少地区译文的界面和说明使用简中转繁体。
-- 中文模式下，计算明细、天赋悬停、物品属性和装备对比优先使用本地词表及模板。数值来自当前构筑，保留范围、符号和小数。词表结合 [PoE2DB](https://poe2db.tw/cn/passive-skill-tree/)、[WebPoB](https://github.com/zhnpeng/WebPoB) 和人工补充译文。详见[来源和许可](macos/cn/licenses/SOURCES.txt)。
+- 中文模式下，计算明细、天赋悬停、物品属性和装备对比优先使用本地词表及模板。数值来自当前构筑，保留范围、符号和小数。词表结合 [PoE2DB](https://poe2db.tw/cn/passive-skill-tree/)、[WebPoB](https://github.com/zhnpeng/WebPoB) 和人工补充译文。详见[来源和许可](shared/licenses/SOURCES.txt)。
 - 导入角色时，平台下拉框按语言显示「流放之路 2」或「流亡黯道 2」。保留玩家名与自定义赛季名，职业、等级和已知赛季分别显示。若账号资料未公开，处理后可重新点击「开始」。授权过期时会重新显示授权按钮。
 - 技能页左侧、主技能下拉框和计算页的技能组悬停共用同一份提示。来源、主动技能和辅助宝石名称、基础等级、加成、品质及未生效原因分别显示。计算页的技能标签、条件、来源和增益逐项翻译，切换语言后重新计算明细表的列宽。
 - 计算页的晕眩门槛明细会标明来自天赋的基础值。「宝石爱好者」的辅助宝石计数按红、绿、蓝三种颜色显示。点燃、流血和中毒的计算明细会列出异常状态的叠层、平均取值和秒伤范围。
-- 宝石说明优先整句匹配[效果模板](macos/cn/gemstats.tsv)，再按窗口宽度换行。保留「构筑助手暂不支持」标记，表示核心尚未实现该效果。部分装备名和背景引言使用人工译名。
-- 在 **配置 → 自定义词缀 → 加词缀** 中，可混合简繁中文和英文原文搜索。添加后显示译文，点击编辑时显示可供核心解析的英文原文。离开输入框即可回到译文。数值会按中文语序填入[词缀模板](macos/cn/modlines.tsv)。
-- 缺少译文时，内置的 [OPUS-MT 英译中模型](https://huggingface.co/Xenova/opus-mt-en-zh) 在后台翻译，首次可能短暂显示「正在翻译…」。翻译不联网，不需要密钥，不另起常驻服务。缓存只在本次运行内有效，最多保留 2048 条。机器翻译可能误解游戏机制。若模型不可用或译文未通过数字等检查，会出现中文提示，可按 F8 切到双语查看原文。
+- 宝石说明优先整句匹配[效果模板](shared/gemstats.tsv)，再按窗口宽度换行。保留「构筑助手暂不支持」标记，表示核心尚未实现该效果。部分装备名和背景引言使用人工译名。
+- 在 **配置 → 自定义词缀 → 加词缀** 中，可混合简繁中文和英文原文搜索。添加后显示译文，点击编辑时显示可供核心解析的英文原文。离开输入框即可回到译文。数值会按中文语序填入[词缀模板](shared/modlines.tsv)。
+- 缺少译文时，内置的 [OPUS-MT 英译中模型](https://huggingface.co/Xenova/opus-mt-en-zh) 在后台翻译，首次可能短暂显示「正在翻译…」。翻译不联网，不需要密钥，不另起常驻服务。缓存只在本次运行内有效，最多保留 2048 条。机器翻译可能误解游戏机制。若模型不可用或译文未通过数字检查，Mac 会给出提示，Windows 会保留原文。可按 F8 切换双语核对。
 - 中文模式保留用户输入的构筑名、笔记、链接、导入码、快捷键和颜色值。双语模式在空间有限处使用简称或单语。英文模式沿用原文。
 - 计算、构筑 XML 和复制的装备文本沿用英文数据。导入装备请使用英文物品文本。原版的构筑可通过分享码导入，或将 XML **复制**到双语版的 Builds 目录。
-- 与英文版分别安装，使用独立的应用标识 `me.allon.PoB2Bilingual`。默认数据目录为 `~/Library/Application Support/PathOfBuildingMacPoE2CN/`，构筑在 `Profile/Builds/`，设置在 `Profile/Settings.xml`，语言在 `language`。不会自动迁移英文版账号、缓存或存档。
+- Windows 将构筑和设置保存在程序目录下的 `Profile` 中。语言文件为 `Profile/language`。请勿共享含授权和构筑的整个目录。
+- Mac 使用独立的应用标识 `me.allon.PoB2Bilingual`。默认数据目录为 `~/Library/Application Support/PathOfBuildingMacPoE2CN/`，构筑在 `Profile/Builds/`，设置在 `Profile/Settings.xml`，语言在 `language`。不会自动迁移英文版账号、缓存或存档。
 - 基于 Mac 移植版 mac-v0.1.4。安装包内置一份可离线使用的核心。原版更新器在双语版数据目录的 `src/` 中更新核心，词表、汉化片段与本地工具保留在应用包内。
 
 ## 实机界面
@@ -58,9 +66,9 @@
 | **装备和词缀** | **计算页中文检索** |
 | ![稀有模板](docs/screenshots/items.png) | ![暴击高亮](docs/screenshots/search.png) |
 
-## Mac 快捷键
+## 快捷键
 
-保留原来的 Ctrl 操作，同一操作也可以用 ⌘ Command。Alt 对应 ⌥ Option。左右修饰键均可用。系统截获的组合键不会传入程序。
+Windows 使用 Ctrl 和 Alt。以下是 Mac 对应操作，保留 Ctrl，同一操作也可以用 ⌘ Command。Alt 对应 ⌥ Option。左右修饰键均可用。系统截获的组合键不会传入程序。
 
 | 操作 | 快捷键 |
 | --- | --- |
@@ -73,16 +81,20 @@
 
 ## 本地构建
 
-需要 Xcode Command Line Tools 和 Python 3.9 或以上版本。有两种构建方式。
+[Windows 构建说明](windows/README.md)和 [Mac 与 Windows 的共用资源](docs/CROSS_PLATFORM.md)列出完整流程。以下是 Mac 的两个构建入口，需要 Xcode Command Line Tools 和 Python 3.9 或更高版本。
 
-- **公开材料构建**。按 [双语版工作流](.github/workflows/bilingual.yml) 的打包步骤，校验并解压 cn-v0.3.3 的公开 ZIP，用 `macos/cn/release.py stage` 整理 [version.json](macos/cn/version.json) 中 `upstream` 固定的上游提交。源码下载地址为 `https://codeload.github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/tar.gz/<upstream>`。将解出的应用传给 `macos/build-cn.py --seed`，整理后的核心目录传给 `--core`。构建会复用基础词典、模型和 Mac 运行库，再生成仓库内的词表与汉化片段。可在没有英文应用和私有词表的机器上运行。
-- **本地词表构建**。先安装并启动英文版，确认核心与 `macos/cn/version.json` 的 `core` 一致。脚本只在临时副本生成汉化片段，首次构建会下载并校验模型及 ONNX Runtime，缓存到 `build-data/translation/`，之后可离线构建。
+- **公开材料构建**。按 [双语版工作流](.github/workflows/bilingual.yml) 的打包步骤，校验并解压 cn-v0.3.3 的公开 ZIP，用 `shared/release.py stage` 整理 [version.json](shared/version.json) 中 `upstream` 固定的上游提交。源码下载地址为 `https://codeload.github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/tar.gz/<upstream>`。将解出的应用传给 `macos/build-cn.py --seed`，整理后的核心目录传给 `--core`。构建会复用基础词典、模型和 Mac 运行库，再生成仓库内的词表与汉化片段。可在没有英文应用和私有词表的机器上运行。
+- **本地词表构建**。先安装并启动英文版，确认核心与 `shared/version.json` 的 `core` 一致。脚本只在临时副本生成汉化片段，首次构建会下载并校验模型及 ONNX Runtime，缓存到 `build-data/translation/`，之后可离线构建。
 
-将 Poe2Glossary 的 `affix-study/data/` 中的 `glossary.csv`、`glossary-metadata.json`、`skills.json`、`sentences.json` 放到本仓库的 `build-data/`，或构建时用 `--data` 指定目录。私有快照与构建产物均由 Git 忽略。人工补充词条放在 [supplement.tsv](macos/cn/supplement.tsv)。
+将 Poe2Glossary 的 `affix-study/data/` 中的 `glossary.csv`、`glossary-metadata.json`、`skills.json`、`sentences.json` 放到本仓库的 `build-data/`，或构建时用 `--data` 指定目录。私有快照与构建产物均由 Git 忽略。人工补充词条放在 [supplement.tsv](shared/supplement.tsv)。
 
 ```sh
 python3 -B macos/build-cn.py
 python3 -B tests/test_release.py
+python3 -B tests/test_distribution.py
+python3 -B tests/check_packages.py
+python3 -B tests/check_package_window.py
+python3 -B tests/check_installer.py
 python3 -B tests/check_update.py
 python3 -B tests/compare_dps.py
 python3 -B tests/check_window.py
@@ -93,15 +105,7 @@ python3 -B tests/check_mcp.py
 
 ## 整包发布
 
-以下流程用于更新 GitHub 上供新安装和旧版迁移使用的 ZIP。双语版 1.0.2 及以上的核心更新直接走 PoB，独立于这个流程。打包时固定的版本见 [version.json](macos/cn/version.json)。
-
-[Update canary](.github/workflows/update-canary.yml) 计划每小时第 17 分钟运行，也会在 master 更新发布流程或版本文件时运行。它调用[双语版工作流](.github/workflows/bilingual.yml)，先读取官方 master 提交号，再从该提交读取 `manifest.xml` 的稳定版本。版本提高时自动递增双语版补丁号和构建号，按同一提交取源码。即使官方没有创建 Release 或同名标签，也能跟进热修复。相同版本不会重复发布。
-
-Mac 构建机检查架构、文件摘要和补丁定位，运行签名、计算、语言、原生窗口和 MCP 测试。通过后才提交版本、创建标签、向草稿上传 `PoB2-Bilingual.zip` 和 `PoB2-Bilingual.json`，分别核对 GitHub 的 SHA-256 后再同时公开。手工发布也须保留两个原始文件名。构建失败或排队时继续提供旧版。版本提交后上传中断，下次自动检查会优先补发该补丁。标签指向冲突或版本跳号会停止发布，需人工核查。GitHub 排队或限流可能延迟新安装包的发布。
-
-维护者可在 Actions 手动运行 PoB2 Bilingual，`check` 仅验证，`auto` 检查上游，`publish` 发布当前源码声明的版本。若发布中断，请先核对标签指向和草稿，再以 `publish` 重试。工作流只在本仓库 master 发布，依赖公开基础包和 GitHub Actions。请保留 cn-v0.3.3。GitHub 可能在公开仓库连续 60 天没有活动后[暂停定时工作流](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows)，可在 Actions 中重新启用 Update canary。
-
-[Windows 与 macOS 共用代码调研](docs/CROSS_PLATFORM.md) 记录了两端的实测差异和迁移建议。当前工作流只发布 Mac 包。
+共享代码在 [shared](shared/)，平台输入、运行库、更新安装及本机通信分别在 [macos](macos/) 和 [windows](windows/)。一个版本对应一个标签和一个 GitHub Release，包含两份平台包、`PoB2-Bilingual.json` 和 `SHA256SUMS`。两个平台均通过验证，四个文件的摘要都核对无误后才公开。详见[维护与发布](docs/CROSS_PLATFORM.md)和[验收剧本](docs/ACCEPTANCE.md)。
 
 ## 窗口验收
 

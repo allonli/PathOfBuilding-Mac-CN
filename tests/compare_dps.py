@@ -11,7 +11,7 @@ import xml.etree.ElementTree as ET
 
 
 ROOT = Path(__file__).resolve().parents[1]
-CORE = json.loads((ROOT / "macos/cn/version.json").read_text())["core"]
+CORE = json.loads((ROOT / "shared/version.json").read_text())["core"]
 ORIGINAL = Path(os.environ.get("POB_TEST_CORE", Path.home() / "Library/Application Support/PathOfBuildingMacPoE2/src"))
 ARCHIVE = ROOT / "build-cn/PoB2-Bilingual.zip"
 EN_APP = Path(os.environ.get("POB_TEST_CONTENTS", "/Applications/Path of Building - PoE2.app/Contents"))
@@ -76,7 +76,7 @@ def run(src, app, temp, mode, case=None):
                        "HOME": str(work), "POB_MAC_USER_DIR": str(work),
                        "SG_BASE_PATH": str(app / "Resources"),
                        "POB_LIBRARY_PATH": str(app / "MacOS"),
-                       "MODE": mode, "TMPDIR": str(work),
+                       "MODE": mode, "TMPDIR": str(work), "POB_SKIP_PACKAGE": "1",
                    }, check=True, timeout=120 if case is not None else 45)
     return work
 

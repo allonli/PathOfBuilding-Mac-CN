@@ -13,7 +13,7 @@ import zipfile
 
 from compare_dps import ARCHIVE, ORIGINAL, ROOT
 
-release = json.loads((ROOT / "macos/cn/version.json").read_text())
+release = json.loads((ROOT / "shared/version.json").read_text())
 
 
 def verify_package(folder):
@@ -24,7 +24,7 @@ def verify_package(folder):
             digest.update(chunk)
     index, = json.loads(ARCHIVE.with_suffix(".json").read_bytes())
     assert index["tag_name"] == tag and not index["draft"] and not index["prerelease"]
-    asset, = index["assets"]
+    asset, = [a for a in index["assets"] if a["name"] == ARCHIVE.name]
     assert asset["size"] == ARCHIVE.stat().st_size and asset["digest"] == "sha256:" + digest.hexdigest()
     assert asset["name"] == ARCHIVE.name and asset["state"] == "uploaded"
     assert asset["browser_download_url"] == f"https://github.com/allonli/PathOfBuilding-Mac-CN/releases/download/{tag}/{ARCHIVE.name}"
@@ -60,7 +60,7 @@ def verify_package(folder):
 
 
 def run_update(app, home, count, failure=False, nonce=None):
-    env = dict(HOME=str(home), POB_MAC_USER_DIR=str(home), SG_BASE_PATH=str(app / "Resources"),
+    env = dict(POB_SKIP_PACKAGE="1", HOME=str(home), POB_MAC_USER_DIR=str(home), SG_BASE_PATH=str(app / "Resources"),
                POB_LIBRARY_PATH=str(app / "MacOS"), POB_TEST_CORE=str(ORIGINAL), EXPECTED_FILES=str(count))
     if failure:
         env["EXPECT_FAILURE"] = "1"

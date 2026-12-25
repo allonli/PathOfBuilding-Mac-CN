@@ -20,7 +20,7 @@ on:
     paths:
       - ".github/workflows/update-canary.yml"
       - ".github/workflows/bilingual.yml"
-      - "macos/cn/version.json"
+      - "shared/version.json"
       - "macos/ci/**"
   workflow_dispatch:
 
@@ -29,15 +29,15 @@ permissions:
 
 jobs:
   bilingual:
-    if: github.repository == 'allonli/PathOfBuilding-Mac-CN' && github.ref == 'refs/heads/master'
+    if: github.repository == 'allonli/PoB2-Bilingual' && github.ref == 'refs/heads/master'
     permissions:
       contents: write
     uses: ./.github/workflows/bilingual.yml
     with:
-      mode: auto
+      mode: ${{ github.event_name == 'push' && 'check' || 'auto' }}
 
   canary:
-    if: github.repository != 'allonli/PathOfBuilding-Mac-CN'
+    if: github.repository != 'allonli/PoB2-Bilingual'
     name: ${{ matrix.game }} @ ${{ matrix.branch }}
     runs-on: ubuntu-latest
     timeout-minutes: 20

@@ -12,7 +12,7 @@ def run(*args, **kwargs):
     subprocess.run(args, check=True, **kwargs)
 
 
-def verify(report, build=None):
+def verify(report, build=None, *, windows=False):
     scenes = {}
     for row in report.read_text().splitlines():
         name, _, text = row.partition("\t")
@@ -20,6 +20,9 @@ def verify(report, build=None):
         scenes[name] = scenes.get(name, "") + text + "\n"
         if name not in ("English", "Both", "BothTW", "DualItems"):
             visible = re.sub(r"[⌃⌘][A-Z]|0x[0-9A-Fa-f]{6}", "", text)
+            if windows:
+                visible = re.sub(r"\b(?:Ctrl|Shift|Alt)(?:\+[A-Z])?", "", visible)
+                visible = re.sub(r"\.\.\.[\\/]Path of Exile 2[\\/]BuildPlanner[\\/][^\n]*\.build", "", visible)
             if name == "Options":
                 visible = visible.replace("MCP", "")
             assert not re.search(r"[a-zA-Z]|正在翻[译譯]|未通[过過]校[验驗]", visible), row
@@ -35,7 +38,8 @@ def verify(report, build=None):
     assert "暴击" in scenes["InputCalc"].splitlines()
     assert "狂热之弓" in scenes["InputRare"].splitlines()
     assert "深渊耗散 冰霜" in scenes["InputMods"].splitlines()
-    print("原生窗口的输入法提交、退格、⌘F、⌘V、计算高亮、装备及词缀检索、笔记通过。")
+    keys = "GLFW 字符回调、退格、Ctrl+F、Ctrl+V" if windows else "输入法提交、退格、⌘F、⌘V"
+    print(f"原生窗口的{keys}、计算高亮、装备及词缀检索、笔记通过。")
     if build:
         assert "账号资料未公开" in scenes["Private"] and "开始" in scenes["Private"]
         assert "无法解析角色数据" in scenes["InvalidData"]
@@ -94,7 +98,7 @@ def verify(report, build=None):
         "Traditional": ["筆記", "組隊", "實際暴擊率"],
         "TwCalcs": ["技能詳情", "計算模式", "技能擊中傷害", "主手暴擊率"],
         "TwCrit": ["5 (基礎)", "= 5.00% (暴擊率)"],
-        "TwItems": ["盲信之弓", "火焰傷害", "⌘D / ⌃D", "等級 79，163 敏捷"],
+        "TwItems": ["盲信之弓", "火焰傷害", "Ctrl+D" if windows else "⌘D / ⌃D", "等級 79，163 敏捷"],
         "TwTree": ["增加15%感電機率", "隱藏提示"],
         "BothTW": ["Notes 筆記", "Compare 對比"],
         "DualItems": ["Fanatic Bow", "盲信之弓"],

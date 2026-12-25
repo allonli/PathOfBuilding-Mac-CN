@@ -1,6 +1,8 @@
 -- 只翻译原版的进度和通知，状态、文件数和安装时机都由 PoB 提供。
 function CN.updateLabel(progress)
 	if not progress then
+		local package = CN.packageLabel()
+		if package then return package end
 		if CN.bilingual() then return CN.script("Update  检查更新") end
 		return CN.ui("Check for Update", "检查更新")
 	end
@@ -39,26 +41,40 @@ function CN.updateNotice(state, reason)
 		(CN.bilingual() and "\nCheck your connection and retry." or "")
 end
 
--- 仅由 1.0 / 1.0.1 整包升级启动时，向等待中的旧进程确认新版本已画出首帧。
-if os.getenv("POB_UPDATE_BOOT") then
-	local ffi = require("ffi")
-	ffi.cdef[[
-	char ***_NSGetEnviron(void);
-	int posix_spawn(int *, const char *, const void *, const void *, const char *const *, char *const *);
-	int waitpid(int, int *, int);
-	]]
+local ffi = require("ffi")
+ffi.cdef[[
+char ***_NSGetEnviron(void);
+int posix_spawn(int *, const char *, const void *, const void *, const char *const *, char *const *);
+int waitpid(int, int *, int);
+]]
+local helper = CN.root:gsub("/Resources/cn$", "/MacOS/pob2-update")
+function CN.runPackageHelper(action, selected)
 	local child = ffi.new("int[1]")
+	local argv = ffi.new("const char *[6]")
+	argv[0] = helper
+	local size
+	if action then
+		size = tostring(selected.size)
+		argv[1], argv[2], argv[3], argv[4] = action, selected.version, selected.sha, size
+		CN.packagePath = os.getenv("POB_MAC_USER_DIR") .. "/Updates/PoB2-" .. selected.sha .. ".zip"
+	end
+	if ffi.C.posix_spawn(child, helper, nil, nil, argv, ffi.C._NSGetEnviron()[0]) == 0 then return child[0] end
+end
+
+function CN.packageFinished(pid)
+	local status = ffi.new("int[1]")
+	local result = ffi.C.waitpid(pid, status, 1)
+	return result ~= 0, result == pid and status[0] == 0
+end
+
+if os.getenv("POB_UPDATE_BOOT") then
+	local child
 	function CN.confirmUpgrade()
 		if launch.promptMsg then return end
-		if child[0] == 0 then
-			local helper = CN.root:gsub("/Resources/cn$", "/MacOS/pob2-update")
-			-- LuaJIT 的单元素初始化会填满数组，末尾必须保留空指针。
-			local argv = ffi.new("const char *[2]")
-			argv[0] = helper
-			if ffi.C.posix_spawn(child, helper, nil, nil, argv, ffi.C._NSGetEnviron()[0]) == 0 then return end
-		elseif ffi.C.waitpid(child[0], nil, 1) == 0 then
-			return
+		if not child then
+			child = CN.runPackageHelper()
+		elseif CN.packageFinished(child) then
+			CN.confirmUpgrade = nil
 		end
-		CN.confirmUpgrade = nil
 	end
 end

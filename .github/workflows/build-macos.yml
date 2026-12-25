@@ -6,6 +6,10 @@ on:
     tags-ignore: ["cn-v*"]
     paths-ignore:
       - "macos/cn/**"
+      - "shared/**"
+      - "windows/**"
+      - ".gitattributes"
+      - ".gitignore"
       - "macos/build-cn.py"
       - "tests/**"
       - "docs/**"

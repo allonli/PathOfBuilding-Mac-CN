@@ -11,16 +11,22 @@ import shutil
 import subprocess
 import xml.etree.ElementTree as ET
 
-from cn.dictionary import generate
-from cn.overlay import build_overlay
-from cn.model import prepare_model
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from shared.distribution import write_feed
+from shared.assets import copy_sources, export_assets
+from shared.dictionary import generate
+from shared.overlay import build_overlay
+from shared.model import ORT, compile_macos, prepare_model
 
 MAC = Path(__file__).resolve().parent
 ROOT = MAC.parent
 BUILD = ROOT / "build-cn"
 APP = "PoB2 Bilingual"
 SUPPORT = "PathOfBuildingMacPoE2CN"
-RELEASE = json.loads((MAC / "cn/version.json").read_text())
+SHARED = ROOT / "shared"
+RELEASE = json.loads((SHARED / "version.json").read_text())
 VERSION = RELEASE["core"]
 if (not re.fullmatch(r"[0-9]+\.[0-9]+(?:\.[0-9]+)?", RELEASE["version"])
         or not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", VERSION)
@@ -76,15 +82,13 @@ def assemble(data, base, core, stage, seed):
     build_overlay(src, cn, RELEASE["version"])
     for path in (MAC / "cn").glob("*.lua"):
         shutil.copyfile(path, cn / path.name)
-    shutil.copyfile(MAC / "cn/tree.tsv", cn / "tree.tsv")
-    shutil.copyfile(MAC / "cn/tree_tw.tsv", cn / "tree_tw.tsv")
-    shutil.copytree(MAC / "cn/licenses", cn / "licenses")
+    copy_sources(cn)
     if seed:
         model = base / "Resources/cn/model"
         shutil.copytree(model, cn / "model", copy_function=shutil.copyfile)
         vocab = (model / "vocab.tsv").read_text()
-        for name in ("cntranslate.dylib", "libonnxruntime.1.22.1.dylib"):
-            shutil.copy(base / "MacOS" / name, exe)
+        shutil.copy(base / "MacOS" / ORT, exe)
+        compile_macos(ROOT / "build-data/translation", exe)
     else:
         vocab = prepare_model(ROOT / "build-data/translation", cn / "model", exe)
     mcp = ["clang++", "-std=c++17", "-O2", "-arch", "arm64", "-mmacosx-version-min=13.3", MAC / "cn/mcp.mm"]
@@ -99,10 +103,12 @@ def assemble(data, base, core, stage, seed):
     # 除词表外也要覆盖设置页和各面板里写死的中文。
     chars = stage / "characters.txt"
     chars.write_text(text + "".join(c for c in vocab if "\u3400" <= c <= "\u9fff")
-                     + "".join(f.read_text() for f in (MAC / "cn").glob("*") if f.suffix in (".lua", ".py", ".tsv")))
+                     + "".join(f.read_text() for directory in (SHARED, MAC / "cn", ROOT / "windows/win")
+                               for f in directory.glob("*") if f.suffix in (".lua", ".py", ".tsv")))
     atlas = stage / "atlas"
-    run("swiftc", MAC / "cn/atlas.swift", "-o", atlas)
+    run("swiftc", SHARED / "atlas.swift", "-o", atlas)
     run(atlas, cn, chars)
+    export_assets(cn, BUILD / "PoB2-Resources.zip")
     stamp = hashlib.sha256()
     stamp.update((src / "manifest.xml").read_bytes())
     for path in sorted([*src.glob("*.lua"), *src.glob("Classes/*.lua"), *src.glob("Modules/*.lua")]):
@@ -117,20 +123,6 @@ def assemble(data, base, core, stage, seed):
                 LSMinimumSystemVersion="13.3", CFBundleVersion=str(RELEASE["build"]),
                 CFBundleShortVersionString=RELEASE["version"], PoBCoreVersion=VERSION)
     (contents / "Info.plist").write_bytes(plistlib.dumps(info))
-
-
-def write_feed(archive):
-    # 与 GitHub Releases 保持相同的字段，只列出当前正式包，不依赖匿名 API 额度。
-    tag = "cn-v" + RELEASE["version"]
-    digest = hashlib.sha256()
-    with archive.open("rb") as stream:
-        for block in iter(lambda: stream.read(1 << 20), b""):
-            digest.update(block)
-    url = f"https://github.com/allonli/PathOfBuilding-Mac-CN/releases/download/{tag}/{archive.name}"
-    asset = dict(name=archive.name, size=archive.stat().st_size, state="uploaded",
-                 browser_download_url=url, digest="sha256:" + digest.hexdigest())
-    feed = [dict(tag_name=tag, draft=False, prerelease=False, assets=[asset])]
-    archive.with_suffix(".json").write_text(json.dumps(feed) + "\n")
 
 
 def build(data, base, core, seed=None):
@@ -148,7 +140,7 @@ def build(data, base, core, seed=None):
         packed = Path(tmp) / archive.name
         run("ditto", "-c", "-k", "--keepParent", "--norsrc", app, packed)
         shutil.move(packed, archive)
-        write_feed(archive)
+        write_feed(BUILD, mac_only=True)
         print(archive)
 
 
