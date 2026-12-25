@@ -1,4 +1,5 @@
-# Daily end-to-end check that the PoB trees our users' apps will update to
+# 双语版每小时跟进官方 master 的正式清单，其他仓库保留原版兼容性测试。
+# End-to-end check that the PoB trees our users' apps will update to
 # still run on the runtime this wrapper ships. The in-app updater follows the
 # upstream `beta` branch (weekly snapshot of `dev`, promoted Fridays) for
 # users with beta opt-in, and `master` releases otherwise; testing dev+beta
@@ -14,10 +15,12 @@ name: Update canary
 
 on:
   schedule:
-    - cron: "0 6 * * *"
+    - cron: "17 * * * *"
   push:
     paths:
       - ".github/workflows/update-canary.yml"
+      - ".github/workflows/bilingual.yml"
+      - "macos/cn/version.json"
       - "macos/ci/**"
   workflow_dispatch:
 
@@ -26,7 +29,7 @@ permissions:
 
 jobs:
   bilingual:
-    if: github.repository == 'allonli/PathOfBuilding-Mac-CN' && github.event_name == 'schedule'
+    if: github.repository == 'allonli/PathOfBuilding-Mac-CN' && github.ref == 'refs/heads/master'
     permissions:
       contents: write
     uses: ./.github/workflows/bilingual.yml
@@ -34,7 +37,7 @@ jobs:
       mode: auto
 
   canary:
-    if: github.repository != 'allonli/PathOfBuilding-Mac-CN' || github.event_name != 'schedule'
+    if: github.repository != 'allonli/PathOfBuilding-Mac-CN'
     name: ${{ matrix.game }} @ ${{ matrix.branch }}
     runs-on: ubuntu-latest
     timeout-minutes: 20

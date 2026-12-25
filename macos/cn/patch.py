@@ -130,6 +130,9 @@ def patch(src, release):
     first = text.index('\tlocal firstRunFile = io.open("first.run"')
     text = text[:first] + text[text.index('\tlocal xml = require("xml")', first):]
     text = one(text, 'if not self.devMode and not firstRunFile then', 'if not self.devMode then')
+    text = one(text, '(GetTime() - self.lastUpdateCheck) > 1000*60*60*12',
+               '(GetTime() - self.lastUpdateCheck) >= 1000*60*60')
+    text = text.replace('every 12 hours', 'every hour')
     first = text.index("function launch:ApplyUpdate(mode)")
     last = text.index("function launch:ShowPrompt", first)
     launch.write_text(text[:first] + '''function launch:CheckForUpdate(inBackground)

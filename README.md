@@ -4,7 +4,7 @@
 
 **[下载 Mac 独立版](https://github.com/allonli/PathOfBuilding-Mac-CN/releases/latest/download/PoB2-Bilingual.zip)** · [最新版本与校验值](https://github.com/allonli/PathOfBuilding-Mac-CN/releases/latest) · [MCP 只读接口](docs/MCP.md)
 
-**双语版 1.0** 升级到 [PoB 2 核心 0.28.0](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases/tag/v0.28.0)，支持整包更新。应用版本和核心版本分别编号，仓库当前使用的版本见 [version.json](macos/cn/version.json)。
+**双语版 1.0.1** 跟进 [PoB 2 核心 0.28.1](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/commit/60e8e7c4b761f12421c6b883e17cf6fa7a94ab65)，修复没有发布标签时漏掉官方补丁的问题。应用版本和核心版本分别编号，仓库当前使用的版本见 [version.json](macos/cn/version.json)。
 
 0.28.0 [修正了部分技能的双持命中次数](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/pull/2995)。例如「剔骨」会计入双手分别造成的命中。同一构筑的估算秒伤可能翻倍，升级工具不会改变游戏内伤害。比较换装收益时请在同一核心上重算两套构筑。
 
@@ -15,7 +15,7 @@
 ## 更新双语版
 
 1. 从 0.x 升级时先保存构筑、退出双语版，下载上面的 ZIP 并替换「应用程序」下同名应用一次。英文版继续独立更新。
-2. 从 1.0 起，启动和连续运行时默认每 12 小时检查一次双语正式版。按 F8 可关闭「自动检查双语版更新」并保存。手动检查可随时用左下角「检查更新」或 ⌘U，检查只访问 GitHub，不上传个人构筑。
+2. 已安装 **1.0** 时，可直接按 **⌘U** 跳过旧版 12 小时的检查间隔。从 **1.0.1** 起，默认每次正常启动检查一次，保持打开时每小时检查一次。安装后自动重开会跳过一次检查。按 F8 可关闭「自动检查双语版更新」并保存。手动检查可用左下角「检查更新」或 ⌘U。检查只访问 GitHub，不上传个人构筑。
 3. 有新版时选择「下载」或「稍后」。下载后检查文件大小、GitHub 发布的 SHA-256、软件包标识、版本、核心清单及本地签名。选择「退出后安装」，保存构筑并正常退出，程序会替换应用后自动重开。左下角可核对版本。
 4. 网络或校验失败时保留当前应用，可再次手动检查。遇到 GitHub 限流时，手动检查会显示本地重试时间，此前不会重复请求。
 5. 新版启动后在首帧确认前退出，会自动换回旧版。如果启动一直没有响应，更新程序不会强行关闭窗口。正常安装后，上一份应用在 `~/Library/Application Support/PathOfBuildingMacPoE2CN/Updates/Previous.app`。手动恢复时先退出双语版，将备份复制为「应用程序」中的 `PoB2 Bilingual.app`。跨卷或无写入权限时请手动安装。
@@ -71,13 +71,14 @@
 
 需要 Xcode Command Line Tools 和 Python 3.9 或以上版本。有两种构建方式。
 
-- **公开材料构建**。按 [双语版工作流](.github/workflows/bilingual.yml) 的打包步骤，校验并解压 cn-v0.3.3 的公开 ZIP，用 `macos/cn/release.py stage` 整理对应标签的上游源码。将解出的应用传给 `macos/build-cn.py --seed`，整理后的核心目录传给 `--core`。构建会复用基础词典、模型和 Mac 运行库，再应用仓库内的词表与补丁。可在没有英文应用和私有词表的机器上运行。
+- **公开材料构建**。按 [双语版工作流](.github/workflows/bilingual.yml) 的打包步骤，校验并解压 cn-v0.3.3 的公开 ZIP，用 `macos/cn/release.py stage` 整理 [version.json](macos/cn/version.json) 中 `upstream` 固定的上游提交。源码下载地址为 `https://codeload.github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/tar.gz/<upstream>`。将解出的应用传给 `macos/build-cn.py --seed`，整理后的核心目录传给 `--core`。构建会复用基础词典、模型和 Mac 运行库，再应用仓库内的词表与补丁。可在没有英文应用和私有词表的机器上运行。
 - **本地词表构建**。先安装并启动英文版，确认核心与 `macos/cn/version.json` 的 `core` 一致。脚本只在暂存目录修改 Lua，首次构建会下载并校验模型及 ONNX Runtime，缓存到 `build-data/translation/`，之后可离线构建。
 
 将 Poe2Glossary 的 `affix-study/data/` 中的 `glossary.csv`、`glossary-metadata.json`、`skills.json`、`sentences.json` 放到本仓库的 `build-data/`，或构建时用 `--data` 指定目录。私有快照与构建产物均由 Git 忽略。人工补充词条放在 [supplement.tsv](macos/cn/supplement.tsv)。
 
 ```sh
 python3 -B macos/build-cn.py
+python3 -B tests/test_release.py
 python3 -B tests/check_update.py
 python3 -B tests/compare_dps.py
 python3 -B tests/check_window.py
@@ -88,11 +89,17 @@ python3 -B tests/check_mcp.py
 
 ## 跟进上游正式版
 
-本仓库的 [Update canary](.github/workflows/update-canary.yml) 每日 06:00 UTC 调用 [PoB2 Bilingual](.github/workflows/bilingual.yml)。发现新的上游正式版后，在 `macos-latest` 上确认处理器为 arm64，检查版本、清单和补丁定位，构建并运行签名、计算、语言、窗口和 MCP 测试。通过后递增双语版补丁号及构建号，再发布 `cn-v` 正式包。上游更改导致测试失败时，用户仍使用上一次通过的版本。请查看失败的 Actions 记录并修复后重跑。
+[Update canary](.github/workflows/update-canary.yml) 计划每小时第 17 分钟运行，也会在 master 更新发布流程或版本文件时运行。它调用[双语版工作流](.github/workflows/bilingual.yml)，先读取官方 master 提交号，再从该提交读取 `manifest.xml` 的稳定版本。版本提高时自动递增双语版补丁号和构建号，按同一提交取源码。即使官方没有创建 Release 或同名标签，也能跟进热修复。相同版本不会重复发布。
+
+Mac 构建机检查架构、文件摘要和补丁定位，运行签名、计算、语言、原生窗口和 MCP 测试。通过后才提交版本、创建标签、上传草稿并核对 GitHub 的 SHA-256，最后公开整包。构建失败或排队时继续提供旧版。版本提交后上传中断，下次自动检查会优先补发该补丁。标签指向冲突或版本跳号会停止发布，需人工核查。GitHub 排队、限流和本地检查间隔都可能延迟更新。
 
 维护者可在 Actions 手动运行 PoB2 Bilingual，`check` 仅验证，`auto` 检查上游，`publish` 发布当前源码声明的版本。若发布中断，请先核对标签指向和草稿，再以 `publish` 重试。工作流只在本仓库 master 发布，依赖公开基础包和 GitHub Actions。请保留 cn-v0.3.3。GitHub 可能在公开仓库连续 60 天没有活动后[暂停定时工作流](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows)，可在 Actions 中重新启用 Update canary。
 
+[Windows 与 macOS 共用代码调研](docs/CROSS_PLATFORM.md) 记录了两端的实测差异和迁移建议。当前工作流只发布 Mac 包。
+
 ## 窗口验收
+
+升级验收使用上一版的真实安装。备份存档并确认自动检查已开启，在检查间隔到期后启动，核对新版本提示。选「稍后」后应仍能使用旧版。再次检查，选「下载」，等校验完成后选「退出后安装」，保存并正常退出。确认程序自动重开，左下角版本、核心清单及构筑均正确，上一版已备份。按 ⌘U 应提示已是最新版。用 `tests/check_update.py` 在临时副本验证损坏包会被拒绝。
 
 原生窗口测试在临时目录解包，使用隔离的配置和存档运行，模拟窗口内部鼠标位置，向窗口的 macOS 文本输入接口发送预编辑和提交事件，检查提交绘制的文字。粘贴测试使用隔离内容，保留系统剪贴板。需要已登录的图形桌面。
 

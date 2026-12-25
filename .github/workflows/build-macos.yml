@@ -2,6 +2,17 @@ name: Build macOS
 
 on:
   push:
+    # 双语版整包有独立的构建任务，无需为汉化或发布标签再占两台 Mac。
+    tags-ignore: ["cn-v*"]
+    paths-ignore:
+      - "macos/cn/**"
+      - "macos/build-cn.py"
+      - "tests/**"
+      - "docs/**"
+      - "README.md"
+      - ".github/workflows/bilingual.yml"
+      - ".github/workflows/update-canary.yml"
+      - ".github/workflows/build-macos.yml"
   pull_request:
 
 permissions:

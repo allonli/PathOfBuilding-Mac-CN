@@ -1,0 +1,32 @@
+# Windows 与 macOS 共用汉化代码
+
+建议在同一个仓库维护词表、汉化、搜索和计算回归测试。每次锁定一份官方核心，并行生成 Windows x64 和 macOS arm64 两个安装包。两端验证通过后，在同一个 GitHub Release 发布。当前 Mac 与 Windows 仍独立更新。
+
+## 0.28.1 实测
+
+对照 [Windows 工程 66e94da](https://github.com/allonli/PathOfBuilding-PoE2-CN/tree/66e94da83c6290265452ac2473d5e9515121d751/windows-cn) 和本仓库的 1.0.1，两端都使用[官方提交 60e8e7c](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/commit/60e8e7c4b761f12421c6b883e17cf6fa7a94ab65)。在 Mac 临时目录校验 Windows 离线交接包，调用 Windows 构建代码重放公共补丁，再运行按键、显示和词条补充三个适配步骤。本次未在 Windows 编译或启动程序。
+
+| 核对项 | 结果 |
+| --- | --- |
+| 基础词表 | 17,186 条词条、1,615 行繁简转换及两份各 4,335 行的天赋表逐字节一致 |
+| 平台适配前的补丁 | 51 个输出中 49 个一致。差异在启动入口 `mac_entry.lua` 和 `Launch.lua` 的检查间隔。上游修改过的 `Classes/ImportTab.lua` 已成功重放 |
+| 平台适配前的资源 | 21 份 Lua 源文件与生成的 `atlas.lua` 全部一致 |
+| 三项适配后 | 改动了 `input.lua`、`display.lua`、`tree.lua`、`breakdown.lua` 和 `modtable.lua`。完整 Windows 打包还会修改库加载、更新入口和 MCP |
+
+## 分工
+
+| 共用部分 | 按平台保留 |
+| --- | --- |
+| 官方版本和固定提交、公共 Lua 补丁、简繁词表、拼音索引、数值与 XML 对照 | Windows 英文便携包和 macOS 运行库分别校验，各自过滤平台文件 |
+| 搜索、交易、计算明细、离线翻译算法及模型、MCP 业务方法与 JSON 格式 | Mac 使用 AppKit、Command / Option、动态库和本地套接字。Windows 使用 Win32、Ctrl / Alt、DLL 和命名管道 |
+| 稳定版筛选、版本规则、发布说明、下载校验原则 | Mac 退出后交换应用包，保留独立用户目录。Windows 等待进程退出后切换目录，保留 Profile 和上一个版本 |
+
+## 最短迁移路径
+
+1. 保留现有 Mac 发布仓库和 `cn-v` 标签，减少已安装客户端的迁移成本。引入 Windows 工程的 `windows-cn/` 适配代码和测试，保留上游开发版源码在原仓库。把通用汉化文件移到共享目录，让两端引用。
+2. 去掉 Windows 对私人交接包及固定 Mac 1.0 补丁摘要的依赖。用可公开、固定摘要的资源复建词典、模型和字形。核对许可和署名，仅将合成或脱敏用例用于公开回归。把 Windows 补充的技能词条等通用修正移回共享层。分别处理快捷键、路径和翻译失败时的显示差异。
+3. 统一版本清单，记录双语版号、构建号、核心版号和官方提交。去掉 Windows 界面写死的 `1.0`。一个检查任务生成计划，两台原生构建机并行打包。分别与同版英文核心对照五种显示模式下的数值和存档，再测中文输入、搜索、MCP、更新和回退。Windows 交互测试需要可用的桌面会话。
+4. 两端通过后向同一份草稿上传 `PoB2-Bilingual.zip` 和独立命名的 Windows x64 包，逐项核对摘要后发布。保留现有 Mac 包名和地址。Windows 当前使用本机编译，仅比较核心版号。要接收纯汉化修订，需要先发一次带整包更新器的 Windows 过渡版本，按双语版号选择 Windows 资产。
+5. 先演练只有汉化变化、无标签官方热修复、单端测试失败、损坏压缩包、用户取消和升级失败恢复。统一发布后可同时提供两端下载。各台设备看到提示的时间取决于启动、网络和检查间隔。
+
+相关代码见 [Mac 发布计划](../macos/cn/release.py)、[Mac 更新器](../macos/cn/Updater.swift)、[Windows 构建](https://github.com/allonli/PathOfBuilding-PoE2-CN/blob/66e94da83c6290265452ac2473d5e9515121d751/windows-cn/build.py) 和 [Windows 更新器](https://github.com/allonli/PathOfBuilding-PoE2-CN/blob/66e94da83c6290265452ac2473d5e9515121d751/windows-cn/auto_update.py)。

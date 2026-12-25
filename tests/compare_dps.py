@@ -92,7 +92,15 @@ GetUserPath = GetScriptPath
 io.read = function() error("headless prompt") end
 local mode = os.getenv("MODE")
 dofile(mode == "original" and "Launch.lua" or "mac_entry.lua")
-launch.CheckForUpdate = function() end
+local backgroundChecks = 0
+if CN then
+    CN.checkUpdate = function(background)
+        assert(background)
+        backgroundChecks = backgroundChecks + 1
+    end
+else
+    launch.CheckForUpdate = function() end
+end
 launch.DownloadPage = function() error("unexpected network access") end
 launch.ShowErrMsg = function(_, msg, ...) error(string.format(msg, ...)) end
 function PCall(fn, ...) return nil, fn(...) end
@@ -103,6 +111,20 @@ elseif mode ~= "original" then
 end
 runCallback("OnInit")
 runCallback("OnFrame")
+if mode == "both" then
+    assert(backgroundChecks == 1, "启动时应检查一次")
+    local clock = GetTime
+    GetTime = function() return 3600000 end
+    launch.lastUpdateCheck = 1
+    runCallback("OnFrame")
+    assert(backgroundChecks == 1, "未满一小时不重复检查")
+    launch.lastUpdateCheck = 0
+    runCallback("OnFrame")
+    runCallback("OnFrame")
+    assert(backgroundChecks == 2, "满一小时应只检查一次")
+    GetTime = clock
+    launch.lastUpdateCheck = GetTime()
+end
 local mainObject = mainObject or __mainObject__
 build = mainObject.main.modes["BUILD"]
 """

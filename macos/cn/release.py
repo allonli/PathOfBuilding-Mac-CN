@@ -16,17 +16,37 @@ def components(text):
     return values + (0,) * (3 - len(values))
 
 
-def plan(current, stable, latest):
-    """只在上一个双语包已发布且上游核心严格更新时递增补丁号。"""
-    if not re.fullmatch(r"v\d+\.\d+\.\d+", stable):
-        raise ValueError(f"上游发布标签不符合预期 {stable!r}")
-    core = stable[1:]
+def stable_core(doc):
+    versions = doc.findall("Version")
+    if doc.tag != "PoBVersion" or len(versions) != 1:
+        raise ValueError("上游清单缺少唯一版本")
+    version = versions[0]
+    number = version.get("number", "")
+    if version.get("branch", "master") != "master" or not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", number):
+        raise ValueError(f"上游不是 master 正式版 {version.attrib}")
+    components(number)
+    return number
+
+
+def plan(current, manifest, revision, latest):
+    """以官方 master 的固定提交为准，热修复不一定有同名标签。"""
+    if not re.fullmatch("[0-9a-f]{40}", revision):
+        raise ValueError("无效的上游提交")
+    core = stable_core(manifest)
+    if latest != "cn-v" + current["version"]:
+        # 标签和版本提交已推送、上传却中断时，优先补发原提交，不跳号、不换核心。
+        if latest.startswith("cn-v"):
+            major, minor, patch = components(latest[4:])
+            if (components(current["version"]) == (major, minor, patch + 1)
+                    and components(current["core"]) <= components(core)
+                    and re.fullmatch("[0-9a-f]{40}", current.get("upstream", ""))):
+                return current
+        raise ValueError("双语版源码与正式发布记录不一致，请核实上次发布")
     if components(core) <= components(current["core"]):
         return None
-    if latest != "cn-v" + current["version"]:
-        raise ValueError("双语版源码与正式发布记录不一致，请核实上次发布")
     major, minor, patch = components(current["version"])
-    return dict(version=f"{major}.{minor}.{patch + 1}", build=current["build"] + 1, core=core)
+    return dict(version=f"{major}.{minor}.{patch + 1}", build=current["build"] + 1,
+                core=core, upstream=revision)
 
 
 def stage(repo, seed, target, expected):
@@ -34,8 +54,8 @@ def stage(repo, seed, target, expected):
     manifest = ET.parse(repo / "manifest.xml")
     doc = manifest.getroot()
     version = doc.find("Version")
-    if doc.tag != "PoBVersion" or version.get("number") != expected:
-        raise ValueError(f"发布标签与核心清单不符，期望 {expected}")
+    if stable_core(doc) != expected:
+        raise ValueError(f"固定提交与核心清单不符，期望 {expected}")
     version.attrib.update(platform="macos", branch="master")
     for source in doc.findall("Source"):
         if source.get("part") == "runtime":
@@ -82,7 +102,8 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     cmd = parser.add_subparsers(dest="cmd", required=True)
     auto = cmd.add_parser("plan")
-    auto.add_argument("stable")
+    auto.add_argument("manifest", type=Path)
+    auto.add_argument("revision")
     auto.add_argument("latest")
     prepare = cmd.add_parser("stage")
     for arg in ("repo", "seed", "target"):
@@ -90,11 +111,8 @@ if __name__ == "__main__":
     args = parser.parse_args()
     current = json.loads(VERSION.read_text())
     if args.cmd == "plan":
-        new = plan(current, args.stable, args.latest)
+        new = plan(current, ET.parse(args.manifest).getroot(), args.revision, args.latest)
         if new:
-            VERSION.write_text(json.dumps(new) + "\n")
-            print(f'新双语版 {new["version"]}，核心 {new["core"]}')
-        else:
-            print("核心已是当前正式版或更新版本")
+            print(json.dumps(new))
     else:
         stage(args.repo, args.seed, args.target, current["core"])

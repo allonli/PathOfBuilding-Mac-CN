@@ -9,18 +9,8 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "macos"))
-from cn.release import VERSION, plan
+from cn.release import VERSION
 
-current = dict(version="1.0", core="0.28.0", build=12)
-assert plan(current, "v0.28.0", "cn-v1.0") is None
-assert plan(current, "v0.27.5", "cn-v1.0") is None
-assert plan(current, "v0.28.1", "cn-v1.0") == dict(version="1.0.1", core="0.28.1", build=13)
-for stable, latest in [("v0.29.0-beta", "cn-v1.0"), ("v0.29.0", "cn-v0.4.4")]:
-    try:
-        plan(current, stable, latest)
-        raise AssertionError(f"错误的升级方案 {stable} {latest}")
-    except ValueError:
-        pass
 
 release = json.loads(VERSION.read_text())
 archive = ROOT / "build-cn/PoB2-Bilingual.zip"

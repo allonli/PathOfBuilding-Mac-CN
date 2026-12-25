@@ -288,8 +288,7 @@ struct Updater {
         do {
             let current = try AppInfo.read(app)
             try files.createDirectory(at: updates, withIntermediateDirectories: true, attributes: [.posixPermissions: 0o700])
-            if background, let date = try? stamp.resourceValues(forKeys: [.contentModificationDateKey]).contentModificationDate,
-               (0..<43200).contains(Date().timeIntervalSince(date)) { return }
+            // Lua 负责启动及每小时间隔，跨启动只保留 GitHub 指定的限流等待。
             let retry = updates.appendingPathComponent("retry-after")
             if let data = try? Data(contentsOf: retry), let until = try? JSONDecoder().decode(Date.self, from: data),
                until > Date() { throw UpdateError.limited(until) }

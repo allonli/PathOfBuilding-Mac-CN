@@ -39,13 +39,23 @@ jobs:
           MODE: ${{ inputs.mode }}
         run: |
           set -euo pipefail
+          python3 -B tests/test_release.py
           file=macos/cn/version.json
           if [[ "$MODE" == auto ]]; then
-            upstream=$(gh api repos/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases/latest --jq .tag_name)
+            repo=PathOfBuildingCommunity/PathOfBuilding-PoE2
+            upstream=$(git ls-remote --exit-code "https://github.com/$repo.git" refs/heads/master | cut -f1)
+            [[ "$upstream" =~ ^[0-9a-f]{40}$ ]]
+            curl -fsSL --retry 3 --max-time 60 "https://raw.githubusercontent.com/$repo/$upstream/manifest.xml" -o "$RUNNER_TEMP/manifest.xml"
             latest=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)
-            python3 macos/cn/release.py plan "$upstream" "$latest"
-            if git diff --quiet -- "$file"; then exit 0; fi
+            config=$(python3 macos/cn/release.py plan "$RUNNER_TEMP/manifest.xml" "$upstream" "$latest")
+            if [[ -z "$config" ]]; then
+              echo "$latest 已发布，官方 master $upstream 暂无新版本"
+              exit 0
+            fi
+            printf '%s\n' "$config" > "$file"
           fi
+          upstream=$(jq -er .upstream "$file")
+          [[ "$upstream" =~ ^[0-9a-f]{40}$ ]]
           version=$(jq -er .version "$file")
           core=$(jq -er .core "$file")
           [[ "$version" =~ ^[0-9]+\.[0-9]+(\.[0-9]+)?$ && "$core" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
@@ -80,8 +90,10 @@ jobs:
           ditto -x -k --noextattr --norsrc build-cn/base.zip build-cn/base
           seed="$PWD/build-cn/base/PoB2 Bilingual.app"
           codesign --verify --deep --strict "$seed"
+          upstream=$(jq -er .upstream <<< "$CONFIG")
+          echo "PoB $CORE @ $upstream"
           curl -fsSL --retry 3 --max-time 600 -o build-cn/upstream.tar.gz \
-            "https://codeload.github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/tar.gz/refs/tags/v$CORE"
+            "https://codeload.github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/tar.gz/$upstream"
           tar -xzf build-cn/upstream.tar.gz -C build-cn/upstream --strip-components 1
           printf '%s\n' "$CONFIG" > macos/cn/version.json
           python3 macos/cn/release.py stage build-cn/upstream "$seed" build-cn/core
@@ -137,7 +149,9 @@ jobs:
           if [[ "$MODE" == auto ]]; then
             python3 -c 'import json,os; print(json.dumps(json.loads(os.environ["CONFIG"])))' > macos/cn/version.json
             git add macos/cn/version.json
-            git commit -m "更新双语版至 $VERSION，核心 $CORE"
+            if ! git diff --cached --quiet; then
+              git commit -m "更新双语版至 $VERSION，核心 $CORE"
+            fi
           fi
           if git ls-remote --exit-code --tags origin "refs/tags/$tag" >/dev/null; then
             git fetch origin "refs/tags/$tag:refs/tags/$tag"
@@ -148,7 +162,7 @@ jobs:
           fi
           if ! gh release view "$tag" >/dev/null 2>&1; then
             gh release create "$tag" --verify-tag --draft --title "PoB2 Bilingual $VERSION · PoB $CORE" \
-              --notes "国际服 PoE 2 · Apple Silicon · macOS 13.3+。支持简中、繁中、英文、简英与繁英双语，中文搜索和本地只读 MCP。首次升级请下载 ZIP，将应用移至应用程序。保留构筑和设置，不覆盖英文版。应用为本地签名，未经 Apple 公证。"
+              --notes "国际服 PoE 2 · Apple Silicon · macOS 13.3+。支持简中、繁中、英文、简英与繁英双语，中文搜索和本地只读 MCP。1.0 及以上可在应用内按 ⌘U 更新。首次安装或从 0.x 升级请下载 ZIP，将应用移至应用程序。保留构筑和设置，不覆盖英文版。应用为本地签名，未经 Apple 公证。"
           fi
           [[ "$(gh release view "$tag" --json isDraft --jq .isDraft)" == true ]]
           gh release upload "$tag" "$file" --clobber

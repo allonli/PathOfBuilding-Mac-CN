@@ -40,6 +40,7 @@ struct TestUpdates {
             return try Release.latest(JSONSerialization.data(withJSONObject: entries))
         }
         precondition(Version("1.0") == Version("1.0.0") && Version("1.0.10")! > Version("1.0.9")!)
+        precondition(Version("1.0.2")! > Version("1.0.1")! && Version("1.0.1")! > Version("1.0")!)
         precondition(Version("1.0/../../") == nil && Version("1..0") == nil)
         let release = try feed(address, digest)
         precondition(release.tag_name == tag)
@@ -57,6 +58,11 @@ struct TestUpdates {
         let old = AppInfo(CFBundleShortVersionString: "0.4.4", CFBundleVersion: "11", PoBCoreVersion: "0.27.0",
                           CFBundleExecutable: appName, CFBundleIdentifier: appID)
         try verify(app, label, old)
+        if Version(label)! > Version("1.0")! {
+            let first = AppInfo(CFBundleShortVersionString: "1.0", CFBundleVersion: "12", PoBCoreVersion: "0.28.0",
+                                CFBundleExecutable: appName, CFBundleIdentifier: appID)
+            try verify(app, label, first)
+        }
         reject("拒绝重复安装") { try verify(app, label, installed) }
         reject("拒绝与清单版本不符的更新") { try verify(app, "1.1.123", old) }
         let previous = folder.appendingPathComponent("Previous.app")
